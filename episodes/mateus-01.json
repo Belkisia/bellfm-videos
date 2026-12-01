@@ -1,0 +1,1005 @@
+{
+ "id": "mateus-01",
+ "book": "Mateus",
+ "chapter": 1,
+ "title": "A genealogia do Rei",
+ "cover_time": 4.0,
+ "caption": "Você sempre pulou Mateus 1? Ali tem 39 “gerou” e uma única exceção que muda tudo. Assista até o fim.\n\nComente AMÉM e envie para alguém que precisa ouvir isso. Série Cristo em cada capítulo, um capítulo por dia.",
+ "hashtags": [
+  "#Mateus1",
+  "#Jesus",
+  "#Evangelho",
+  "#Bíblia",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 5.6,
+   "label": "MATEUS · 1",
+   "booms": [
+    0.15,
+    3.25
+   ],
+   "fx": {
+    "kind": "names_scroll",
+    "names": [
+     "Abraão",
+     "Isaque",
+     "Jacó",
+     "Judá",
+     "Perez",
+     "Esrom",
+     "Arão",
+     "Aminadabe",
+     "Naassom",
+     "Salmom",
+     "Boaz",
+     "Obede",
+     "Jessé",
+     "Davi",
+     "Salomão",
+     "Roboão",
+     "Abias",
+     "Asa",
+     "Josafá",
+     "Jorão",
+     "Uzias",
+     "Jotão",
+     "Acaz",
+     "Ezequias",
+     "Manassés",
+     "Amom",
+     "Josias",
+     "Jeconias",
+     "Salatiel",
+     "Zorobabel",
+     "Abiúde",
+     "Eliaquim",
+     "Azor",
+     "Sadoque",
+     "Aquim",
+     "Eliúde",
+     "Eleazar",
+     "Matã",
+     "Jacó",
+     "José"
+    ]
+   },
+   "narration": "Você pula essa lista de nomes em Mateus um? Ela é o evangelho inteiro.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "VOCÊ PULA",
+     "y": 760,
+     "t0": 0.15,
+     "size": 150,
+     "color": "cream",
+     "t1": 2.7,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "ESSA LISTA",
+     "y": 925,
+     "t0": 0.45,
+     "size": 150,
+     "color": "cream",
+     "t1": 2.7,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DE NOMES?",
+     "y": 1090,
+     "t0": 0.75,
+     "size": 150,
+     "color": "cream",
+     "t1": 2.7,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Ela é o",
+     "y": 790,
+     "t0": 3.0,
+     "size": 64,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "EVANGELHO",
+     "y": 960,
+     "t0": 3.25,
+     "size": 190,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "INTEIRO.",
+     "y": 1130,
+     "t0": 3.6,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "genesis",
+   "dur": 7.2,
+   "label": "MATEUS · 1:1",
+   "narration": "O primeiro versículo diz: livro da gênese de Jesus Cristo. É a mesma expressão de Gênesis. Uma nova criação começa em Cristo.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "O primeiro versículo do Novo Testamento:",
+     "y": 520,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "cardo_i",
+     "text": "Βίβλος γενέσεως",
+     "y": 680,
+     "t0": 0.6,
+     "size": 112,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "“Livro da {gênese} de Jesus Cristo”",
+     "y": 830,
+     "t0": 1.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "É a mesma expressão grega de",
+     "y": 1000,
+     "t0": 2.6,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "GÊNESIS 2:4 E 5:1",
+     "y": 1095,
+     "t0": 2.9,
+     "size": 96,
+     "color": "lime",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "UMA NOVA CRIAÇÃO",
+     "y": 1300,
+     "t0": 4.4,
+     "size": 104,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "começa em Cristo.",
+     "y": 1410,
+     "t0": 4.9,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "davi",
+   "dur": 7.4,
+   "label": "MATEUS · 1:1",
+   "fx": {
+    "kind": "rules",
+    "rules": [
+     {
+      "y": 680,
+      "t0": 0.9
+     },
+     {
+      "y": 985,
+      "t0": 2.8
+     }
+    ]
+   },
+   "narration": "Filho de Davi: o Rei prometido. Filho de Abraão: a bênção para todas as nações. Rei de Israel, e Salvador do mundo.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“filho de Davi, filho de Abraão”",
+     "y": 540,
+     "t0": 0.2,
+     "size": 64,
+     "color": "lime"
+    },
+    {
+     "font": "anton",
+     "text": "FILHO DE DAVI",
+     "y": 770,
+     "t0": 1.0,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "o {Rei} prometido em 2 Samuel 7",
+     "y": 870,
+     "t0": 1.5,
+     "size": 46,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "FILHO DE ABRAÃO",
+     "y": 1075,
+     "t0": 2.9,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "a {bênção} para todas as nações (Gn 22:18)",
+     "y": 1175,
+     "t0": 3.4,
+     "size": 46,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "mont",
+     "text": "Rei de Israel. Salvador das {nações}.",
+     "y": 1370,
+     "t0": 5.0,
+     "size": 50,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 980
+    }
+   ]
+  },
+  {
+   "name": "catorze",
+   "dur": 9.4,
+   "label": "MATEUS · 1:17",
+   "narration": "Mateus organiza tudo em três blocos de catorze. Em hebraico, o nome Davi soma catorze. Da ascensão do reino, à queda no exílio, até a restauração. Tudo aponta para o Davi definitivo.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Mateus organiza a história em",
+     "y": 450,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "14 · 14 · 14",
+     "y": 610,
+     "t0": 0.5,
+     "size": 210,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "hebrew",
+     "text": "ד",
+     "x": 330,
+     "y": 880,
+     "t0": 1.7,
+     "t1": 4.4,
+     "size": 210,
+     "anim": "pop"
+    },
+    {
+     "font": "hebrew",
+     "text": "ו",
+     "x": 540,
+     "y": 880,
+     "t0": 1.9,
+     "t1": 4.4,
+     "size": 210,
+     "anim": "pop"
+    },
+    {
+     "font": "hebrew",
+     "text": "ד",
+     "x": 750,
+     "y": 880,
+     "t0": 2.1,
+     "t1": 4.4,
+     "size": 210,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "4",
+     "y": 1050,
+     "t0": 2.4,
+     "size": 64,
+     "color": "lime",
+     "weight": 700,
+     "x": 330,
+     "t1": 4.4
+    },
+    {
+     "font": "mont",
+     "text": "6",
+     "y": 1050,
+     "t0": 2.5,
+     "size": 64,
+     "color": "lime",
+     "weight": 700,
+     "x": 540,
+     "t1": 4.4
+    },
+    {
+     "font": "mont",
+     "text": "4",
+     "y": 1050,
+     "t0": 2.6,
+     "size": 64,
+     "color": "lime",
+     "weight": 700,
+     "x": 750,
+     "t1": 4.4
+    },
+    {
+     "font": "mont",
+     "text": "D · V · D  =  {DAVI}  =  {14}",
+     "y": 1170,
+     "t0": 3.0,
+     "size": 52,
+     "color": "cream",
+     "weight": 700,
+     "t1": 4.4
+    },
+    {
+     "font": "mont",
+     "text": "(leitura notada por muitos estudiosos)",
+     "y": 1250,
+     "t0": 3.2,
+     "size": 32,
+     "color": "dim",
+     "weight": 500,
+     "t1": 4.4
+    },
+    {
+     "font": "anton",
+     "text": "ABRAÃO → DAVI",
+     "y": 800,
+     "t0": 4.8,
+     "size": 82,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "{a ascensão do reino}",
+     "y": 875,
+     "t0": 5.0,
+     "size": 40,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "DAVI → BABILÔNIA",
+     "y": 990,
+     "t0": 5.5,
+     "size": 82,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "[a queda no exílio]",
+     "y": 1065,
+     "t0": 5.7,
+     "size": 40,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "BABILÔNIA → CRISTO",
+     "y": 1180,
+     "t0": 6.2,
+     "size": 82,
+     "color": "lime"
+    },
+    {
+     "font": "mont",
+     "text": "{a restauração}",
+     "y": 1255,
+     "t0": 6.4,
+     "size": 40,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "Tudo aponta para o {Davi definitivo}.",
+     "y": 1420,
+     "t0": 7.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "name": "mulheres",
+   "dur": 10.4,
+   "label": "MATEUS · 1:3-6",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Numa genealogia judaica, Mateus inclui",
+     "y": 450,
+     "t0": 0.2,
+     "size": 42,
+     "color": "dim",
+     "weight": 500,
+     "t1": 6.0
+    },
+    {
+     "font": "anton",
+     "text": "4 MULHERES",
+     "y": 590,
+     "t0": 0.5,
+     "size": 140,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "t1": 6.0
+    },
+    {
+     "font": "cardo_b",
+     "text": "Tamar",
+     "y": 780,
+     "t0": 1.4,
+     "size": 70,
+     "color": "cream",
+     "t1": 6.0
+    },
+    {
+     "font": "mont",
+     "text": "v.3 · um escândalo familiar (Gn 38)",
+     "y": 842,
+     "t0": 1.5999999999999999,
+     "size": 36,
+     "color": "dim",
+     "weight": 500,
+     "t1": 6.0
+    },
+    {
+     "font": "cardo_b",
+     "text": "Raabe",
+     "y": 930,
+     "t0": 2.25,
+     "size": 70,
+     "color": "cream",
+     "t1": 6.0
+    },
+    {
+     "font": "mont",
+     "text": "v.5 · cananeia, ex-prostituta",
+     "y": 992,
+     "t0": 2.45,
+     "size": 36,
+     "color": "dim",
+     "weight": 500,
+     "t1": 6.0
+    },
+    {
+     "font": "cardo_b",
+     "text": "Rute",
+     "y": 1080,
+     "t0": 3.0999999999999996,
+     "size": 70,
+     "color": "cream",
+     "t1": 6.0
+    },
+    {
+     "font": "mont",
+     "text": "v.5 · moabita, estrangeira",
+     "y": 1142,
+     "t0": 3.3,
+     "size": 36,
+     "color": "dim",
+     "weight": 500,
+     "t1": 6.0
+    },
+    {
+     "font": "cardo_i",
+     "text": "“a que fora mulher de Urias”",
+     "y": 1230,
+     "t0": 3.9499999999999997,
+     "size": 54,
+     "color": "cream",
+     "t1": 6.0
+    },
+    {
+     "font": "mont",
+     "text": "v.6 · nem o nome: o [pecado] do rei",
+     "y": 1292,
+     "t0": 4.1499999999999995,
+     "size": 36,
+     "color": "dim",
+     "weight": 500,
+     "t1": 6.0
+    },
+    {
+     "font": "anton",
+     "text": "A GRAÇA ENTROU",
+     "y": 820,
+     "t0": 6.4,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "NA ÁRVORE.",
+     "y": 960,
+     "t0": 6.7,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Jesus não esconde sua família. Ele veio {redimi-la}.",
+     "y": 1160,
+     "t0": 7.6,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ],
+   "narration": "E ele inclui quatro mulheres. Tamar. Raabe, uma cananeia. Rute, uma moabita. E a mulher de Urias, que lembra o pecado do rei. A graça entrou na árvore. Jesus não esconde sua família. Ele veio redimi-la."
+  },
+  {
+   "name": "gerou",
+   "dur": 9.2,
+   "label": "MATEUS · 1:2-16",
+   "booms": [
+    5.8
+   ],
+   "fx": {
+    "kind": "counter",
+    "lines": [
+     "Abraão gerou Isaque",
+     "Isaque gerou Jacó",
+     "Jacó gerou Judá",
+     "Judá gerou Perez",
+     "Perez gerou Esrom",
+     "Esrom gerou Arão",
+     "Arão gerou Aminadabe",
+     "Aminadabe gerou Naassom",
+     "Naassom gerou Salmom",
+     "Salmom gerou Boaz",
+     "Boaz gerou Obede",
+     "Obede gerou Jessé",
+     "Jessé gerou Davi",
+     "Davi gerou Salomão",
+     "Salomão gerou Roboão",
+     "Roboão gerou Abias",
+     "Abias gerou Asa",
+     "Asa gerou Josafá",
+     "Josafá gerou Jorão",
+     "Jorão gerou Uzias",
+     "Uzias gerou Jotão",
+     "Jotão gerou Acaz",
+     "Acaz gerou Ezequias",
+     "Ezequias gerou Manassés",
+     "Manassés gerou Amom",
+     "Amom gerou Josias",
+     "Josias gerou Jeconias",
+     "Jeconias gerou Salatiel",
+     "Salatiel gerou Zorobabel",
+     "Zorobabel gerou Abiúde",
+     "Abiúde gerou Eliaquim",
+     "Eliaquim gerou Azor",
+     "Azor gerou Sadoque",
+     "Sadoque gerou Aquim",
+     "Aquim gerou Eliúde",
+     "Eliúde gerou Eleazar",
+     "Eleazar gerou Matã",
+     "Matã gerou Jacó",
+     "Jacó gerou José"
+    ],
+    "end_t": 4.3,
+    "label": "vezes “gerou”",
+    "fade_at": 4.4
+   },
+   "narration": "Trinta e nove vezes o texto repete: gerou, gerou, gerou. Até que o padrão quebra. Maria, da qual nasceu Jesus. Nenhum homem gerou Jesus. Ele foi concebido pelo Espírito Santo.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“…José, marido de Maria,",
+     "y": 760,
+     "t0": 5.0,
+     "size": 62,
+     "color": "cream"
+    },
+    {
+     "font": "cardo_i",
+     "text": "{da qual} nasceu Jesus”",
+     "y": 840,
+     "t0": 5.3,
+     "size": 62,
+     "color": "cream"
+    },
+    {
+     "font": "greek",
+     "text": "ἐξ ἧς",
+     "y": 990,
+     "t0": 5.8,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "pronome feminino: só Maria",
+     "y": 1090,
+     "t0": 6.1,
+     "size": 36,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "mont",
+     "text": "Depois de 39 vezes, o padrão {quebra}.",
+     "y": 1250,
+     "t0": 6.8,
+     "size": 52,
+     "color": "cream",
+     "weight": 700
+    },
+    {
+     "font": "mont",
+     "text": "Nenhum homem gerou Jesus: v.18, pelo {Espírito Santo}.",
+     "y": 1360,
+     "t0": 7.5,
+     "size": 42,
+     "color": "cream",
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "name": "jeconias",
+   "dur": 8.0,
+   "label": "MATEUS · 1:11-20",
+   "booms": [
+    0.6
+   ],
+   "narration": "Mas havia um problema: Jeconias. Deus jurou que nenhum descendente dele reinaria. Pela adoção de José, filho de Davi, Jesus recebe o direito ao trono, sem o sangue de Jeconias. O Rei que Deus prometeu.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Só que há um problema na árvore:",
+     "y": 500,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "JECONIAS",
+     "y": 660,
+     "t0": 0.6,
+     "size": 160,
+     "color": "red",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "Deus jurou que nenhum descendente dele se assentaria no trono de Davi.",
+     "y": 840,
+     "t0": 1.4,
+     "size": 52,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "mont",
+     "text": "JEREMIAS 22:30",
+     "y": 960,
+     "t0": 2.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "Jesus recebe de José, “{filho de Davi}” (v.20), o direito legal ao trono…",
+     "y": 1110,
+     "t0": 3.3,
+     "size": 46,
+     "color": "cream",
+     "weight": 500,
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "…sem vir do sangue de Jeconias.",
+     "y": 1240,
+     "t0": 4.5,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "O REI QUE DEUS PROMETEU.",
+     "y": 1400,
+     "t0": 5.6,
+     "size": 92,
+     "color": "lime",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "jesus",
+   "dur": 8.4,
+   "label": "MATEUS · 1:21",
+   "booms": [
+    2.1,
+    5.8
+   ],
+   "narration": "Então o anjo dá o nome. Iexúa: o Senhor salva. Jesus! Porque ele salvará o seu povo dos seus pecados. Não de Roma. Do pecado.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "O anjo escolhe o nome:",
+     "y": 470,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "hebrew",
+     "text": "יֵשׁוּעַ",
+     "y": 630,
+     "t0": 0.6,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Yeshua · “{o SENHOR salva}”",
+     "y": 790,
+     "t0": 1.1,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 970,
+     "t0": 2.1,
+     "size": 240,
+     "color": "cream",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“ele salvará o seu povo dos pecados deles”",
+     "y": 1170,
+     "t0": 3.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "NÃO DE ROMA.",
+     "y": 1340,
+     "t0": 5.0,
+     "size": 100,
+     "color": "dim",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DO PECADO.",
+     "y": 1470,
+     "t0": 5.8,
+     "size": 130,
+     "color": "red",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "emanuel",
+   "dur": 8.6,
+   "label": "MATEUS · 1:23",
+   "booms": [
+    0.6
+   ],
+   "fx": {
+    "kind": "arrow",
+    "x0": 420,
+    "x1": 660,
+    "y": 1040,
+    "t0": 3.4
+   },
+   "narration": "Ele será chamado Emanuel: Deus conosco. Mateus começa com essa promessa, e termina com Jesus dizendo: eu estou convosco todos os dias.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "cumprindo Isaías 7:14",
+     "y": 470,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "EMANUEL",
+     "y": 630,
+     "t0": 0.6,
+     "size": 180,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "Deus conosco.",
+     "y": 790,
+     "t0": 1.4,
+     "size": 76,
+     "color": "cream"
+    },
+    {
+     "font": "anton",
+     "text": "1:23",
+     "y": 1040,
+     "t0": 3.0,
+     "size": 100,
+     "color": "cream",
+     "x": 280,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "28:20",
+     "y": 1040,
+     "t0": 3.9,
+     "size": 100,
+     "color": "cream",
+     "x": 800,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "“Deus conosco”",
+     "y": 1145,
+     "t0": 3.2,
+     "size": 34,
+     "color": "dim",
+     "weight": 500,
+     "x": 280,
+     "maxw": 360
+    },
+    {
+     "font": "mont",
+     "text": "“estou convosco todos os dias”",
+     "y": 1160,
+     "t0": 4.1,
+     "size": 34,
+     "color": "dim",
+     "weight": 500,
+     "x": 800,
+     "maxw": 400
+    },
+    {
+     "font": "mont",
+     "text": "Mateus {começa} e {termina} com a mesma promessa.",
+     "y": 1370,
+     "t0": 5.4,
+     "size": 52,
+     "color": "cream",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 8.2,
+   "label": "MATEUS · 1",
+   "booms": [
+    2.2
+   ],
+   "narration": "Sua história também tem nomes que você queria apagar. Ele entrou na sua história, para colocar você na família dele. Comente amém, e envie para alguém que precisa ouvir isso.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Sua história também tem nomes que você queria apagar.",
+     "y": 640,
+     "t0": 0.3,
+     "size": 54,
+     "color": "cream",
+     "weight": 500,
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "ELE ENTROU NA",
+     "y": 870,
+     "t0": 2.2,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "SUA HISTÓRIA",
+     "y": 1010,
+     "t0": 2.5,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para colocar você na {família dele}.",
+     "y": 1170,
+     "t0": 3.5,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1380,
+     "t0": 5.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    }
+   ]
+  }
+ ]
+}
