@@ -245,6 +245,10 @@ def main():
     a = ap.parse_args()
     ep = json.load(open(a.episode, encoding="utf-8"))
     os.makedirs(a.out, exist_ok=True)
+    if ep.get("theme") == "manha":
+        import engine as _e
+        _e.THEME.update({"glow": (70, 52, 18), "cy": 0.72})
+        _e.DUST.p = _e.DUST.p[:25]
     work = os.path.join(a.out, "work_" + ep["id"])
     os.makedirs(work, exist_ok=True)
     scenes = [build_scene(sd) for sd in ep["scenes"]]

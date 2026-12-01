@@ -41,3 +41,9 @@ Veja `episodes/mateus-01.json` como modelo. Cada cena tem:
 4. Afirmação debatida aparece como "muitos estudiosos notam", nunca como certeza.
 5. Final com chamada: "Comente AMÉM" e "envie para quem precisa ouvir isso".
 6. Entre 60 e 95 segundos de vídeo.
+
+## Série Salmo da manhã
+
+- Arquivos `episodes/salmo-NNN.json` (três dígitos), com `"theme": "manha"` (fundo de amanhecer, menos partículas).
+- 5 cenas, 30 a 45 segundos: gancho com "Bom dia", 2 cenas com o texto (1 ou 2 versículos curtos e um detalhe do hebraico), 1 cena "Cristo" (como o Salmo aponta para Jesus, com referência do Novo Testamento), 1 cena de oração curta terminando em "AMÉM" e na chamada para comentar.
+- Use `episodes/salmo-001.json` como modelo.

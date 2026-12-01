@@ -146,15 +146,17 @@ class E:
         fr.alpha_composite(im, (max(x, 0), max(y, 0)))
 
 # ---------- background ----------
+THEME = {'glow': (26, 34, 8), 'cy': 0.46}
+
 def make_bg(seed):
     rng = np.random.default_rng(seed)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    cx, cy = W / 2, H * 0.46
+    cx, cy = W / 2, H * THEME['cy']
     r = np.sqrt(((xx - cx) / W) ** 2 + ((yy - cy) / H * 1.1) ** 2)
     glow = np.clip(1 - r * 1.9, 0, 1) ** 2
     base = np.zeros((H, W, 3), np.float32)
     base[:] = BG
-    base += glow[..., None] * np.array([26, 34, 8], np.float32)
+    base += glow[..., None] * np.array(THEME['glow'], np.float32)
     vign = np.clip(1 - (r * 1.25) ** 3, 0.25, 1)
     base *= vign[..., None]
     noise = rng.normal(0, 7, (H // 2, W // 2)).astype(np.float32)

@@ -1,0 +1,292 @@
+{
+ "id": "salmo-001",
+ "book": "Salmos",
+ "chapter": 1,
+ "title": "O homem que nunca saiu do caminho",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Andar, parar, sentar: é assim que a gente se afasta de Deus, devagar. Só um homem viveu o Salmo 1 por inteiro.\n\nComente AMÉM e comece o dia com essa oração. Série Salmo da manhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo1",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#Jesus",
+  "#BellFM",
+  "#Bíblia"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 1",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Hoje, o Salmo um fala de um homem que nunca saiu do caminho.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "UM HOMEM QUE",
+     "y": 880,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "NUNCA SAIU",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DO CAMINHO.",
+     "y": 1140,
+     "t0": 1.4,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 7.5,
+   "label": "SALMO 1:1",
+   "narration": "Repare nos verbos: andar, parar, sentar. É assim que a gente se afasta de Deus, devagar, um passo de cada vez.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“não anda… não se detém… nem se assenta”",
+     "y": 560,
+     "t0": 0.3,
+     "size": 54,
+     "color": "lime",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "ANDAR",
+     "y": 760,
+     "t0": 1.4,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "↓",
+     "y": 855,
+     "t0": 1.9,
+     "size": 50,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "PARAR",
+     "y": 940,
+     "t0": 2.2,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "↓",
+     "y": 1035,
+     "t0": 2.7,
+     "size": 50,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "SENTAR",
+     "y": 1120,
+     "t0": 3.0,
+     "size": 120,
+     "color": "red",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O afastamento começa {devagar}.",
+     "y": 1320,
+     "t0": 4.4,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 1:2-3",
+   "narration": "O feliz medita na Palavra de dia e de noite. Em hebraico, meditar é murmurar baixinho, como quem repete o que ama. E ele vira árvore junto às águas.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "“medita de dia e de noite”",
+     "y": 520,
+     "t0": 0.2,
+     "size": 50,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "hebrew",
+     "text": "הָגָה",
+     "y": 700,
+     "t0": 0.8,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "hagah · {murmurar}, repetir baixinho",
+     "y": 860,
+     "t0": 1.5,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“como árvore plantada junto a corrente de águas”",
+     "y": 1050,
+     "t0": 3.6,
+     "size": 56,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "RAIZ FUNDA. FRUTO NO TEMPO CERTO.",
+     "y": 1250,
+     "t0": 5.2,
+     "size": 74,
+     "color": "lime",
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 1 · CRISTO",
+   "booms": [
+    2.0
+   ],
+   "narration": "Só um homem viveu o Salmo um por inteiro: Jesus. Ele nunca saiu do caminho. E quem está nele é plantado junto às águas.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Só um homem viveu este Salmo por inteiro:",
+     "y": 600,
+     "t0": 0.3,
+     "size": 48,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 800,
+     "t0": 2.0,
+     "size": 230,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Ele {é} o Caminho (Jo 14:6).",
+     "y": 1000,
+     "t0": 3.2,
+     "size": 48,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "Em Cristo, você é plantado junto às águas.",
+     "y": 1180,
+     "t0": 4.8,
+     "size": 52,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 7.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, planta minhas raízes em ti hoje. Que eu não ande, nem pare, nem sente longe de ti. Em nome de Jesus. Comente amém.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, planta minhas raízes em ti hoje.",
+     "y": 650,
+     "t0": 0.4,
+     "size": 62,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "cardo_i",
+     "text": "Que eu não ande, nem pare, nem sente longe de ti.",
+     "y": 860,
+     "t0": 2.0,
+     "size": 54,
+     "color": "dim",
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 1080,
+     "t0": 4.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1300,
+     "t0": 5.2,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    }
+   ]
+  }
+ ]
+}
