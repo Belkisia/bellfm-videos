@@ -1,0 +1,770 @@
+{
+ "id": "mateus-02",
+ "book": "Mateus",
+ "chapter": 2,
+ "title": "O Rei que Herodes não conseguiu matar",
+ "cover_time": 4.0,
+ "caption": "Um rei mandou matar bebês para eliminar Jesus, e perdeu. Em Mateus 2 estão Faraó, Moisés, o Egito e o choro de Raquel, tudo apontando para o Rei verdadeiro. Assista até o fim.\n\nComente AMÉM e envie para alguém que precisa ouvir isso. Série Cristo em cada capítulo, um capítulo por dia.",
+ "hashtags": [
+  "#Mateus2",
+  "#Jesus",
+  "#Natal",
+  "#Bíblia",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 5.6,
+   "label": "MATEUS · 2",
+   "booms": [
+    0.15,
+    3.1
+   ],
+   "narration": "Um rei mandou matar bebês para eliminar Jesus. E perdeu.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "UM REI MANDOU",
+     "y": 760,
+     "t0": 0.15,
+     "size": 140,
+     "color": "cream",
+     "t1": 2.8,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "MATAR BEBÊS",
+     "y": 920,
+     "t0": 0.45,
+     "size": 150,
+     "color": "red",
+     "glow": true,
+     "t1": 2.8,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para eliminar",
+     "y": 800,
+     "t0": 3.0,
+     "size": 64,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "JESUS.",
+     "y": 960,
+     "t0": 3.1,
+     "size": 200,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "E PERDEU.",
+     "y": 1140,
+     "t0": 3.6,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "reis",
+   "dur": 8.0,
+   "label": "MATEUS · 2:1-3",
+   "booms": [
+    0.6
+   ],
+   "narration": "Mateus dois tem dois reis: Herodes, no palácio, e um bebê em Belém. Os magos perguntam: onde está o Rei dos judeus? E Herodes se perturba.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Mateus 2 começa com",
+     "y": 460,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "DOIS REIS",
+     "y": 620,
+     "t0": 0.6,
+     "size": 180,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "HERODES",
+     "y": 850,
+     "t0": 1.6,
+     "size": 96,
+     "color": "red",
+     "x": 290
+    },
+    {
+     "font": "mont",
+     "text": "no palácio",
+     "y": 940,
+     "t0": 1.8,
+     "size": 38,
+     "color": "dim",
+     "weight": 500,
+     "x": 290
+    },
+    {
+     "font": "anton",
+     "text": "UM BEBÊ",
+     "y": 850,
+     "t0": 2.4,
+     "size": 96,
+     "color": "lime",
+     "x": 790
+    },
+    {
+     "font": "mont",
+     "text": "em Belém",
+     "y": 940,
+     "t0": 2.6,
+     "size": 38,
+     "color": "dim",
+     "weight": 500,
+     "x": 790
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Onde está o recém-nascido {Rei dos judeus}?”",
+     "y": 1130,
+     "t0": 3.6,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 2:2",
+     "y": 1270,
+     "t0": 4.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "E Herodes se [perturbou].",
+     "y": 1410,
+     "t0": 5.8,
+     "size": 52,
+     "color": "cream",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "name": "belem",
+   "dur": 8.6,
+   "label": "MATEUS · 2:5-6",
+   "narration": "Miqueias chama Belém de pequena. Mateus escreve: de modo nenhum és a menor. E acrescenta as palavras ditas a Davi: ele apascentará o meu povo. O Rei é um Pastor.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Miqueias 5:2 · Belém é {pequena}",
+     "y": 460,
+     "t0": 0.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "BELÉM",
+     "y": 610,
+     "t0": 0.5,
+     "size": 190,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "greek",
+     "text": "οὐδαμῶς",
+     "y": 800,
+     "t0": 2.2,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "“de modo {nenhum} és a menor” (v.6)",
+     "y": 920,
+     "t0": 2.6,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“que apascentará o meu povo Israel”",
+     "y": 1100,
+     "t0": 4.6,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "palavras de Deus a Davi · 2 SAMUEL 5:2",
+     "y": 1200,
+     "t0": 5.0,
+     "size": 32,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "O REI É UM PASTOR.",
+     "y": 1380,
+     "t0": 6.4,
+     "size": 100,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "adorar",
+   "dur": 9.4,
+   "label": "MATEUS · 2:2-11",
+   "booms": [
+    4.8
+   ],
+   "narration": "Três vezes aparece: proskunéo, prostrar-se. Os magos se prostram. Herodes finge. Trazem ouro e incenso, como em Isaías sessenta. E a mirra volta no sepultamento de Jesus.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "3 vezes no capítulo (v.2, 8, 11):",
+     "y": 470,
+     "t0": 0.2,
+     "size": 42,
+     "color": "dim",
+     "weight": 500,
+     "t1": 4.5
+    },
+    {
+     "font": "greek",
+     "text": "προσκυνέω",
+     "y": 630,
+     "t0": 0.5,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "t1": 4.5
+    },
+    {
+     "font": "mont",
+     "text": "prostrar-se diante de um {rei}",
+     "y": 760,
+     "t0": 1.2,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "t1": 4.5
+    },
+    {
+     "font": "mont",
+     "text": "Os magos se {prostram}. Herodes [finge].",
+     "y": 900,
+     "t0": 2.6,
+     "size": 48,
+     "color": "cream",
+     "weight": 700,
+     "t1": 4.5
+    },
+    {
+     "font": "anton",
+     "text": "OURO · INCENSO · MIRRA",
+     "y": 620,
+     "t0": 4.8,
+     "size": 92,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“trarão ouro e incenso”",
+     "y": 780,
+     "t0": 5.4,
+     "size": 62,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "ISAÍAS 60:6",
+     "y": 870,
+     "t0": 5.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "A {mirra} volta no sepultamento de Jesus.",
+     "y": 1060,
+     "t0": 6.8,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "JOÃO 19:39",
+     "y": 1170,
+     "t0": 7.0,
+     "size": 32,
+     "color": "dim",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "O bebê nasceu para {morrer} por nós.",
+     "y": 1340,
+     "t0": 7.6,
+     "size": 50,
+     "color": "cream",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "name": "moises",
+   "dur": 8.8,
+   "label": "MATEUS · 2:13-20",
+   "booms": [
+    6.0
+   ],
+   "narration": "Faraó matou os meninos, e Moisés escapou. Herodes faz o mesmo, e Jesus escapa. O anjo repete as palavras ditas a Moisés: morreram os que procuravam a vida do menino. É o novo Moisés.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "FARAÓ",
+     "y": 560,
+     "t0": 0.4,
+     "size": 110,
+     "color": "red",
+     "x": 290,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Êxodo 1:22",
+     "y": 650,
+     "t0": 0.6,
+     "size": 38,
+     "color": "dim",
+     "weight": 500,
+     "x": 290
+    },
+    {
+     "font": "anton",
+     "text": "HERODES",
+     "y": 560,
+     "t0": 1.4,
+     "size": 110,
+     "color": "red",
+     "x": 790,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Mateus 2:16",
+     "y": 650,
+     "t0": 1.6,
+     "size": 38,
+     "color": "dim",
+     "weight": 500,
+     "x": 790
+    },
+    {
+     "font": "mont",
+     "text": "matam os meninos · o libertador {escapa}",
+     "y": 780,
+     "t0": 2.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“morreram os que procuravam a vida do menino”",
+     "y": 980,
+     "t0": 3.6,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 2:20  =  ÊXODO 4:19",
+     "y": 1110,
+     "t0": 4.2,
+     "size": 34,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "O NOVO MOISÉS",
+     "y": 1320,
+     "t0": 6.0,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "egito",
+   "dur": 8.6,
+   "label": "MATEUS · 2:15",
+   "booms": [
+    5.6
+   ],
+   "narration": "Do Egito chamei o meu Filho. Em Oseias, o filho era Israel, que saiu do Egito e caiu no deserto. Jesus refaz essa história, e vence onde Israel caiu.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "OSEIAS 11:1",
+     "y": 460,
+     "t0": 0.2,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Do Egito chamei o meu {Filho}”",
+     "y": 580,
+     "t0": 0.5,
+     "size": 70,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "Em Oseias, o “filho” era",
+     "y": 820,
+     "t0": 2.4,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "ISRAEL",
+     "y": 950,
+     "t0": 2.7,
+     "size": 140,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "que saiu do Egito e [caiu] no deserto.",
+     "y": 1080,
+     "t0": 3.6,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "JESUS VENCE",
+     "y": 1300,
+     "t0": 5.6,
+     "size": 140,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "onde Israel caiu.",
+     "y": 1420,
+     "t0": 6.0,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "raquel",
+   "dur": 8.8,
+   "label": "MATEUS · 2:17-18",
+   "booms": [
+    6.2
+   ],
+   "narration": "Raquel chora por seus filhos. Mas leia Jeremias trinta e um até o fim: reprime o teu choro, eles voltarão. E vem a nova aliança. As lágrimas não são o fim.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Raquel chora por seus filhos”",
+     "y": 500,
+     "t0": 0.3,
+     "size": 66,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "JEREMIAS 31:15",
+     "y": 600,
+     "t0": 0.6,
+     "size": 32,
+     "color": "dim",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "Mas leia o capítulo até o fim:",
+     "y": 760,
+     "t0": 2.4,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "cardo_i",
+     "text": "“reprime o teu choro… eles {voltarão}”",
+     "y": 870,
+     "t0": 3.0,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "JEREMIAS 31:16",
+     "y": 970,
+     "t0": 3.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "e no v.31: a {nova aliança}",
+     "y": 1080,
+     "t0": 4.6,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "AS LÁGRIMAS",
+     "y": 1280,
+     "t0": 6.2,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "NÃO SÃO O FIM.",
+     "y": 1410,
+     "t0": 6.5,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "nazareno",
+   "dur": 9.4,
+   "label": "MATEUS · 2:23",
+   "booms": [
+    0.9
+   ],
+   "narration": "Ele será chamado Nazareno. Muitos estudiosos notam aqui nétser, o renovo de Isaías onze: um broto no tronco cortado de Jessé. E Nazaré era desprezada. O Rei veio de baixo.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Ele será chamado {Nazareno}”",
+     "y": 470,
+     "t0": 0.2,
+     "size": 64,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "nenhum profeta diz essa frase exata",
+     "y": 560,
+     "t0": 0.6,
+     "size": 36,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "hebrew",
+     "text": "נֵצֶר",
+     "y": 740,
+     "t0": 0.9,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "nétser · “{renovo}” · Isaías 11:1",
+     "y": 890,
+     "t0": 1.6,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "(ligação notada por muitos estudiosos)",
+     "y": 960,
+     "t0": 1.9,
+     "size": 30,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "mont",
+     "text": "um broto no {tronco cortado} de Jessé",
+     "y": 1090,
+     "t0": 3.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“De Nazaré pode vir algo bom?”",
+     "y": 1240,
+     "t0": 5.4,
+     "size": 54,
+     "color": "cream"
+    },
+    {
+     "font": "mont",
+     "text": "JOÃO 1:46",
+     "y": 1320,
+     "t0": 5.6,
+     "size": 30,
+     "color": "dim",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "O REI VEIO DE BAIXO.",
+     "y": 1450,
+     "t0": 6.8,
+     "size": 96,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 8.6,
+   "label": "MATEUS · 2",
+   "booms": [
+    3.4
+   ],
+   "narration": "Herodes tentou apagar o Rei, e morreu. Os magos atravessaram o mundo para adorá-lo. Diante de Jesus: resistir, ou adorar. Comente amém, e envie para quem precisa ouvir isso.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Herodes tentou apagar o Rei. E [morreu].",
+     "y": 560,
+     "t0": 0.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 880
+    },
+    {
+     "font": "mont",
+     "text": "Os magos atravessaram o mundo para {adorá-lo}.",
+     "y": 700,
+     "t0": 1.6,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "RESISTIR",
+     "y": 900,
+     "t0": 3.2,
+     "size": 120,
+     "color": "dim",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "ou",
+     "y": 1000,
+     "t0": 3.5,
+     "size": 44,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "ADORAR.",
+     "y": 1120,
+     "t0": 3.8,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1380,
+     "t0": 5.4,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    }
+   ]
+  }
+ ]
+}
