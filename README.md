@@ -19,6 +19,8 @@ python3 engine/build.py episodes/mateus-02.json --out videos
 
 Precisa de `ELEVENLABS_API_KEY` no ambiente (variável do ambiente "BellFM" no Claude Code). Nunca coloque a chave em arquivos deste repositório. `--no-voice` gera sem narração, para teste.
 
+Se o ElevenLabs falhar (sem chave, conta bloqueada, rede), o motor usa automaticamente a voz sintética gratuita Kokoro (pm_alex, pt-BR) e informa `"voz": "voz gratuita"` no resultado. `BELLFM_VOICE=eleven` obriga a voz BellFM; `BELLFM_VOICE=kokoro` obriga a gratuita.
+
 ## Formato do episódio
 
 Veja `episodes/mateus-01.json` como modelo. Cada cena tem:

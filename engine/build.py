@@ -153,10 +153,59 @@ def build_scene(sd):
 
 
 # ---------- voz ----------
+VOICE_USED = set()
+_KOKORO = []
+
+
+def _resample(a, sr_in):
+    n = int(len(a) * SR / sr_in)
+    return np.interp(np.arange(n) * sr_in / SR, np.arange(len(a)), a).astype(np.float32)
+
+
+def tts_kokoro(text, path):
+    """Voz sintética gratuita (Kokoro, pt-BR), usada quando o ElevenLabs falha."""
+    if not _KOKORO:
+        mdir = os.path.expanduser("~/.cache/kokoro")
+        os.makedirs(mdir, exist_ok=True)
+        base = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+        for fn in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+            fp = os.path.join(mdir, fn)
+            if not os.path.exists(fp):
+                subprocess.run(["curl", "-sSL", "-o", fp, base + fn], check=True)
+        try:
+            from kokoro_onnx import Kokoro
+        except ImportError:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages",
+                            "kokoro-onnx", "soundfile"], check=True)
+            from kokoro_onnx import Kokoro
+        _KOKORO.append(Kokoro(os.path.join(mdir, "kokoro-v1.0.onnx"), os.path.join(mdir, "voices-v1.0.bin")))
+    s, sr = _KOKORO[0].create(text, voice="pm_alex", speed=1.08, lang="pt-br")
+    a = _resample(np.asarray(s, dtype=np.float32), sr)
+    np.save(path, a)
+    VOICE_USED.add("gratuita")
+    return a
+
+
 def tts(text, path):
+    mode = os.environ.get("BELLFM_VOICE", "auto")
+    if mode == "kokoro":
+        return tts_kokoro(text, path)
+    try:
+        a = tts_eleven(text, path)
+        VOICE_USED.add("bellfm")
+        return a
+    except Exception as e:  # sem chave, conta bloqueada, rede etc.
+        if mode == "eleven":
+            raise
+        print(f"[voz] ElevenLabs indisponível ({str(e)[:120]}); usando voz gratuita", file=sys.stderr)
+        os.environ["BELLFM_VOICE"] = "kokoro"
+        return tts_kokoro(text, path)
+
+
+def tts_eleven(text, path):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key:
-        raise SystemExit("ELEVENLABS_API_KEY ausente no ambiente")
+        raise RuntimeError("ELEVENLABS_API_KEY ausente no ambiente")
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=pcm_24000"
     body = json.dumps({"text": text, "model_id": MODEL_ID, "language_code": "pt",
                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.85, "style": 0.35,
@@ -167,8 +216,7 @@ def tts(text, path):
         pcm = r.read()
     a = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768
     # o plano Creator entrega PCM a 24 kHz; reamostra para 44,1 kHz
-    n = int(len(a) * SR / 24000)
-    a = np.interp(np.arange(n) * 24000 / SR, np.arange(len(a)), a).astype(np.float32)
+    a = _resample(a, 24000)
     np.save(path, a)
     return a
 
@@ -299,7 +347,8 @@ def main():
     cover = os.path.join(a.out, ep["id"] + "_capa.jpg")
     ct = ep.get("cover_time", 4.0)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(ct), "-i", final, "-frames:v", "1", "-q:v", "3", cover], check=True)
-    print(json.dumps({"video": final, "cover": cover, "duration": round(TOT, 1)}))
+    voz = "BellFM Voz" if VOICE_USED == {"bellfm"} else ("voz gratuita" if VOICE_USED == {"gratuita"} else ("mista" if VOICE_USED else "sem voz"))
+    print(json.dumps({"video": final, "cover": cover, "duration": round(TOT, 1), "voz": voz}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
