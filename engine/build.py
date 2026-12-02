@@ -157,7 +157,7 @@ def tts(text, path):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key:
         raise SystemExit("ELEVENLABS_API_KEY ausente no ambiente")
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=pcm_44100"
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=pcm_24000"
     body = json.dumps({"text": text, "model_id": MODEL_ID, "language_code": "pt",
                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.85, "style": 0.35,
                                           "use_speaker_boost": True}}).encode()
@@ -166,6 +166,9 @@ def tts(text, path):
     with urllib.request.urlopen(req, timeout=120) as r:
         pcm = r.read()
     a = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768
+    # o plano Creator entrega PCM a 24 kHz; reamostra para 44,1 kHz
+    n = int(len(a) * SR / 24000)
+    a = np.interp(np.arange(n) * 24000 / SR, np.arange(len(a)), a).astype(np.float32)
     np.save(path, a)
     return a
 
