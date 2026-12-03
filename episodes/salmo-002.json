@@ -1,0 +1,66 @@
+{
+ "id": "salmo-002",
+ "book": "Salmos",
+ "chapter": 2,
+ "title": "O mundo em tumulto, Deus no trono",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Quando as notícias assustam, o Salmo 2 mostra quem continua no trono. E o Novo Testamento diz o nome do Filho que reina.\n\nComente AMÉM e comece o dia com essa oração. Série Salmo da manhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo2", "#SalmoDaManhã", "#OraçãoDaManhã", "#Jesus", "#BellFM", "#Bíblia"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 2", "booms": [0.2],
+   "narration": "Bom dia. O mundo parece fora de controle? O Salmo dois mostra quem continua no trono.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "O MUNDO EM", "y": 880, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "TUMULTO.", "y": 1010, "t0": 1.1, "size": 130, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "DEUS NO TRONO.", "y": 1140, "t0": 1.6, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v4", "dur": 7.5, "label": "SALMO 2:1-4",
+   "narration": "As nações se juntam contra o Senhor e contra o seu ungido. E a resposta do céu? Deus ri. Nenhum plano humano assusta o trono.",
+   "elements": [
+    {"font": "mont", "text": "“Por que se amotinam as nações?”", "y": 540, "t0": 0.2, "size": 48, "color": "dim", "weight": 500, "maxw": 900},
+    {"font": "anton", "text": "REIS SE LEVANTAM.", "y": 720, "t0": 1.2, "size": 100, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "POVOS CONSPIRAM.", "y": 850, "t0": 1.8, "size": 100, "color": "red", "anim": "pop"},
+    {"font": "cardo_i", "text": "“Ri-se aquele que habita nos céus”", "y": 1060, "t0": 3.4, "size": 62, "color": "lime", "maxw": 900},
+    {"font": "mont", "text": "Nada {assusta} o trono de Deus.", "y": 1280, "t0": 5.0, "size": 50, "color": "cream", "weight": 600}
+   ]
+  },
+  {
+   "name": "hebraico", "dur": 8.0, "label": "SALMO 2:2",
+   "narration": "No versículo dois, ungido em hebraico é Mashíach. Dessa palavra vem Messias. Em grego, a mesma palavra é Cristo.",
+   "elements": [
+    {"font": "mont", "text": "“contra o seu ungido”", "y": 520, "t0": 0.2, "size": 50, "color": "dim", "weight": 500},
+    {"font": "hebrew", "text": "מָשִׁיחַ", "y": 700, "t0": 0.8, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "mashiach · {ungido}", "y": 860, "t0": 1.5, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "MESSIAS", "y": 1040, "t0": 3.4, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "↓", "y": 1140, "t0": 4.2, "size": 50, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "CRISTO", "y": 1240, "t0": 4.6, "size": 130, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 2 · CRISTO", "booms": [2.4],
+   "narration": "Deus diz ao seu ungido: Tu és meu Filho. E os apóstolos aplicam essas palavras a Jesus, ressuscitado. Atos treze, trinta e três.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Tu és meu Filho, eu hoje te gerei.”", "y": 580, "t0": 0.3, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "Salmo 2:7", "y": 720, "t0": 0.8, "size": 40, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "JESUS", "y": 900, "t0": 2.4, "size": 230, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O Filho {ressuscitado} (At 13:33).", "y": 1100, "t0": 3.6, "size": 48, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "O Rei que o mundo não consegue derrubar.", "y": 1270, "t0": 5.0, "size": 50, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 7.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, quando o mundo tremer hoje, lembra-me que tu reinas. Eu me refugio no teu Filho. Em nome de Jesus. Comente amém.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, quando o mundo tremer hoje, lembra-me que tu reinas.", "y": 640, "t0": 0.4, "size": 58, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Eu me refugio no teu Filho.", "y": 870, "t0": 2.4, "size": 54, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 1080, "t0": 4.2, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1300, "t0": 5.2, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3}
+   ]
+  }
+ ]
+}
