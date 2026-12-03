@@ -42,7 +42,12 @@ Veja `episodes/mateus-01.json` como modelo. Cada cena tem:
 3. Citações bíblicas curtas; referência sempre na tela.
 4. Afirmação debatida aparece como "muitos estudiosos notam", nunca como certeza.
 5. Final com chamada: "Comente AMÉM" e "envie para quem precisa ouvir isso".
-6. Entre 60 e 95 segundos de vídeo.
+6. Série Mateus: entre 55 e 70 segundos (6 a 8 cenas). Salmo da manhã: 30 a 45 segundos.
+7. Gancho de aplicação à vida: a primeira frase fala de algo que a pessoa vive hoje (ansiedade, notícias, família, cansaço, culpa) e o capítulo responde com Cristo. Ex.: "Você também está num deserto? Jesus venceu o seu." Ganchos só de estudo rendem menos.
+8. Série visível: o `label` da primeira cena traz o episódio (ex.: `MATEUS 4 · EP 4/28`).
+9. Chamada final para seguir: a última cena tem "SIGA A BELLFM" + "o capítulo de amanhã" (ou "o Salmo de amanhã"), além do AMÉM. Na narração: "Siga a BellFM para não perder o capítulo de amanhã."
+
+Aprendizados (levantamento de 1 a 3/12/2026): Salmo 2 "O mundo em tumulto, Deus no trono" foi o melhor (457 no YouTube, 318 no Instagram); vídeos de 37 s renderam tanto quanto os de 90 s; ~1.200 visualizações no Instagram trouxeram só +2 seguidores, por isso a chamada para seguir é obrigatória.
 
 ## Série Salmo da manhã
 
