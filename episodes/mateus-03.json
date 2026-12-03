@@ -1,0 +1,709 @@
+{
+ "id": "mateus-03",
+ "book": "Mateus",
+ "chapter": 3,
+ "title": "O dia em que o céu se abriu",
+ "cover_time": 4.0,
+ "caption": "Séculos sem profeta. Até que uma voz grita no deserto e o próprio Deus fala do céu. Em Mateus 3 estão Isaías, Elias, o Jordão e a Trindade inteira no batismo de Jesus. Assista até o fim.\n\nComente AMÉM e envie para alguém que precisa ouvir isso. Série Cristo em cada capítulo, um capítulo por dia.",
+ "hashtags": [
+  "#Mateus3",
+  "#Jesus",
+  "#Batismo",
+  "#Bíblia",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 5.8,
+   "label": "MATEUS · 3",
+   "booms": [
+    0.15,
+    3.0
+   ],
+   "narration": "Séculos sem nenhum profeta. Silêncio. Até que uma voz grita no deserto.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "SÉCULOS SEM",
+     "y": 760,
+     "t0": 0.15,
+     "size": 140,
+     "color": "cream",
+     "t1": 2.8,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "PROFETA",
+     "y": 920,
+     "t0": 0.45,
+     "size": 160,
+     "color": "red",
+     "glow": true,
+     "t1": 2.8,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "até que",
+     "y": 780,
+     "t0": 3.0,
+     "size": 64,
+     "color": "cream",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "UMA VOZ",
+     "y": 940,
+     "t0": 3.0,
+     "size": 200,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "NO DESERTO.",
+     "y": 1130,
+     "t0": 3.5,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "isaias",
+   "dur": 8.8,
+   "label": "MATEUS · 3:3",
+   "booms": [
+    5.6
+   ],
+   "narration": "Mateus cita Isaías quarenta: preparai o caminho do Senhor. Em Isaías, Senhor é o nome de Deus, Iavé. João prepara o caminho para Jesus. Quem está chegando é o próprio Deus.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "ISAÍAS 40:3",
+     "y": 460,
+     "t0": 0.2,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Preparai o caminho do {Senhor}”",
+     "y": 580,
+     "t0": 0.5,
+     "size": 68,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "Em Isaías, “Senhor” é o nome divino:",
+     "y": 790,
+     "t0": 2.4,
+     "size": 42,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "hebrew",
+     "text": "יהוה",
+     "y": 930,
+     "t0": 2.8,
+     "size": 150,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "João prepara o caminho para {Jesus}.",
+     "y": 1090,
+     "t0": 4.2,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "QUEM CHEGA",
+     "y": 1270,
+     "t0": 5.6,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "É O PRÓPRIO DEUS.",
+     "y": 1400,
+     "t0": 5.9,
+     "size": 100,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "elias",
+   "dur": 8.8,
+   "label": "MATEUS · 3:4",
+   "booms": [
+    5.8
+   ],
+   "narration": "Roupa de pelos e cinto de couro. É a descrição de Elias, em Segundo Reis. Malaquias prometeu: Elias virá antes do dia do Senhor. E Jesus confirma: ele é o Elias que havia de vir.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "roupa de pelos · {cinto de couro}",
+     "y": 470,
+     "t0": 0.3,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "= a descrição de",
+     "y": 570,
+     "t0": 1.4,
+     "size": 42,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "ELIAS",
+     "y": 720,
+     "t0": 1.7,
+     "size": 190,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "2 REIS 1:8",
+     "y": 860,
+     "t0": 2.0,
+     "size": 32,
+     "color": "dim",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Eis que eu vos envio o profeta {Elias}”",
+     "y": 1010,
+     "t0": 3.2,
+     "size": 56,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MALAQUIAS 4:5",
+     "y": 1120,
+     "t0": 3.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“ele é o Elias que havia de vir”",
+     "y": 1290,
+     "t0": 5.8,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "JESUS · MATEUS 11:14",
+     "y": 1390,
+     "t0": 6.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "arrependei",
+   "dur": 8.6,
+   "label": "MATEUS · 3:2",
+   "booms": [
+    0.6,
+    5.4
+   ],
+   "narration": "A primeira palavra de João: metanoêite. Não é só sentir remorso. É mudar a mente, virar a direção da vida. Por quê? Porque o Reino chegou perto. O Rei está na porta.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "a primeira palavra de João:",
+     "y": 470,
+     "t0": 0.2,
+     "size": 42,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "greek",
+     "text": "μετανοεῖτε",
+     "y": 630,
+     "t0": 0.6,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "metanoêite · “arrependei-vos”",
+     "y": 760,
+     "t0": 1.2,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "não é só remorso: é {mudar a mente}",
+     "y": 880,
+     "t0": 2.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "e virar a direção da vida",
+     "y": 950,
+     "t0": 2.8,
+     "size": 40,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "cardo_i",
+     "text": "“está próximo o {Reino dos céus}”",
+     "y": 1130,
+     "t0": 4.0,
+     "size": 60,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "O REI ESTÁ NA PORTA.",
+     "y": 1320,
+     "t0": 5.4,
+     "size": 100,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "maispoderoso",
+   "dur": 9.0,
+   "label": "MATEUS · 3:11-12",
+   "booms": [
+    6.0
+   ],
+   "narration": "O maior profeta diz: não sou digno nem de carregar as sandálias dele. Eu batizo com água. Ele batizará com o Espírito Santo e com fogo. A pá está na mão dele.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“não sou digno de levar as {sandálias} dele”",
+     "y": 500,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 3:11",
+     "y": 620,
+     "t0": 0.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "EU",
+     "y": 800,
+     "t0": 2.8,
+     "size": 96,
+     "color": "dim",
+     "x": 290
+    },
+    {
+     "font": "mont",
+     "text": "com água",
+     "y": 890,
+     "t0": 3.0,
+     "size": 40,
+     "color": "dim",
+     "weight": 500,
+     "x": 290
+    },
+    {
+     "font": "anton",
+     "text": "ELE",
+     "y": 800,
+     "t0": 3.6,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "x": 790,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "com Espírito e {fogo}",
+     "y": 890,
+     "t0": 3.8,
+     "size": 40,
+     "color": "cream",
+     "weight": 600,
+     "x": 790
+    },
+    {
+     "font": "mont",
+     "text": "“A sua {pá} está na mão” (v.12)",
+     "y": 1060,
+     "t0": 5.2,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "ELE É O JUIZ.",
+     "y": 1260,
+     "t0": 6.0,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "fila",
+   "dur": 9.4,
+   "label": "MATEUS · 3:13-15",
+   "booms": [
+    6.2
+   ],
+   "narration": "E então Jesus entra na fila dos pecadores. João tenta impedir. Mas Jesus diz: convém cumprir toda a justiça. O inocente toma o nosso lugar, contado com os transgressores.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Jesus entra na fila dos",
+     "y": 470,
+     "t0": 0.3,
+     "size": 46,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "PECADORES",
+     "y": 620,
+     "t0": 0.6,
+     "size": 170,
+     "color": "red",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "João tenta [impedir] (v.14)",
+     "y": 760,
+     "t0": 1.8,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“convém cumprirmos toda a {justiça}”",
+     "y": 920,
+     "t0": 3.0,
+     "size": 60,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 3:15",
+     "y": 1020,
+     "t0": 3.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "NO NOSSO LUGAR.",
+     "y": 1200,
+     "t0": 6.2,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "“contado com os transgressores” · ISAÍAS 53:12",
+     "y": 1330,
+     "t0": 6.6,
+     "size": 34,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "ceus",
+   "dur": 9.0,
+   "label": "MATEUS · 3:16",
+   "booms": [
+    0.5
+   ],
+   "narration": "Os céus se abriram, como Isaías clamou: oh, se rasgasses os céus e descesses! O Espírito desce como pomba sobre as águas. Muitos estudiosos notam aqui Gênesis um. É uma nova criação.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "OS CÉUS SE ABRIRAM",
+     "y": 520,
+     "t0": 0.5,
+     "size": 104,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Oh, se {rasgasses} os céus e descesses!”",
+     "y": 690,
+     "t0": 1.8,
+     "size": 56,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "ISAÍAS 64:1",
+     "y": 800,
+     "t0": 2.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "o Espírito desce como {pomba} sobre as águas",
+     "y": 950,
+     "t0": 3.6,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "como em GÊNESIS 1:2 (notam muitos estudiosos)",
+     "y": 1050,
+     "t0": 5.0,
+     "size": 32,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "NOVA CRIAÇÃO.",
+     "y": 1250,
+     "t0": 6.6,
+     "size": 140,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "voz",
+   "dur": 9.6,
+   "label": "MATEUS · 3:17",
+   "booms": [
+    0.6,
+    7.0
+   ],
+   "narration": "E a voz do Pai: este é o meu Filho amado, em quem me comprazo. Filho, do Salmo dois: o Rei. Comprazo, de Isaías quarenta e dois: o Servo. Pai, Filho e Espírito, juntos no Jordão.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Este é o meu {Filho amado}, em quem me comprazo”",
+     "y": 500,
+     "t0": 0.6,
+     "size": 62,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 3:17",
+     "y": 640,
+     "t0": 0.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "FILHO",
+     "y": 800,
+     "t0": 3.0,
+     "size": 96,
+     "color": "lime",
+     "x": 290,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Salmo 2:7 · o {Rei}",
+     "y": 890,
+     "t0": 3.2,
+     "size": 38,
+     "color": "cream",
+     "weight": 600,
+     "x": 290
+    },
+    {
+     "font": "anton",
+     "text": "COMPRAZO",
+     "y": 800,
+     "t0": 4.4,
+     "size": 96,
+     "color": "lime",
+     "x": 790,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Isaías 42:1 · o {Servo}",
+     "y": 890,
+     "t0": 4.6,
+     "size": 38,
+     "color": "cream",
+     "weight": 600,
+     "x": 790
+    },
+    {
+     "font": "mont",
+     "text": "o Pai {fala} · o Filho nas {águas} · o Espírito {desce}",
+     "y": 1070,
+     "t0": 6.0,
+     "size": 38,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "A TRINDADE INTEIRA.",
+     "y": 1250,
+     "t0": 7.0,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 8.8,
+   "label": "MATEUS · 3",
+   "booms": [
+    3.6
+   ],
+   "narration": "Jesus ainda não tinha feito nenhum milagre, e o Pai já disse: amado. Em Cristo, essa palavra também é para você. Comente amém, e envie para quem precisa ouvir isso.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Jesus ainda não tinha feito {nenhum milagre}.",
+     "y": 560,
+     "t0": 0.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 880
+    },
+    {
+     "font": "mont",
+     "text": "E o Pai já disse:",
+     "y": 720,
+     "t0": 2.0,
+     "size": 52,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "AMADO.",
+     "y": 900,
+     "t0": 3.0,
+     "size": 190,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Em Cristo, essa palavra é para {você}.",
+     "y": 1100,
+     "t0": 3.8,
+     "size": 52,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1380,
+     "t0": 5.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    }
+   ]
+  }
+ ]
+}
