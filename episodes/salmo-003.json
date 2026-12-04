@@ -1,0 +1,330 @@
+{
+ "id": "salmo-003",
+ "book": "Salmos",
+ "chapter": 3,
+ "title": "Acordei porque Deus me sustentou",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Davi passou a noite cercado de inimigos e mesmo assim dormiu, porque Deus era escudo ao redor dele. Se você acordou hoje, foi Ele quem te sustentou.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo3",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Bíblia"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 3",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Acordou e o problema de ontem continua aí? O Salmo três é para esta manhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "ACORDOU E O",
+     "y": 880,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "PROBLEMA",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 130,
+     "color": "red",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "CONTINUA AÍ?",
+     "y": 1140,
+     "t0": 1.6,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O Salmo 3 é para {esta manhã}.",
+     "y": 1320,
+     "t0": 3.0,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "escudo",
+   "dur": 8.0,
+   "label": "SALMO 3:2-3",
+   "narration": "Davi fugia do próprio filho, e muitos diziam: nem Deus vai te salvar. Mas ele ora: tu, Senhor, és escudo ao meu redor. Em hebraico, maguen: um escudo que cerca por todos os lados.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "“Não há salvação para ele em Deus.”",
+     "y": 520,
+     "t0": 0.2,
+     "size": 46,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 900
+    },
+    {
+     "font": "hebrew",
+     "text": "מָגֵן",
+     "y": 710,
+     "t0": 3.2,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "maguen · {escudo}",
+     "y": 870,
+     "t0": 3.8,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Tu, Senhor, és escudo ao meu redor”",
+     "y": 1060,
+     "t0": 2.2,
+     "size": 60,
+     "color": "lime",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "DE TODOS OS LADOS.",
+     "y": 1260,
+     "t0": 5.6,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "acordei",
+   "dur": 8.0,
+   "label": "SALMO 3:5",
+   "narration": "Naquela noite de guerra, Davi dormiu. Deitei, dormi e acordei, porque o Senhor me sustentou. Se você acordou hoje, foi ele.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Eu me deito e durmo; acordo, porque o Senhor me sustenta.”",
+     "y": 520,
+     "t0": 0.3,
+     "size": 54,
+     "color": "lime",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "DEITEI",
+     "y": 760,
+     "t0": 1.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "↓",
+     "y": 855,
+     "t0": 2.3,
+     "size": 50,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "DORMI",
+     "y": 940,
+     "t0": 2.6,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "↓",
+     "y": 1035,
+     "t0": 3.1,
+     "size": 50,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "ACORDEI",
+     "y": 1120,
+     "t0": 3.4,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Se você acordou hoje, {foi Ele}.",
+     "y": 1320,
+     "t0": 5.0,
+     "size": 50,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 3 · CRISTO",
+   "booms": [
+    2.6
+   ],
+   "narration": "Davi subiu o Monte das Oliveiras chorando, traído. Mil anos depois, Jesus subiu o mesmo monte, traído por um amigo. Muitos estudiosos notam: ele se deitou na morte e acordou ao terceiro dia.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "O mesmo monte. A mesma traição.",
+     "y": 550,
+     "t0": 0.3,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "2 Sm 15:30 · Lc 22:39",
+     "y": 650,
+     "t0": 0.8,
+     "size": 38,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 850,
+     "t0": 2.6,
+     "size": 230,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Deitou-se na morte. {Acordou} ao terceiro dia.",
+     "y": 1060,
+     "t0": 4.2,
+     "size": 48,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam o eco (1 Co 15:4)",
+     "y": 1200,
+     "t0": 5.2,
+     "size": 36,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 8.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, obrigado por me acordar. Sê o meu escudo hoje. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, obrigado por me acordar.",
+     "y": 580,
+     "t0": 0.4,
+     "size": 62,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "cardo_i",
+     "text": "Sê o meu escudo hoje.",
+     "y": 740,
+     "t0": 1.8,
+     "size": 56,
+     "color": "dim",
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 940,
+     "t0": 3.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 4.2,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 5.0,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 5.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
