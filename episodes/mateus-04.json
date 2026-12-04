@@ -1,0 +1,124 @@
+{
+ "id": "mateus-04",
+ "book": "Mateus",
+ "chapter": 4,
+ "title": "Jesus venceu o deserto que você vive",
+ "cover_time": 1.8,
+ "caption": "Cansado, com fome, sozinho e sendo tentado: Jesus esteve no seu deserto. Em Mateus 4 ele vence onde Israel caiu, com três frases de Deuteronômio, e depois acende uma luz na Galileia.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus4",
+  "#Jesus",
+  "#Tentação",
+  "#Bíblia",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 4 · EP 4/28",
+   "booms": [0.15, 3.0],
+   "narration": "Você está num deserto? Cansado, com fome, sem respostas? Jesus esteve aí. E venceu.",
+   "elements": [
+    {"font": "anton", "text": "VOCÊ ESTÁ", "y": 760, "t0": 0.15, "size": 140, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "NUM DESERTO?", "y": 920, "t0": 0.45, "size": 150, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "cansado · com fome · sem respostas", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "JESUS", "y": 940, "t0": 3.4, "size": 200, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "VENCEU O SEU.", "y": 1130, "t0": 4.2, "size": 120, "color": "cream", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "quarenta",
+   "dur": 9.0,
+   "label": "MATEUS · 4:1-2",
+   "booms": [5.4],
+   "narration": "Logo depois de ouvir: Filho amado, ele é levado ao deserto. Quarenta dias. Israel, chamado filho de Deus, passou quarenta anos no deserto e caiu. Jesus refaz a história de Israel. E não cai.",
+   "elements": [
+    {"font": "anton", "text": "40 DIAS", "y": 560, "t0": 0.3, "size": 125, "color": "lime", "glow": true, "x": 290, "anim": "pop"},
+    {"font": "mont", "text": "Jesus no deserto", "y": 680, "t0": 0.6, "size": 40, "color": "cream", "weight": 600, "x": 290},
+    {"font": "anton", "text": "40 ANOS", "y": 560, "t0": 2.4, "size": 125, "color": "dim", "x": 790, "anim": "pop"},
+    {"font": "mont", "text": "Israel no deserto", "y": 680, "t0": 2.7, "size": 40, "color": "dim", "weight": 500, "x": 790},
+    {"font": "cardo_i", "text": "“Israel é meu {filho}”", "y": 880, "t0": 3.6, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "ÊXODO 4:22", "y": 970, "t0": 3.8, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "Israel [caiu]. O Filho {não cai}.", "y": 1150, "t0": 5.4, "size": 56, "color": "cream", "weight": 700, "maxw": 920},
+    {"font": "anton", "text": "ELE REFAZ A HISTÓRIA.", "y": 1320, "t0": 6.4, "size": 96, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "escrito",
+   "dur": 9.4,
+   "label": "MATEUS · 4:4-10",
+   "booms": [0.6, 6.4],
+   "narration": "Três tentações. Três respostas. Todas começam com: está escrito. Guégraptai. E as três vêm de Deuteronômio, seis e oito, os capítulos que lembram o deserto de Israel.",
+   "elements": [
+    {"font": "mont", "text": "três vezes, a mesma arma:", "y": 470, "t0": 0.2, "size": 44, "color": "dim", "weight": 500},
+    {"font": "greek", "text": "γέγραπται", "y": 630, "t0": 0.6, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "guégraptai · “está escrito”", "y": 770, "t0": 1.2, "size": 44, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "DEUTERONÔMIO {8:3}", "y": 930, "t0": 3.2, "size": 44, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "DEUTERONÔMIO {6:16}", "y": 1010, "t0": 3.8, "size": 44, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "DEUTERONÔMIO {6:13}", "y": 1090, "t0": 4.4, "size": 44, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "O LIVRO DO DESERTO.", "y": 1290, "t0": 6.4, "size": 104, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "pao",
+   "dur": 9.2,
+   "label": "MATEUS · 4:3-4",
+   "booms": [5.6],
+   "narration": "Se és Filho de Deus, transforma pedras em pão. Ele tinha poder para isso. Mas responde: nem só de pão viverá o homem, mas de toda palavra que sai da boca de Deus.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Se és {Filho de Deus}, manda que estas pedras se tornem pães”", "y": 540, "t0": 0.3, "size": 58, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 4:3", "y": 700, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "ele tinha {poder} para isso", "y": 830, "t0": 3.0, "size": 44, "color": "dim", "weight": 500},
+    {"font": "cardo_i", "text": "“Nem só de pão viverá o homem, mas de toda {palavra} que sai da boca de Deus”", "y": 1060, "t0": 4.4, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 4:4 · DEUTERONÔMIO 8:3", "y": 1250, "t0": 4.8, "size": 32, "color": "lime", "weight": 600, "tracking": 4}
+   ]
+  },
+  {
+   "name": "reinos",
+   "dur": 9.0,
+   "label": "MATEUS · 4:8-10",
+   "booms": [6.0],
+   "narration": "No alto do monte, o diabo oferece todos os reinos do mundo, sem cruz. Jesus recusa o atalho. Vai receber toda autoridade, mas pela cruz, num outro monte, no fim de Mateus.",
+   "elements": [
+    {"font": "mont", "text": "o diabo oferece", "y": 470, "t0": 0.3, "size": 44, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "TODOS OS REINOS", "y": 610, "t0": 0.6, "size": 130, "color": "red", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "sem [cruz]", "y": 740, "t0": 1.8, "size": 52, "color": "cream", "weight": 700},
+    {"font": "anton", "text": "ELE RECUSA O ATALHO.", "y": 900, "t0": 3.0, "size": 96, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“Toda a {autoridade} me foi dada”", "y": 1110, "t0": 5.2, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:18 · outro monte, depois da cruz", "y": 1220, "t0": 5.5, "size": 32, "color": "lime", "weight": 600, "maxw": 960}
+   ]
+  },
+  {
+   "name": "luz",
+   "dur": 9.0,
+   "label": "MATEUS · 4:15-19",
+   "booms": [0.6, 6.0],
+   "narration": "Depois, ele vai para a Galileia dos gentios. Mateus cita Isaías nove: o povo que andava nas trevas viu grande luz. E Jesus chama pescadores: vinde após mim.",
+   "elements": [
+    {"font": "cardo_i", "text": "“O povo que estava em trevas viu {grande luz}”", "y": 520, "t0": 0.6, "size": 62, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 4:16 · ISAÍAS 9:2", "y": 660, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "tracking": 5},
+    {"font": "mont", "text": "na Galileia dos {gentios}", "y": 790, "t0": 2.6, "size": 46, "color": "dim", "weight": 500},
+    {"font": "cardo_i", "text": "“{Vinde} após mim, e eu vos farei pescadores de homens”", "y": 1010, "t0": 4.4, "size": 58, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 4:19", "y": 1140, "t0": 4.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "A LUZ CHEGOU.", "y": 1320, "t0": 6.0, "size": 130, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 4",
+   "booms": [2.4],
+   "narration": "O seu deserto não é o fim. Jesus venceu por você. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "O seu deserto não é o fim.", "y": 560, "t0": 0.3, "size": 54, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "ELE VENCEU", "y": 740, "t0": 1.6, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "POR VOCÊ.", "y": 900, "t0": 2.4, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1090, "t0": 3.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1280, "t0": 4.6, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1400, "t0": 5.0, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
