@@ -1,0 +1,86 @@
+{
+ "id": "salmo-005",
+ "book": "Salmos",
+ "chapter": 5,
+ "title": "Pela manhã, a minha voz",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Antes do celular, das notícias e das preocupações, Davi já tinha falado com Deus: pela manhã ouvirás a minha voz. E em Jesus a porta da casa de Deus está aberta para você hoje.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo5",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Oração"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 5",
+   "booms": [0.2],
+   "narration": "Bom dia. Pegou o celular antes de falar com Deus? O Salmo cinco ensina a começar o dia.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "PEGOU O CELULAR", "y": 880, "t0": 0.8, "size": 116, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "ANTES DE FALAR", "y": 1010, "t0": 1.1, "size": 116, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "COM DEUS?", "y": 1140, "t0": 1.5, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O Salmo 5 ensina a {começar o dia}.", "y": 1320, "t0": 3.0, "size": 50, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "manha",
+   "dur": 8.0,
+   "label": "SALMO 5:3",
+   "narration": "Davi diz: pela manhã ouvirás a minha voz. Em hebraico, atsapê: vou ficar de vigia. Como a sentinela na muralha, ele ora e fica esperando a resposta.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Pela manhã ouvirás a minha voz”", "y": 520, "t0": 0.3, "size": 60, "color": "lime", "maxw": 900},
+    {"font": "hebrew", "text": "אֲצַפֶּה", "y": 730, "t0": 2.2, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "atsapê · {vigiarei}, como sentinela", "y": 890, "t0": 2.8, "size": 46, "color": "cream", "weight": 600, "maxw": 960},
+    {"font": "anton", "text": "ORAR", "y": 1080, "t0": 4.4, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "E ESPERAR.", "y": 1210, "t0": 5.2, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "casa",
+   "dur": 7.5,
+   "label": "SALMO 5:7",
+   "narration": "E por que Davi ousa entrar? Não por ser bom. Ele diz: pela grandeza da tua bondade entrarei em tua casa.",
+   "elements": [
+    {"font": "mont", "text": "Por que Davi ousa entrar?", "y": 540, "t0": 0.3, "size": 50, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "NÃO POR SER BOM.", "y": 740, "t0": 1.6, "size": 96, "color": "red", "anim": "pop"},
+    {"font": "cardo_i", "text": "“pela grandeza da tua benignidade entrarei em tua casa”", "y": 980, "t0": 3.2, "size": 56, "color": "lime", "maxw": 900},
+    {"font": "mont", "text": "Pela {bondade} de Deus.", "y": 1220, "t0": 5.0, "size": 52, "color": "cream", "weight": 700}
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 5 · CRISTO",
+   "booms": [2.2],
+   "narration": "Jesus também começava o dia assim: de madrugada, saiu para orar. E pelo sangue dele, a porta da casa de Deus está aberta para você hoje.",
+   "elements": [
+    {"font": "mont", "text": "De madrugada, foi orar (Mc 1:35).", "y": 560, "t0": 0.3, "size": 46, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "JESUS", "y": 800, "t0": 2.2, "size": 230, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Pelo sangue dele, a {porta está aberta}.", "y": 1000, "t0": 3.6, "size": 48, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "cardo_i", "text": "“ousadia para entrar” (Hb 10:19)", "y": 1180, "t0": 5.0, "size": 52, "color": "lime", "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 8.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [0.4],
+   "narration": "Senhor, a minha primeira palavra hoje é para ti. Eu oro e espero a tua resposta. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, a minha primeira palavra hoje é para ti.", "y": 580, "t0": 0.4, "size": 56, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Eu oro e espero a tua resposta.", "y": 760, "t0": 2.2, "size": 52, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 940, "t0": 3.6, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 4.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.2, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 5.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
