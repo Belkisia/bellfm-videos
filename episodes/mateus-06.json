@@ -1,0 +1,125 @@
+{
+ "id": "mateus-06",
+ "book": "Mateus",
+ "chapter": 6,
+ "title": "Ansiedade não se vence com força, mas com um Pai",
+ "cover_time": 1.8,
+ "caption": "A ansiedade não te deixa dormir? Em Mateus 6 Jesus ensina a chamar Deus de Pai, a pedir o pão de hoje e a buscar primeiro o reino. E no Getsêmani ele mesmo orou: seja feita a tua vontade.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus6",
+  "#PaiNosso",
+  "#Ansiedade",
+  "#Jesus",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 6 · EP 6/28",
+   "booms": [0.15, 3.0],
+   "narration": "A ansiedade não te deixa dormir? Contas, notícias, o amanhã? Em Mateus seis, Jesus fala direto com o seu coração aflito.",
+   "elements": [
+    {"font": "anton", "text": "A ANSIEDADE", "y": 760, "t0": 0.15, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "NÃO TE DEIXA", "y": 910, "t0": 0.45, "size": 120, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "DORMIR?", "y": 1060, "t0": 0.75, "size": 140, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "contas · notícias · o amanhã", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "JESUS", "y": 940, "t0": 3.4, "size": 200, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "FALA COM VOCÊ.", "y": 1130, "t0": 4.2, "size": 110, "color": "cream", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "secreto",
+   "dur": 8.5,
+   "label": "MATEUS · 6:1-18",
+   "booms": [4.8],
+   "narration": "Esmola, oração, jejum. Três vezes o mesmo refrão: teu Pai, que vê em secreto. A vida com Deus não é palco. É um Pai que te vê quando ninguém vê.",
+   "elements": [
+    {"font": "mont", "text": "esmola · oração · jejum", "y": 500, "t0": 0.3, "size": 50, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "3×", "y": 660, "t0": 1.2, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“teu Pai, que {vê em secreto}”", "y": 830, "t0": 1.8, "size": 64, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 6:4 · 6:6 · 6:18", "y": 950, "t0": 2.1, "size": 32, "color": "lime", "weight": 600, "tracking": 5},
+    {"font": "anton", "text": "NÃO É PALCO.", "y": 1140, "t0": 4.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "é um {Pai} que te vê", "y": 1270, "t0": 5.4, "size": 48, "color": "cream", "weight": 600}
+   ]
+  },
+  {
+   "name": "painosso",
+   "dur": 8.5,
+   "label": "MATEUS · 6:9",
+   "booms": [0.6, 5.0],
+   "narration": "Então ele ensina: Pai nosso. Ninguém chamava Deus assim com tanta intimidade. Jesus divide com você o direito que é dele, o de Filho.",
+   "elements": [
+    {"font": "cardo_b", "text": "“{Pai nosso}, que estás nos céus”", "y": 540, "t0": 0.4, "size": 70, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 6:9", "y": 670, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "o Filho divide com você", "y": 880, "t0": 2.6, "size": 48, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "O DIREITO DE FILHO.", "y": 1040, "t0": 3.2, "size": 104, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“clamamos: {Aba, Pai}”", "y": 1220, "t0": 5.0, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "ROMANOS 8:15", "y": 1320, "t0": 5.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "pao",
+   "dur": 9.0,
+   "label": "MATEUS · 6:11",
+   "booms": [0.8, 5.6],
+   "narration": "O pão nosso de cada dia. A palavra grega é epiúsios, quase não existe fora dos Evangelhos. Muitos estudiosos notam o eco do maná: pão só para hoje. E Jesus diria: eu sou o pão da vida.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o {pão nosso} de cada dia”", "y": 480, "t0": 0.3, "size": 62, "color": "cream", "maxw": 920},
+    {"font": "greek", "text": "ἐπιούσιος", "y": 660, "t0": 0.8, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "epiúsios · palavra raríssima", "y": 800, "t0": 1.4, "size": 44, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "muitos estudiosos notam: eco do {maná}", "y": 920, "t0": 3.0, "size": 42, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "ÊXODO 16", "y": 1000, "t0": 3.3, "size": 30, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "cardo_b", "text": "“Eu sou o {pão da vida}”", "y": 1180, "t0": 5.6, "size": 70, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "JOÃO 6:35", "y": 1300, "t0": 5.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "getsemani",
+   "dur": 8.5,
+   "label": "MATEUS · 6:10 · 26:42",
+   "booms": [0.6, 5.0],
+   "narration": "Seja feita a tua vontade. Mais tarde, no Getsêmani, Jesus orou essas mesmas palavras, angustiado, antes da cruz. Ele não só ensinou a oração. Ele viveu a oração.",
+   "elements": [
+    {"font": "mont", "text": "MATEUS 6:10", "y": 470, "t0": 0.2, "size": 34, "color": "dim", "weight": 600, "tracking": 6},
+    {"font": "cardo_b", "text": "“{seja feita} a tua vontade”", "y": 570, "t0": 0.6, "size": 66, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "GETSÊMANI · MATEUS 26:42", "y": 760, "t0": 2.2, "size": 34, "color": "dim", "weight": 600, "tracking": 4},
+    {"font": "cardo_b", "text": "“{faça-se} a tua vontade”", "y": 860, "t0": 2.6, "size": 66, "color": "cream", "maxw": 920},
+    {"font": "anton", "text": "ELE VIVEU", "y": 1080, "t0": 5.0, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "A ORAÇÃO.", "y": 1230, "t0": 5.4, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "merimna",
+   "dur": 9.0,
+   "label": "MATEUS · 6:25-34",
+   "booms": [0.8, 5.6],
+   "narration": "Não andeis ansiosos. O verbo merimnáo aparece seis vezes neste trecho. Olhai as aves, olhai os lírios: vosso Pai sabe. Buscai primeiro o reino, e o resto vem junto.",
+   "elements": [
+    {"font": "cardo_i", "text": "“{Não andeis ansiosos}”", "y": 480, "t0": 0.3, "size": 66, "color": "cream", "maxw": 920},
+    {"font": "greek", "text": "μεριμνάω", "y": 650, "t0": 0.8, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "merimnáo · [6×] em dez versículos", "y": 790, "t0": 1.4, "size": 44, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "aves · lírios · {vosso Pai sabe}", "y": 920, "t0": 3.0, "size": 44, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "BUSCAI PRIMEIRO", "y": 1100, "t0": 5.6, "size": 104, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "O REINO.", "y": 1240, "t0": 6.0, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "MATEUS 6:33", "y": 1350, "t0": 6.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 6",
+   "booms": [2.4],
+   "narration": "Ansiedade não se vence com força. Se vence com um Pai. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "Ansiedade não se vence com força.", "y": 560, "t0": 0.3, "size": 50, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "VOCÊ TEM", "y": 740, "t0": 1.6, "size": 140, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "UM PAI.", "y": 900, "t0": 2.4, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1090, "t0": 3.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1280, "t0": 4.6, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1400, "t0": 5.0, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
