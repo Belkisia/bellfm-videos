@@ -1,0 +1,124 @@
+{
+ "id": "mateus-07",
+ "book": "Mateus",
+ "chapter": 7,
+ "title": "Quando a tempestade chega, sua casa fica de pé?",
+ "cover_time": 1.8,
+ "caption": "Doença, demissão, crise em família: a tempestade chega para todos. Em Mateus 7 Jesus termina o Sermão do Monte dizendo que quem ouve as palavras DELE e as pratica está firme na rocha. E a rocha é Ele.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus7",
+  "#SermãoDoMonte",
+  "#CasaNaRocha",
+  "#Jesus",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 7 · EP 7/28",
+   "booms": [0.15, 3.0],
+   "narration": "Quando a tempestade chega, a sua casa fica de pé? Doença, demissão, briga em família. Mateus sete responde.",
+   "elements": [
+    {"font": "anton", "text": "QUANDO A", "y": 760, "t0": 0.15, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "TEMPESTADE", "y": 910, "t0": 0.45, "size": 140, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "CHEGA...", "y": 1060, "t0": 0.75, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "doença · demissão · família", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "SUA CASA", "y": 930, "t0": 3.3, "size": 150, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "FICA DE PÉ?", "y": 1110, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "trave",
+   "dur": 8.5,
+   "label": "MATEUS · 7:3-5",
+   "booms": [1.2, 5.2],
+   "narration": "Primeiro, Jesus fala de julgar. O cisco no olho do irmão, a trave no seu. Em grego, dokós: uma viga de telhado. Um exagero de propósito, para rirmos de nós mesmos.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o {cisco} no olho do teu irmão”", "y": 500, "t0": 0.3, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "cardo_i", "text": "“a [trave] no teu”", "y": 610, "t0": 1.2, "size": 66, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 7:3", "y": 700, "t0": 1.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "greek", "text": "δοκός", "y": 880, "t0": 3.0, "size": 140, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "dokós · uma {viga de telhado}", "y": 1030, "t0": 3.5, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "EXAGERO DE PROPÓSITO.", "y": 1210, "t0": 5.2, "size": 92, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "pedi",
+   "dur": 8.5,
+   "label": "MATEUS · 7:7-11",
+   "booms": [0.4, 5.0],
+   "narration": "Pedi, buscai, batei. No grego, os verbos estão no presente: continue pedindo, continue batendo. Porque o Pai dá boas coisas aos que lhe pedem.",
+   "elements": [
+    {"font": "anton", "text": "PEDI · BUSCAI · BATEI", "y": 520, "t0": 0.4, "size": 88, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "MATEUS 7:7", "y": 620, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "verbos no presente contínuo", "y": 790, "t0": 2.0, "size": 44, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "CONTINUE PEDINDO.", "y": 920, "t0": 2.6, "size": 100, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "cardo_b", "text": "“o Pai dará {boas coisas}”", "y": 1150, "t0": 5.0, "size": 66, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 7:11", "y": 1260, "t0": 5.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "porta",
+   "dur": 7.5,
+   "label": "MATEUS · 7:13-14",
+   "booms": [0.5, 4.4],
+   "narration": "Entrai pela porta estreita. Não é um caminho de esforço heroico. Jesus mesmo diria: Eu sou a porta.",
+   "elements": [
+    {"font": "cardo_b", "text": "“Entrai pela {porta estreita}”", "y": 540, "t0": 0.4, "size": 68, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 7:13", "y": 660, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "não é esforço heroico", "y": 850, "t0": 2.3, "size": 48, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "A PORTA", "y": 1030, "t0": 4.4, "size": 150, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "É JESUS.", "y": 1190, "t0": 4.8, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "“Eu sou a porta” · JOÃO 10:9", "y": 1320, "t0": 5.2, "size": 36, "color": "cream", "weight": 600}
+   ]
+  },
+  {
+   "name": "juiz",
+   "dur": 8.5,
+   "label": "MATEUS · 7:21-23",
+   "booms": [0.5, 4.6],
+   "narration": "Naquele dia, muitos dirão: Senhor, Senhor. E quem responde é o próprio Jesus. O pregador do monte se apresenta como o juiz final da história.",
+   "elements": [
+    {"font": "mont", "text": "“naquele dia”", "y": 470, "t0": 0.2, "size": 44, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "SENHOR, SENHOR!", "y": 600, "t0": 0.5, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "MATEUS 7:22", "y": 710, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "quem responde é {Jesus}", "y": 880, "t0": 2.4, "size": 48, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "O PREGADOR", "y": 1070, "t0": 4.6, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "É O JUIZ.", "y": 1220, "t0": 5.0, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "rocha",
+   "dur": 10.0,
+   "label": "MATEUS · 7:24-29",
+   "booms": [0.6, 6.4],
+   "narration": "Quem ouve estas minhas palavras e as pratica edificou sobre a rocha. Muitos estudiosos notam: Jesus põe as próprias palavras no lugar da Lei. E Paulo diria: a pedra era Cristo.",
+   "elements": [
+    {"font": "cardo_i", "text": "“quem ouve {estas minhas palavras}”", "y": 480, "t0": 0.3, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 7:24", "y": 590, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "SOBRE A ROCHA", "y": 740, "t0": 1.6, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "muitos estudiosos notam:", "y": 900, "t0": 3.2, "size": 40, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "as palavras dele no lugar da {Lei}", "y": 970, "t0": 3.5, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_b", "text": "“a {pedra} era Cristo”", "y": 1180, "t0": 6.4, "size": 76, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "1 CORÍNTIOS 10:4", "y": 1300, "t0": 6.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 7",
+   "booms": [2.4],
+   "narration": "A tempestade vem para todos. Mas quem está na Rocha não cai. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "A tempestade vem para todos.", "y": 560, "t0": 0.3, "size": 50, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "NA ROCHA", "y": 740, "t0": 1.6, "size": 140, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "NÃO CAI.", "y": 900, "t0": 2.4, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1090, "t0": 3.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1280, "t0": 4.6, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1400, "t0": 5.0, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
