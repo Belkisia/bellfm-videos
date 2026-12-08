@@ -1,0 +1,530 @@
+{
+ "id": "mateus-08",
+ "book": "Mateus",
+ "chapter": 8,
+ "title": "Sujo demais para Deus chegar perto?",
+ "cover_time": 1.8,
+ "caption": "Tem gente que acha que é sujo demais para Deus chegar perto. Em Mateus 8 Jesus estende a mão e TOCA um leproso: a pureza dele é que contagia. E o mesmo Jesus acalma a tempestade com uma palavra.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus8",
+  "#Jesus",
+  "#Graça",
+  "#FéCristã",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 8 · EP 8/28",
+   "booms": [
+    0.15,
+    3.0
+   ],
+   "narration": "Você se sente sujo demais para Deus chegar perto? Culpa, vergonha, passado. Mateus oito responde.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "SUJO",
+     "y": 760,
+     "t0": 0.15,
+     "size": 150,
+     "color": "red",
+     "glow": true,
+     "t1": 2.9,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DEMAIS",
+     "y": 920,
+     "t0": 0.45,
+     "size": 140,
+     "color": "cream",
+     "t1": 2.9,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "PARA DEUS?",
+     "y": 1070,
+     "t0": 0.75,
+     "size": 130,
+     "color": "cream",
+     "t1": 2.9,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "culpa · vergonha · passado",
+     "y": 760,
+     "t0": 3.0,
+     "size": 46,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "MATEUS 8",
+     "y": 930,
+     "t0": 3.3,
+     "size": 150,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "RESPONDE.",
+     "y": 1110,
+     "t0": 3.9,
+     "size": 140,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "leproso",
+   "dur": 9.0,
+   "label": "MATEUS · 8:1-4",
+   "booms": [
+    1.4,
+    5.6
+   ],
+   "narration": "Um leproso se ajoelha: Senhor, se quiseres, podes me purificar. Jesus estende a mão e toca nele. Pela Lei, quem tocava um leproso ficava impuro. Aqui é o contrário: a pureza de Jesus é que contagia.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“se {quiseres}, podes purificar-me”",
+     "y": 500,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:2",
+     "y": 600,
+     "t0": 0.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "JESUS TOCA.",
+     "y": 760,
+     "t0": 1.4,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "pela Lei, tocar um leproso = ficar [impuro]",
+     "y": 920,
+     "t0": 3.0,
+     "size": 40,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "LEVÍTICO 13:45-46",
+     "y": 990,
+     "t0": 3.3,
+     "size": 30,
+     "color": "dim",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "A PUREZA DELE",
+     "y": 1170,
+     "t0": 5.6,
+     "size": 100,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "CONTAGIA.",
+     "y": 1310,
+     "t0": 6.0,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "centuriao",
+   "dur": 8.5,
+   "label": "MATEUS · 8:5-13",
+   "booms": [
+    0.5,
+    4.8
+   ],
+   "narration": "Depois, um oficial romano, um estrangeiro, pede: dize somente uma palavra. E Jesus anuncia: muitos virão do oriente e do ocidente para a mesa com Abraão.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "um oficial {romano}",
+     "y": 480,
+     "t0": 0.2,
+     "size": 46,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_b",
+     "text": "“dize {somente uma palavra}”",
+     "y": 600,
+     "t0": 0.5,
+     "size": 66,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:8",
+     "y": 710,
+     "t0": 0.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“muitos virão do {oriente} e do {ocidente}”",
+     "y": 920,
+     "t0": 3.2,
+     "size": 56,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:11",
+     "y": 1030,
+     "t0": 3.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "LUGAR NA MESA",
+     "y": 1200,
+     "t0": 4.8,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "PARA VOCÊ.",
+     "y": 1340,
+     "t0": 5.2,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "isaias",
+   "dur": 8.0,
+   "label": "MATEUS · 8:16-17",
+   "booms": [
+    0.6,
+    4.6
+   ],
+   "narration": "E Mateus explica com Isaías cinquenta e três: Ele tomou as nossas enfermidades e carregou as nossas doenças. É o Servo que carrega o nosso peso.",
+   "elements": [
+    {
+     "font": "cardo_b",
+     "text": "“Ele tomou as nossas {enfermidades}”",
+     "y": 500,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "cardo_b",
+     "text": "“e carregou as nossas {doenças}”",
+     "y": 660,
+     "t0": 1.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:17 · ISAÍAS 53:4",
+     "y": 790,
+     "t0": 1.7,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "o Servo sofredor",
+     "y": 940,
+     "t0": 3.2,
+     "size": 48,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "ELE CARREGA",
+     "y": 1100,
+     "t0": 4.6,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "O SEU PESO.",
+     "y": 1250,
+     "t0": 5.0,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "tempestade",
+   "dur": 8.5,
+   "label": "MATEUS · 8:23-26",
+   "booms": [
+    0.5,
+    4.6
+   ],
+   "narration": "No mar, um grande tremor: em grego, seismós mégas. Jesus dorme. Ele repreende o vento, e vem uma grande calmaria: galênê megálê. Grande tempestade, maior calmaria.",
+   "elements": [
+    {
+     "font": "greek",
+     "text": "σεισμὸς μέγας",
+     "y": 560,
+     "t0": 0.5,
+     "size": 110,
+     "color": "red",
+     "glow": true,
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "seismós mégas · um {grande tremor}",
+     "y": 690,
+     "t0": 0.9,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:24",
+     "y": 760,
+     "t0": 1.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "γαλήνη μεγάλη",
+     "y": 1000,
+     "t0": 4.6,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "galênê megálê · uma {grande calmaria}",
+     "y": 1130,
+     "t0": 5.0,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:26",
+     "y": 1200,
+     "t0": 5.2,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "quem",
+   "dur": 8.5,
+   "label": "MATEUS · 8:27",
+   "booms": [
+    0.5,
+    5.0
+   ],
+   "narration": "Quem é este, que até os ventos e o mar lhe obedecem? O Salmo cento e sete responde: é o Senhor quem faz cessar a tormenta. Muitos estudiosos notam: Mateus quer que a gente veja Deus dentro do barco.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "QUEM É ESTE?",
+     "y": 520,
+     "t0": 0.5,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 8:27",
+     "y": 630,
+     "t0": 0.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“o Senhor fez cessar a {tormenta}”",
+     "y": 800,
+     "t0": 2.2,
+     "size": 60,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "SALMO 107:29",
+     "y": 900,
+     "t0": 2.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam:",
+     "y": 1060,
+     "t0": 4.4,
+     "size": 40,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "DEUS NO BARCO.",
+     "y": 1200,
+     "t0": 5.0,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "maxw": 960
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 8",
+   "booms": [
+    2.4
+   ],
+   "narration": "Você não é sujo demais para Ele tocar. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Você não é sujo demais",
+     "y": 560,
+     "t0": 0.3,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "ELE TOCA",
+     "y": 740,
+     "t0": 1.6,
+     "size": 140,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "VOCÊ.",
+     "y": 900,
+     "t0": 2.4,
+     "size": 150,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1090,
+     "t0": 3.4,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1280,
+     "t0": 4.6,
+     "size": 96,
+     "color": "cream",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1400,
+     "t0": 5.0,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 960
+    }
+   ]
+  }
+ ]
+}
