@@ -1,0 +1,315 @@
+{
+ "id": "salmo-007",
+ "book": "Salmos",
+ "chapter": 7,
+ "title": "Acusado injustamente? Deus é o juiz",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Quando falam mal de você, a primeira reação é se defender. Davi correu para Deus: em ti me refugio, Deus é justo juiz. E Jesus, acusado sem culpa, entregou a sua causa ao Pai.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo7",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Fé"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 7",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Falaram mal de você? Foi acusado injustamente? O Salmo sete é para hoje.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "FALARAM MAL",
+     "y": 880,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DE VOCÊ?",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 130,
+     "color": "red",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "LEVE A DEUS.",
+     "y": 1140,
+     "t0": 1.6,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O Salmo 7 é {para hoje}.",
+     "y": 1320,
+     "t0": 3.0,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 7.5,
+   "label": "SALMO 7:1",
+   "narration": "Davi foi caluniado. E a primeira coisa que ele faz não é se defender: é correr para Deus. Em hebraico, rassíti: eu me abriguei em ti.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Senhor, meu Deus, em ti me refugio”",
+     "y": 540,
+     "t0": 0.3,
+     "size": 58,
+     "color": "lime",
+     "maxw": 900
+    },
+    {
+     "font": "hebrew",
+     "text": "חָסִיתִי",
+     "y": 760,
+     "t0": 2.6,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "chasíti · {eu me abriguei} em ti",
+     "y": 920,
+     "t0": 3.2,
+     "size": 46,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "ANTES DE SE DEFENDER,",
+     "y": 1130,
+     "t0": 5.0,
+     "size": 84,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "CORRA PARA DEUS.",
+     "y": 1240,
+     "t0": 5.5,
+     "size": 96,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 7:10-11",
+   "narration": "E Davi descansa: Deus é o meu escudo. Deus é justo juiz. Você não precisa ganhar todas as discussões. O juiz é ele.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“O meu escudo está em Deus…",
+     "y": 540,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "cardo_i",
+     "text": "Deus é justo juiz”",
+     "y": 650,
+     "t0": 1.6,
+     "size": 58,
+     "color": "lime",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "VOCÊ NÃO PRECISA",
+     "y": 880,
+     "t0": 3.0,
+     "size": 104,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "VENCER TODA BRIGA.",
+     "y": 1000,
+     "t0": 3.4,
+     "size": 104,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 980
+    },
+    {
+     "font": "anton",
+     "text": "O JUIZ É ELE.",
+     "y": 1200,
+     "t0": 5.0,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 7 · CRISTO",
+   "booms": [
+    1.8
+   ],
+   "narration": "Jesus viveu este Salmo. Acusado sem culpa, não revidou: entregou a causa ao justo juiz. Primeira de Pedro, dois, vinte e três.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Acusado sem culpa, Ele não revidou:",
+     "y": 600,
+     "t0": 0.3,
+     "size": 48,
+     "color": "cream",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 800,
+     "t0": 1.8,
+     "size": 230,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“entregava-se àquele que julga justamente”",
+     "y": 1010,
+     "t0": 3.2,
+     "size": 54,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "1 Pedro 2:23",
+     "y": 1130,
+     "t0": 3.6,
+     "size": 40,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "Em Cristo, sua causa está {em boas mãos}.",
+     "y": 1290,
+     "t0": 5.2,
+     "size": 50,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 8.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, eu me refugio em ti. Entrego a minha causa nas tuas mãos e solto a vontade de revidar. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, eu me refugio em ti.",
+     "y": 580,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "cardo_i",
+     "text": "Entrego a minha causa nas tuas mãos.",
+     "y": 760,
+     "t0": 2.0,
+     "size": 52,
+     "color": "dim",
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 940,
+     "t0": 3.8,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 4.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 5.4,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 5.8,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
