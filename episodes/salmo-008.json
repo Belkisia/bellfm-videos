@@ -1,0 +1,69 @@
+{
+ "id": "salmo-008",
+ "book": "Salmos",
+ "chapter": 8,
+ "title": "Se sentindo pequeno? Deus se lembra de você",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Debaixo do céu estrelado, Davi se sentiu pequeno: que é o homem, para que dele te lembres? Deus não só se lembra de você, ele coroa. E Hebreus 2 mostra essa coroa na cabeça de Jesus.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo8", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Fé"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 8", "booms": [0.2],
+   "narration": "Bom dia. Se sentindo pequeno hoje? O Salmo oito diz: Deus se lembra de você.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "SE SENTINDO", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "PEQUENO?", "y": 1000, "t0": 1.1, "size": 130, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "DEUS SE LEMBRA", "y": 1170, "t0": 1.8, "size": 104, "color": "lime", "glow": true, "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "DE VOCÊ.", "y": 1285, "t0": 2.1, "size": 104, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 8:3-4",
+   "narration": "Davi olha o céu da noite e se sente pequeno: que é o homem, para que dele te lembres? A palavra hebraica é enóche: o homem frágil, mortal. E mesmo assim, lembrado.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Quando contemplo os teus céus… que é o homem, para que dele te lembres?”", "y": 560, "t0": 0.3, "size": 54, "color": "lime", "maxw": 900},
+    {"font": "hebrew", "text": "אֱנוֹשׁ", "y": 820, "t0": 3.0, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "enósh · o homem {frágil}, mortal", "y": 980, "t0": 3.6, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "PEQUENO.", "y": 1170, "t0": 5.2, "size": 110, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "E LEMBRADO.", "y": 1290, "t0": 5.8, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 8:5",
+   "narration": "E Deus não só lembra: ele coroa. De glória e de honra o coroaste. Repare: o Salmo começa e termina com a mesma frase. Quão magnífico é o teu nome. Você está no meio, cercado pela glória dele.",
+   "elements": [
+    {"font": "cardo_i", "text": "“de glória e de honra o coroaste”", "y": 540, "t0": 0.3, "size": 58, "color": "lime", "maxw": 900},
+    {"font": "mont", "text": "O Salmo {começa e termina} igual:", "y": 760, "t0": 3.0, "size": 46, "color": "cream", "weight": 600},
+    {"font": "cardo_i", "text": "“Quão magnífico é o teu nome!”", "y": 880, "t0": 3.6, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "versículos 1 e 9", "y": 980, "t0": 4.0, "size": 38, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "VOCÊ ESTÁ NO MEIO,", "y": 1170, "t0": 5.6, "size": 96, "color": "cream", "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "CERCADO DE GLÓRIA.", "y": 1285, "t0": 6.0, "size": 96, "color": "lime", "glow": true, "anim": "pop", "maxw": 980}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 8 · CRISTO", "booms": [1.8],
+   "narration": "A carta aos Hebreus lê este Salmo e vê Jesus, coroado de glória e de honra. Ele se fez pequeno para te coroar. Hebreus, dois, nove.",
+   "elements": [
+    {"font": "mont", "text": "Hebreus lê este Salmo e vê:", "y": 600, "t0": 0.3, "size": 48, "color": "cream", "weight": 500, "maxw": 940},
+    {"font": "anton", "text": "JESUS", "y": 800, "t0": 1.8, "size": 230, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“vemos Jesus… coroado de glória e de honra”", "y": 1010, "t0": 3.0, "size": 54, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "Hebreus 2:9", "y": 1130, "t0": 3.4, "size": 40, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "Ele se fez pequeno para {te coroar}.", "y": 1290, "t0": 5.0, "size": 50, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 8.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, obrigado por te lembrares de mim. Quão magnífico é o teu nome. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, tu te lembras de mim.", "y": 580, "t0": 0.4, "size": 56, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Quão magnífico é o teu nome!", "y": 760, "t0": 2.2, "size": 52, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 940, "t0": 3.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 4.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 5.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
