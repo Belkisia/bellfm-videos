@@ -1,0 +1,121 @@
+{
+ "id": "mateus-09",
+ "book": "Mateus",
+ "chapter": 9,
+ "title": "Cansado e sem rumo? Jesus se comove",
+ "cover_time": 1.8,
+ "caption": "Cansado, abatido, sem rumo? Em Mateus 9 Jesus olha para a multidão e se comove até as entranhas: ovelhas sem pastor. Ele perdoa o paralítico, chama um cobrador de impostos e é o Bom Pastor prometido.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus9",
+  "#Jesus",
+  "#BomPastor",
+  "#FéCristã",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 9 · EP 9/28",
+   "booms": [0.15, 3.0],
+   "narration": "Você anda cansado, abatido, sem rumo? Mateus nove mostra o que Jesus sente quando olha para você.",
+   "elements": [
+    {"font": "anton", "text": "CANSADO", "y": 780, "t0": 0.15, "size": 150, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "E SEM RUMO?", "y": 950, "t0": 0.5, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "o que Jesus sente", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "QUANDO OLHA", "y": 930, "t0": 3.3, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "PARA VOCÊ.", "y": 1100, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "paralitico",
+   "dur": 9.0,
+   "label": "MATEUS · 9:1-8",
+   "booms": [1.2, 5.4],
+   "narration": "Trazem um paralítico. Jesus diz primeiro: tem ânimo, filho, os teus pecados estão perdoados. Só Deus perdoa pecados. E Jesus se chama o Filho do Homem, o Rei de Daniel sete, com autoridade na terra.",
+   "elements": [
+    {"font": "cardo_i", "text": "“tem ânimo, filho; os teus pecados estão {perdoados}”", "y": 520, "t0": 0.3, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 9:2", "y": 680, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "só Deus perdoa pecados", "y": 840, "t0": 2.8, "size": 46, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "O FILHO DO HOMEM", "y": 1020, "t0": 5.4, "size": 100, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "MATEUS 9:6 · DANIEL 7:13-14", "y": 1130, "t0": 5.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "AUTORIDADE NA TERRA", "y": 1280, "t0": 6.2, "size": 84, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "mateus",
+   "dur": 8.5,
+   "label": "MATEUS · 9:9-13",
+   "booms": [0.6, 5.0],
+   "narration": "Depois Jesus vê um cobrador de impostos e diz: segue-me. É o próprio Mateus, contando a sua história. E Jesus cita Oseias: misericórdia quero, e não sacrifício.",
+   "elements": [
+    {"font": "mont", "text": "um {cobrador de impostos}", "y": 480, "t0": 0.2, "size": 46, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "“SEGUE-ME.”", "y": 630, "t0": 0.6, "size": 140, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "MATEUS 9:9 · o autor fala de si mesmo", "y": 750, "t0": 1.0, "size": 34, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_b", "text": "“{misericórdia} quero, e não sacrifício”", "y": 1000, "t0": 4.0, "size": 62, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 9:13 · OSEIAS 6:6", "y": 1150, "t0": 4.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "mulher",
+   "dur": 8.5,
+   "label": "MATEUS · 9:20-22",
+   "booms": [0.6, 5.0],
+   "narration": "Uma mulher, doze anos doente, toca a orla do manto dele: em grego, kráspedon, a franja que a Lei mandava usar. E ouve: tem ânimo, filha, a tua fé te salvou.",
+   "elements": [
+    {"font": "mont", "text": "{doze anos} doente", "y": 470, "t0": 0.2, "size": 46, "color": "dim", "weight": 600},
+    {"font": "greek", "text": "κράσπεδον", "y": 620, "t0": 0.6, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "kráspedon · a {orla} do manto", "y": 750, "t0": 1.0, "size": 42, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 9:20 · NÚMEROS 15:38", "y": 820, "t0": 1.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "cardo_i", "text": "“tem ânimo, {filha}; a tua fé te salvou”", "y": 1060, "t0": 4.6, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 9:22", "y": 1180, "t0": 4.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "compaixao",
+   "dur": 9.0,
+   "label": "MATEUS · 9:36",
+   "booms": [0.6, 5.2],
+   "narration": "Então Jesus vê as multidões cansadas e abatidas, como ovelhas sem pastor. E se comove: esplanknísthe, um amor que mexe nas entranhas.",
+   "elements": [
+    {"font": "cardo_i", "text": "“cansadas e abatidas, como ovelhas {sem pastor}”", "y": 520, "t0": 0.3, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 9:36", "y": 680, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "greek", "text": "ἐσπλαγχνίσθη", "y": 900, "t0": 3.2, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "esplanknísthe · {comoveu-se} nas entranhas", "y": 1030, "t0": 3.6, "size": 40, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ELE SENTE.", "y": 1230, "t0": 5.2, "size": 140, "color": "cream", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "pastor",
+   "dur": 8.5,
+   "label": "EZEQUIEL · 34:23",
+   "booms": [0.6, 5.0],
+   "narration": "Deus tinha prometido em Ezequiel: porei sobre elas um só pastor, o meu servo Davi. Muitos estudiosos notam: os cegos neste capítulo gritam Filho de Davi. O Pastor prometido chegou.",
+   "elements": [
+    {"font": "cardo_b", "text": "“porei sobre elas {um só pastor}… o meu servo Davi”", "y": 520, "t0": 0.4, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "EZEQUIEL 34:23", "y": 680, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam:", "y": 840, "t0": 3.0, "size": 40, "color": "dim", "weight": 600},
+    {"font": "cardo_i", "text": "“{Filho de Davi}, tem compaixão de nós!”", "y": 940, "t0": 3.3, "size": 54, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 9:27", "y": 1040, "t0": 3.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "O PASTOR", "y": 1200, "t0": 5.0, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "CHEGOU.", "y": 1340, "t0": 5.4, "size": 130, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 9",
+   "booms": [2.4],
+   "narration": "Você não está sem pastor. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "Você não está sem pastor", "y": 560, "t0": 0.3, "size": 50, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "ELE CUIDA", "y": 740, "t0": 1.6, "size": 140, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "DE VOCÊ.", "y": 900, "t0": 2.4, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1090, "t0": 3.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1280, "t0": 4.6, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1400, "t0": 5.0, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
