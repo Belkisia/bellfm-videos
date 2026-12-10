@@ -1,0 +1,68 @@
+{
+ "id": "salmo-009",
+ "book": "Salmos",
+ "chapter": 9,
+ "title": "Horas de angústia? Deus é seu lugar alto",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Em hebraico, o refúgio do Salmo 9 é um lugar alto, onde a angústia não alcança. E Deus não desampara quem o busca. Em Jesus, esse refúgio ganhou rosto e chama você pelo nome.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo9", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Refúgio"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 9", "booms": [0.2],
+   "narration": "Bom dia. Horas de angústia? O Salmo nove diz: Deus é o seu lugar alto.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "HORAS DE", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "ANGÚSTIA?", "y": 1000, "t0": 1.1, "size": 130, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "DEUS É SEU", "y": 1170, "t0": 1.8, "size": 104, "color": "lime", "glow": true, "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "LUGAR ALTO.", "y": 1285, "t0": 2.1, "size": 104, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 9:9",
+   "narration": "O Senhor é alto refúgio para o oprimido, refúgio nas horas de angústia. A palavra hebraica é misgáv: um lugar alto, a fortaleza no monte, onde o inimigo não alcança.",
+   "elements": [
+    {"font": "cardo_i", "text": "“O Senhor é alto refúgio para o oprimido, refúgio nas horas de angústia”", "y": 560, "t0": 0.3, "size": 54, "color": "lime", "maxw": 900},
+    {"font": "hebrew", "text": "מִשְׂגָּב", "y": 820, "t0": 3.0, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "misgáv · {lugar alto}, fortaleza", "y": 980, "t0": 3.6, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "ONDE A ANGÚSTIA", "y": 1170, "t0": 5.2, "size": 104, "color": "cream", "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "NÃO ALCANÇA.", "y": 1290, "t0": 5.8, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 9:10",
+   "narration": "Tu, Senhor, não desamparas os que te buscam. Repare: os Salmos nove e dez formam juntos um acróstico, de álefe a tau, a primeira e a última letra do alfabeto hebraico. Louvor de A a Z.",
+   "elements": [
+    {"font": "cardo_i", "text": "“tu, Senhor, não desamparas os que te buscam”", "y": 540, "t0": 0.3, "size": 58, "color": "lime", "maxw": 900},
+    {"font": "mont", "text": "Salmos 9 e 10 formam {um acróstico}:", "y": 780, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 960},
+    {"font": "hebrew", "text": "א → ת", "y": 930, "t0": 3.8, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "álef a tav · do começo ao fim do alfabeto", "y": 1060, "t0": 4.2, "size": 38, "color": "dim", "weight": 600, "maxw": 960},
+    {"font": "anton", "text": "LOUVOR DE A A Z.", "y": 1250, "t0": 5.8, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 980}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 9 · CRISTO", "booms": [1.8],
+   "narration": "Em Jesus, o refúgio ganhou rosto. Ele chama os oprimidos: vinde a mim, todos os que estais cansados e sobrecarregados. Mateus, onze, vinte e oito.",
+   "elements": [
+    {"font": "mont", "text": "O refúgio do Salmo 9 ganhou rosto:", "y": 600, "t0": 0.3, "size": 48, "color": "cream", "weight": 500, "maxw": 940},
+    {"font": "anton", "text": "JESUS", "y": 800, "t0": 1.8, "size": 230, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“Vinde a mim, todos os que estais cansados e sobrecarregados”", "y": 1020, "t0": 3.0, "size": 52, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "Mateus 11:28", "y": 1160, "t0": 3.4, "size": 40, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "Ele não desampara {quem o busca}.", "y": 1300, "t0": 5.0, "size": 50, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 8.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, sê hoje o meu lugar alto. Eu te busco: não me desampares. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, sê hoje o meu lugar alto.", "y": 580, "t0": 0.4, "size": 56, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Eu te busco: não me desampares.", "y": 760, "t0": 2.2, "size": 52, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 940, "t0": 3.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 4.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 5.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
