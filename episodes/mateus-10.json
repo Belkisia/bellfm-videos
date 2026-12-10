@@ -1,0 +1,481 @@
+{
+ "id": "mateus-10",
+ "book": "Mateus",
+ "chapter": 10,
+ "title": "Medo do amanhã? Jesus diz: não temais",
+ "cover_time": 1.8,
+ "caption": "Medo do futuro, do que vão dizer, de perder tudo? Em Mateus 10 Jesus envia os doze como ovelhas no meio de lobos e diz três vezes: não temais. Nenhum pardal cai sem o Pai, e até os seus cabelos estão contados.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus10",
+  "#Jesus",
+  "#NãoTemas",
+  "#FéCristã",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.0,
+   "label": "MATEUS 10 · EP 10/28",
+   "booms": [
+    0.15,
+    3.0
+   ],
+   "narration": "Medo do futuro? Do que vão dizer? De perder tudo? Em Mateus dez, Jesus diz três vezes: não temais.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "MEDO",
+     "y": 780,
+     "t0": 0.15,
+     "size": 170,
+     "color": "red",
+     "glow": true,
+     "t1": 2.9,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DO AMANHÃ?",
+     "y": 950,
+     "t0": 0.5,
+     "size": 130,
+     "color": "cream",
+     "t1": 2.9,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Jesus diz {três vezes}",
+     "y": 760,
+     "t0": 3.0,
+     "size": 46,
+     "color": "dim",
+     "weight": 500
+    },
+    {
+     "font": "anton",
+     "text": "NÃO",
+     "y": 930,
+     "t0": 3.3,
+     "size": 140,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "TEMAIS.",
+     "y": 1100,
+     "t0": 3.9,
+     "size": 150,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "doze",
+   "dur": 9.0,
+   "label": "MATEUS · 10:1-6",
+   "booms": [
+    0.6,
+    5.0
+   ],
+   "narration": "Jesus chama doze e lhes dá a sua autoridade. Muitos estudiosos notam: doze, como as tribos de Israel, um novo povo de Deus. E só aqui Mateus os chama de apóstolos: enviados.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "12",
+     "y": 560,
+     "t0": 0.4,
+     "size": 200,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:1-2",
+     "y": 700,
+     "t0": 0.7,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam: como as {doze tribos}",
+     "y": 820,
+     "t0": 2.4,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "greek",
+     "text": "ἀπόστολοι",
+     "y": 1020,
+     "t0": 5.0,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "apóstoloi · {enviados}",
+     "y": 1150,
+     "t0": 5.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "a única vez em Mateus",
+     "y": 1240,
+     "t0": 5.8,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "name": "lobos",
+   "dur": 8.5,
+   "label": "MATEUS · 10:16-25",
+   "booms": [
+    0.6,
+    4.8
+   ],
+   "narration": "Eis que vos envio como ovelhas no meio de lobos. Não é caminho fácil. O discípulo não está acima do mestre.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“eis que vos envio como ovelhas no meio de {lobos}”",
+     "y": 540,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:16",
+     "y": 710,
+     "t0": 0.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "SEM CAMINHO FÁCIL",
+     "y": 900,
+     "t0": 2.6,
+     "size": 96,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "cardo_b",
+     "text": "“o discípulo não está {acima do mestre}”",
+     "y": 1110,
+     "t0": 4.8,
+     "size": 58,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:24-25",
+     "y": 1240,
+     "t0": 5.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "pardais",
+   "dur": 9.5,
+   "label": "MATEUS · 10:26-31",
+   "booms": [
+    0.6,
+    5.4
+   ],
+   "narration": "Por isso, não temais. Em grego, mê fobêisthe. Dois pardais valem uma moedinha, e nenhum cai no chão sem o vosso Pai. Até os cabelos da vossa cabeça estão todos contados.",
+   "elements": [
+    {
+     "font": "greek",
+     "text": "μὴ φοβεῖσθε",
+     "y": 540,
+     "t0": 0.6,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "mê fobêisthe · {não temais}",
+     "y": 670,
+     "t0": 1.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:26 · 28 · 31",
+     "y": 750,
+     "t0": 1.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“nenhum deles cairá em terra sem a vontade de {vosso Pai}”",
+     "y": 960,
+     "t0": 3.4,
+     "size": 54,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:29",
+     "y": 1110,
+     "t0": 3.7,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "CABELOS CONTADOS",
+     "y": 1290,
+     "t0": 5.4,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    }
+   ]
+  },
+  {
+   "name": "familia",
+   "dur": 9.0,
+   "label": "MATEUS · 10:34-37",
+   "booms": [
+    0.6,
+    5.0
+   ],
+   "narration": "Até em casa pode haver divisão, diz Jesus, citando Miqueias. Quem ama pai ou mãe mais do que a mim não é digno de mim. Só Deus pede o primeiro lugar.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "até {em casa} pode haver divisão",
+     "y": 500,
+     "t0": 0.3,
+     "size": 46,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:35-36 · MIQUEIAS 7:6",
+     "y": 590,
+     "t0": 0.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_b",
+     "text": "“quem ama pai ou mãe {mais do que a mim} não é digno de mim”",
+     "y": 820,
+     "t0": 2.2,
+     "size": 56,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:37",
+     "y": 980,
+     "t0": 2.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "SÓ DEUS PEDE",
+     "y": 1170,
+     "t0": 5.0,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "O 1º LUGAR",
+     "y": 1320,
+     "t0": 5.4,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "cruz",
+   "dur": 9.0,
+   "label": "MATEUS · 10:32-39",
+   "booms": [
+    0.6,
+    5.0
+   ],
+   "narration": "Aqui surge a primeira cruz de Mateus. Jesus já caminha para o Calvário. E promete: quem me confessar diante dos homens, eu o confessarei diante do meu Pai.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "a {primeira cruz} de Mateus",
+     "y": 480,
+     "t0": 0.3,
+     "size": 46,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“quem não toma a sua {cruz} e vem após mim…”",
+     "y": 640,
+     "t0": 0.6,
+     "size": 56,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:38",
+     "y": 790,
+     "t0": 0.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_b",
+     "text": "“também eu o {confessarei} diante de meu Pai”",
+     "y": 1040,
+     "t0": 5.0,
+     "size": 58,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 10:32",
+     "y": 1190,
+     "t0": 5.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.0,
+   "label": "MATEUS · 10",
+   "booms": [
+    2.4
+   ],
+   "narration": "Você vale mais do que muitos pardais. Não tema. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Você vale mais do que muitos pardais",
+     "y": 560,
+     "t0": 0.3,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "NÃO",
+     "y": 740,
+     "t0": 1.6,
+     "size": 140,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "TEMA.",
+     "y": 900,
+     "t0": 2.4,
+     "size": 150,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1090,
+     "t0": 3.4,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1280,
+     "t0": 4.6,
+     "size": 96,
+     "color": "cream",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1400,
+     "t0": 5.0,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 960
+    }
+   ]
+  }
+ ]
+}
