@@ -1,0 +1,89 @@
+{
+ "id": "mateus-11",
+ "book": "Mateus",
+ "chapter": 11,
+ "title": "Cansado de tudo? Jesus diz: vinde a mim",
+ "cover_time": 1.8,
+ "caption": "Cansado, sobrecarregado, carregando tudo sozinho? Em Mateus 11 até João Batista duvida na prisão, e Jesus responde com as obras do Messias prometidas em Isaías. Depois vem o convite: Vinde a mim, e eu vos darei descanso.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus11", "#Jesus", "#VindeAMim", "#Descanso", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 6.0, "label": "MATEUS 11 · EP 11/28", "booms": [0.15, 3.0],
+   "narration": "Cansado de tudo? Do trabalho, da culpa, de carregar o mundo sozinho? Mateus onze termina com um convite pra você.",
+   "elements": [
+    {"font": "anton", "text": "CANSADO", "y": 780, "t0": 0.15, "size": 160, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "DE TUDO?", "y": 950, "t0": 0.5, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "Mateus 11 termina com", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "UM CONVITE", "y": 930, "t0": 3.3, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "PRA VOCÊ.", "y": 1100, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "duvida", "dur": 8.0, "label": "MATEUS · 11:2-3", "booms": [0.6, 4.6],
+   "narration": "Até João Batista, preso, chegou a duvidar. Mandou perguntar: És tu aquele que havia de vir? Jesus não se ofende com a pergunta.",
+   "elements": [
+    {"font": "mont", "text": "João Batista, {na prisão}", "y": 520, "t0": 0.3, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“és tu aquele que {havia de vir}, ou esperaremos outro?”", "y": 760, "t0": 0.8, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 11:3", "y": 920, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "ATÉ ELE DUVIDOU", "y": 1150, "t0": 4.6, "size": 100, "color": "red", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "isaias", "dur": 9.0, "label": "MATEUS · 11:4-6", "booms": [0.6, 5.0],
+   "narration": "A resposta vem de Isaías: cegos veem, coxos andam, aos pobres é anunciada a boa notícia. As obras prometidas do Messias, acontecendo diante dos olhos.",
+   "elements": [
+    {"font": "cardo_b", "text": "“os cegos veem, os coxos andam… aos pobres é anunciado {o evangelho}”", "y": 600, "t0": 0.4, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 11:5", "y": 790, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "ecoa {Isaías 35:5-6} e {61:1}", "y": 900, "t0": 2.4, "size": 44, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "AS OBRAS", "y": 1100, "t0": 5.0, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "DO MESSIAS", "y": 1250, "t0": 5.4, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "filho", "dur": 8.0, "label": "MATEUS · 11:27", "booms": [0.6, 4.6],
+   "narration": "E então uma frase espantosa: ninguém conhece o Pai, senão o Filho, e aquele a quem o Filho o quiser revelar.",
+   "elements": [
+    {"font": "mont", "text": "uma frase {espantosa}", "y": 520, "t0": 0.3, "size": 46, "color": "dim", "weight": 600},
+    {"font": "cardo_i", "text": "“ninguém conhece o Pai, senão {o Filho}…”", "y": 740, "t0": 0.7, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 11:27", "y": 890, "t0": 1.0, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "SÓ ELE", "y": 1100, "t0": 4.6, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "REVELA O PAI", "y": 1260, "t0": 5.0, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "vinde", "dur": 10.0, "label": "MATEUS · 11:28", "booms": [0.6, 5.6],
+   "narration": "Vinde a mim, todos os que estais cansados e sobrecarregados. Em grego, anapáusso: eu vos darei descanso. Descanso não é uma técnica. É uma pessoa.",
+   "elements": [
+    {"font": "cardo_b", "text": "“vinde a mim, todos os que estais {cansados} e sobrecarregados”", "y": 540, "t0": 0.4, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 11:28", "y": 720, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "greek", "text": "ἀναπαύσω", "y": 920, "t0": 3.4, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "anapáusō · {eu vos darei descanso}", "y": 1050, "t0": 3.8, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "DESCANSO É UMA PESSOA", "y": 1260, "t0": 6.2, "size": 88, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "manso", "dur": 9.5, "label": "MATEUS · 11:29", "booms": [0.6, 5.2],
+   "narration": "Sou manso e humilde de coração, e achareis descanso para a vossa alma. Palavras de Jeremias seis. Muitos estudiosos notam: aqui Jesus fala como a própria Sabedoria de Deus.",
+   "elements": [
+    {"font": "greek", "text": "πραΰς", "y": 500, "t0": 0.4, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "praús · {manso} e humilde de coração", "y": 630, "t0": 0.8, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“achareis {descanso} para a vossa alma”", "y": 840, "t0": 2.8, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 11:29 · JEREMIAS 6:16", "y": 990, "t0": 3.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam: Jesus fala como {a Sabedoria de Deus}", "y": 1200, "t0": 5.2, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 11:19", "y": 1320, "t0": 5.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final", "dur": 9.0, "label": "MATEUS · 11", "booms": [2.4],
+   "narration": "O jugo dele é suave, e o fardo é leve. Entregue o seu peso hoje. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o meu jugo é suave e o meu fardo é {leve}”", "y": 520, "t0": 0.3, "size": 54, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 11:30", "y": 650, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "ENTREGUE O PESO", "y": 850, "t0": 2.4, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1060, "t0": 3.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1260, "t0": 4.6, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1380, "t0": 5.0, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
