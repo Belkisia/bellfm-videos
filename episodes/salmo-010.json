@@ -1,0 +1,67 @@
+{
+ "id": "salmo-010",
+ "book": "Salmos",
+ "chapter": 10,
+ "title": "Deus parece longe? Ele está vendo",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! O Salmo 10 começa com a pergunta que muita gente faz em silêncio: por que, Senhor, estás tão longe? E responde no verso 14: Tu viste. Em Jesus, o Deus que vê chegou perto.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo10", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Fé"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 10", "booms": [0.2],
+   "narration": "Bom dia. Deus parece longe de você? O Salmo dez começa exatamente assim.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "DEUS PARECE", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "LONGE?", "y": 1000, "t0": 1.1, "size": 130, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "ELE ESTÁ", "y": 1170, "t0": 1.8, "size": 104, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "VENDO.", "y": 1285, "t0": 2.1, "size": 104, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v1", "dur": 7.5, "label": "SALMO 10:1",
+   "narration": "Por que, Senhor, te conservas ao longe? E te escondes nas horas de tribulação? A Bíblia não proíbe essa pergunta. Ela coloca a pergunta na sua boca, como oração.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Por que, Senhor, te conservas ao longe? E te escondes nas horas de tribulação?”", "y": 580, "t0": 0.3, "size": 56, "color": "lime", "maxw": 900},
+    {"font": "mont", "text": "A Bíblia não proíbe essa pergunta.", "y": 900, "t0": 3.4, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ELA VIRA", "y": 1090, "t0": 4.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "ORAÇÃO.", "y": 1220, "t0": 5.2, "size": 130, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 10:14",
+   "narration": "E no verso catorze vem a virada: Tu, porém, o tens visto. Em hebraico, uma palavra só: raíta, tu viste. A dor que ninguém viu, Deus viu.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Tu, porém, o tens visto… A ti se entrega o desamparado”", "y": 540, "t0": 0.3, "size": 56, "color": "lime", "maxw": 900},
+    {"font": "hebrew", "text": "רָאִתָה", "y": 790, "t0": 2.8, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "ra'itah · {tu viste}", "y": 950, "t0": 3.4, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "A DOR QUE NINGUÉM VIU,", "y": 1150, "t0": 5.0, "size": 84, "color": "cream", "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "DEUS VIU.", "y": 1270, "t0": 5.6, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 10 · CRISTO", "booms": [1.8],
+   "narration": "Em Jesus, o Deus que vê chegou perto. Vendo as multidões, compadeceu-se delas, porque estavam aflitas e exaustas. Mateus, nove, trinta e seis.",
+   "elements": [
+    {"font": "mont", "text": "Em Jesus, o Deus que vê chegou perto:", "y": 600, "t0": 0.3, "size": 48, "color": "cream", "weight": 500, "maxw": 940},
+    {"font": "anton", "text": "JESUS", "y": 800, "t0": 1.8, "size": 230, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“Vendo ele as multidões, compadeceu-se delas”", "y": 1020, "t0": 3.0, "size": 54, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "Mateus 9:36", "y": 1150, "t0": 3.4, "size": 40, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "Ele não está longe. {Ele vê você.}", "y": 1300, "t0": 5.0, "size": 50, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 8.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, quando pareceres longe, lembra-me que tu vês. Eu me entrego a ti hoje. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, quando pareceres longe, lembra-me que tu vês.", "y": 580, "t0": 0.4, "size": 54, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Eu me entrego a ti hoje.", "y": 770, "t0": 2.4, "size": 52, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 940, "t0": 3.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 4.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 5.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
