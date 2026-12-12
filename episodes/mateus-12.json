@@ -1,0 +1,91 @@
+{
+ "id": "mateus-12",
+ "book": "Mateus",
+ "chapter": 12,
+ "title": "Quase apagando? Ele não apaga o pavio",
+ "cover_time": 1.8,
+ "caption": "Se sentindo quebrado, quase apagando? Em Mateus 12, Mateus cita Isaías 42: o Servo não esmaga a cana quebrada nem apaga o pavio que fumega. E três vezes Jesus diz: aqui está algo maior que o templo, que Jonas e que Salomão.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus12", "#Jesus", "#Isaías42", "#Esperança", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 6.0, "label": "MATEUS 12 · EP 12/28", "booms": [0.15, 3.0],
+   "narration": "Se sentindo quebrado? Quase apagando por dentro? Mateus doze tem uma promessa pra você.",
+   "elements": [
+    {"font": "anton", "text": "QUASE", "y": 780, "t0": 0.15, "size": 160, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "APAGANDO?", "y": 950, "t0": 0.5, "size": 130, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "Mateus 12 tem", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "UMA PROMESSA", "y": 930, "t0": 3.3, "size": 124, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "PRA VOCÊ.", "y": 1100, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "sabado", "dur": 8.0, "label": "MATEUS · 12:6-8", "booms": [0.6, 4.6],
+   "narration": "Os fariseus acusam os discípulos por colherem espigas no sábado. Jesus responde: aqui está algo maior que o templo. O Filho do Homem é Senhor do sábado.",
+   "elements": [
+    {"font": "mont", "text": "espigas colhidas {no sábado}", "y": 520, "t0": 0.3, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“aqui está quem é {maior que o templo}”", "y": 740, "t0": 0.8, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 12:6", "y": 890, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "SENHOR", "y": 1100, "t0": 4.6, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "DO SÁBADO", "y": 1260, "t0": 5.0, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "MATEUS 12:8", "y": 1380, "t0": 5.3, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "cana", "dur": 10.0, "label": "MATEUS · 12:18-20", "booms": [0.6, 5.6],
+   "narration": "Então Mateus cita Isaías quarenta e dois: não esmagará a cana quebrada, nem apagará o pavio que fumega. Em grego, uma cana já rachada. Ele não termina de quebrar. Ele restaura.",
+   "elements": [
+    {"font": "cardo_b", "text": "“não esmagará a {cana quebrada}, nem apagará o {pavio que fumega}”", "y": 560, "t0": 0.4, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 12:20 · ISAÍAS 42:3", "y": 750, "t0": 0.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "greek", "text": "συντετριμμένον", "y": 950, "t0": 3.6, "size": 96, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "syntetrimménon · {já rachada}", "y": 1070, "t0": 4.0, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ELE RESTAURA", "y": 1270, "t0": 6.4, "size": 110, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "valente", "dur": 9.0, "label": "MATEUS · 12:29", "booms": [0.6, 5.0],
+   "narration": "Acusam Jesus de agir por Belzebu. Ele responde: ninguém saqueia a casa do valente sem antes amarrá-lo. Muitos estudiosos notam o eco de Isaías quarenta e nove. Jesus é o mais forte.",
+   "elements": [
+    {"font": "mont", "text": "acusado de agir {por Belzebu}", "y": 500, "t0": 0.3, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“como entrar na casa do valente… se primeiro {não o amarrar}?”", "y": 720, "t0": 0.8, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 12:29", "y": 890, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam o eco de {Isaías 49:24-25}", "y": 1020, "t0": 3.4, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "O MAIS FORTE", "y": 1230, "t0": 5.0, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "jonas", "dur": 9.0, "label": "MATEUS · 12:40", "booms": [0.6, 5.0],
+   "narration": "Pedem um sinal. Ele dá o de Jonas: três dias e três noites no ventre do peixe. Assim o Filho do Homem no coração da terra. É a ressurreição anunciada.",
+   "elements": [
+    {"font": "anton", "text": "O SINAL DE JONAS", "y": 520, "t0": 0.3, "size": 96, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“três dias e três noites {no coração da terra}”", "y": 760, "t0": 0.8, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 12:40 · JONAS 1:17", "y": 910, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "A RESSURREIÇÃO", "y": 1150, "t0": 5.0, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "anunciada antes da cruz", "y": 1280, "t0": 5.4, "size": 44, "color": "dim", "weight": 600}
+   ]
+  },
+  {
+   "name": "maior", "dur": 9.0, "label": "MATEUS · 12:6, 41, 42", "booms": [0.6, 2.6, 4.2, 5.8],
+   "narration": "Três vezes neste capítulo, a mesma palavra: plêion, algo maior está aqui. Maior que o templo. Maior que Jonas. Maior que Salomão.",
+   "elements": [
+    {"font": "greek", "text": "πλεῖον", "y": 520, "t0": 0.4, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "pleîon · {algo maior está aqui}", "y": 650, "t0": 0.8, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "MAIOR QUE O TEMPLO", "y": 860, "t0": 2.6, "size": 84, "maxw": 960, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "MAIOR QUE JONAS", "y": 1010, "t0": 4.2, "size": 84, "maxw": 960, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "MAIOR QUE SALOMÃO", "y": 1160, "t0": 5.8, "size": 84, "maxw": 960, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "MATEUS 12:6 · 12:41 · 12:42", "y": 1310, "t0": 6.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final", "dur": 9.5, "label": "MATEUS · 12", "booms": [2.6],
+   "narration": "E quem faz a vontade do Pai é meu irmão, irmã e mãe. Você tem família nele. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "“esse é meu irmão, irmã e {mãe}”", "y": 520, "t0": 0.3, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 12:50", "y": 650, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "VOCÊ TEM FAMÍLIA", "y": 850, "t0": 2.6, "size": 100, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1060, "t0": 3.6, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1260, "t0": 4.8, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1380, "t0": 5.2, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
