@@ -1,0 +1,67 @@
+{
+ "id": "salmo-011",
+ "book": "Salmos",
+ "chapter": 11,
+ "title": "Tudo desmoronando? Não fuja, se abrigue",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! No Salmo 11, os amigos de Davi dizem: foge como pássaro, os fundamentos caíram. Davi responde: no Senhor me refugio, porque o trono de Deus continua nos céus. Jesus também ouviu \"vai-te daqui\" e não fugiu, por amor a você.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo11", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Fé"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 11", "booms": [0.2],
+   "narration": "Bom dia. Parece que tudo está desmoronando? O Salmo onze diz: não fuja. Se abrigue.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "TUDO", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "DESMORONANDO?", "y": 1000, "t0": 1.1, "size": 120, "color": "red", "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "NÃO FUJA.", "y": 1170, "t0": 2.0, "size": 104, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "SE ABRIGUE.", "y": 1285, "t0": 2.5, "size": 104, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v1", "dur": 7.5, "label": "SALMO 11:1-3",
+   "narration": "Os amigos de Davi dizem: foge como pássaro para o teu monte. Destruídos os fundamentos, que poderá fazer o justo? É a voz do medo, falando como conselho.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Foge, como pássaro, para o teu monte”", "y": 560, "t0": 0.3, "size": 56, "color": "dim", "maxw": 900},
+    {"font": "cardo_i", "text": "“Destruídos os fundamentos, que poderá fazer o justo?”", "y": 760, "t0": 2.4, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "É o medo dando {conselho}.", "y": 1000, "t0": 4.6, "size": 50, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "FOGE!", "y": 1180, "t0": 5.2, "size": 150, "color": "red", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 11:1, 4",
+   "narration": "Mas a primeira palavra de Davi, em hebraico, é rassíti: eu me refugiei. E o motivo vem no verso quatro: nos céus tem o Senhor seu trono. O chão treme. O trono, não.",
+   "elements": [
+    {"font": "hebrew", "text": "חָסִיתִי", "y": 600, "t0": 0.4, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "chasiti · {eu me refugiei}", "y": 760, "t0": 1.0, "size": 46, "color": "cream", "weight": 600},
+    {"font": "cardo_i", "text": "“nos céus tem o Senhor seu trono”", "y": 940, "t0": 3.2, "size": 58, "color": "lime", "maxw": 900},
+    {"font": "anton", "text": "O CHÃO TREME.", "y": 1140, "t0": 5.2, "size": 96, "color": "cream", "anim": "pop", "maxw": 980},
+    {"font": "anton", "text": "O TRONO, NÃO.", "y": 1260, "t0": 5.8, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 980}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 11 · CRISTO", "booms": [1.8],
+   "narration": "Muitos notam o eco em Jesus. Disseram a ele: retira-te daqui, porque Herodes quer matar-te. Lucas, treze, trinta e um. Ele não fugiu. Seguiu até a cruz, por você.",
+   "elements": [
+    {"font": "mont", "text": "Muitos notam o eco em Jesus:", "y": 600, "t0": 0.3, "size": 48, "color": "cream", "weight": 500, "maxw": 940},
+    {"font": "cardo_i", "text": "“Retira-te e vai-te daqui, porque Herodes quer matar-te”", "y": 790, "t0": 1.4, "size": 54, "color": "dim", "maxw": 900},
+    {"font": "mont", "text": "Lucas 13:31", "y": 950, "t0": 2.0, "size": 40, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "ELE NÃO FUGIU.", "y": 1120, "t0": 4.6, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 980},
+    {"font": "mont", "text": "Seguiu até a cruz, {por você}.", "y": 1290, "t0": 5.6, "size": 50, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 8.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, quando o chão tremer, eu não vou fugir. Eu me refugio em ti. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, quando o chão tremer, eu não vou fugir.", "y": 580, "t0": 0.4, "size": 54, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Eu me refugio em ti.", "y": 770, "t0": 2.4, "size": 52, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 940, "t0": 3.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 4.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 5.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
