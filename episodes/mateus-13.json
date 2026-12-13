@@ -1,0 +1,80 @@
+{
+ "id": "mateus-13",
+ "book": "Mateus",
+ "chapter": 13,
+ "title": "Sem fruto? A semente pequena vira árvore",
+ "cover_time": 1.8,
+ "caption": "Sente que seu esforço não dá fruto? Em Mateus 13, Jesus conta parábolas do Reino: a semente na boa terra, o grão de mostarda que vira árvore, o tesouro pelo qual alguém dá tudo. Mateus cita o Salmo 78: Jesus revela o que estava oculto desde a fundação do mundo.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus13", "#Jesus", "#Parábolas", "#ReinoDeDeus", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 6.0, "label": "MATEUS 13 · EP 13/28", "booms": [0.15, 3.0],
+   "narration": "Seu esforço parece não dar fruto? Sua fé parece pequena demais? Mateus treze responde.",
+   "elements": [
+    {"font": "anton", "text": "SEM", "y": 780, "t0": 0.15, "size": 160, "color": "red", "glow": true, "t1": 2.9, "anim": "pop"},
+    {"font": "anton", "text": "FRUTO?", "y": 950, "t0": 0.5, "size": 150, "color": "cream", "t1": 2.9, "anim": "pop"},
+    {"font": "mont", "text": "fé pequena demais?", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "MATEUS 13", "y": 930, "t0": 3.3, "size": 130, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "RESPONDE.", "y": 1100, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "semeador", "dur": 9.0, "label": "MATEUS · 13:3-23", "booms": [0.6, 5.0],
+   "narration": "O semeador sai a semear. Em três solos a semente se perde. Mas na boa terra ela dá cem, sessenta, trinta por um. O fruto vem da semente, que é a palavra do Reino.",
+   "elements": [
+    {"font": "cardo_i", "text": "“eis que {o semeador} saiu a semear”", "y": 520, "t0": 0.3, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 13:3", "y": 650, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "caminho · pedras · espinhos", "y": 800, "t0": 1.8, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "100 · 60 · 30", "y": 1000, "t0": 4.0, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "a semente é {a palavra do Reino}", "y": 1150, "t0": 5.4, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 13:19, 23", "y": 1250, "t0": 5.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "misterios", "dur": 10.0, "label": "MATEUS · 13:11, 35", "booms": [0.6, 5.4],
+   "narration": "Jesus diz: a vocês é dado conhecer os mistérios do Reino. Em grego, mystéria: segredos guardados por Deus, agora revelados. E Mateus cita o Salmo setenta e oito: abrirei a boca em parábolas.",
+   "elements": [
+    {"font": "greek", "text": "μυστήρια", "y": 520, "t0": 0.4, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "mystéria · {segredos agora revelados}", "y": 650, "t0": 0.8, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 13:11", "y": 740, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "cardo_b", "text": "“abrirei {em parábolas} a minha boca; publicarei coisas ocultas desde a fundação do mundo”", "y": 1010, "t0": 5.4, "size": 52, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 13:35 · SALMO 78:2", "y": 1230, "t0": 5.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "mostarda", "dur": 9.0, "label": "MATEUS · 13:31-32", "booms": [0.6, 4.8],
+   "narration": "O grão de mostarda: a menor das sementes vira árvore, e as aves fazem ninho em seus ramos. Muitos estudiosos notam o eco de Daniel quatro e Ezequiel dezessete: um Reino que abriga as nações.",
+   "elements": [
+    {"font": "anton", "text": "A MENOR SEMENTE", "y": 520, "t0": 0.3, "size": 96, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“as aves do céu vêm {aninhar-se nos seus ramos}”", "y": 740, "t0": 0.8, "size": 56, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 13:32", "y": 890, "t0": 1.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam o eco de {Daniel 4 e Ezequiel 17}", "y": 1030, "t0": 3.6, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ABRIGO PARA AS NAÇÕES", "y": 1230, "t0": 5.0, "size": 84, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "tesouro", "dur": 10.0, "label": "MATEUS · 13:44-46", "booms": [0.6, 5.6],
+   "narration": "Um homem acha um tesouro e vende tudo para comprar o campo. Um negociante vende tudo pela pérola. Muitos estudiosos leem também o outro lado: Jesus deu tudo para resgatar você.",
+   "elements": [
+    {"font": "cardo_i", "text": "“vende {tudo o que tem} e compra aquele campo”", "y": 520, "t0": 0.3, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 13:44", "y": 660, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "O TESOURO · A PÉROLA", "y": 830, "t0": 2.4, "size": 84, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "muitos estudiosos leem {o outro lado}", "y": 990, "t0": 4.6, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ELE DEU TUDO", "y": 1160, "t0": 5.6, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "POR VOCÊ", "y": 1310, "t0": 6.2, "size": 110, "color": "cream", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "final", "dur": 9.5, "label": "MATEUS · 13", "booms": [2.6],
+   "narration": "Então os justos resplandecerão como o sol no Reino de seu Pai. A semente pequena vence. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "“os justos {resplandecerão como o sol}”", "y": 520, "t0": 0.3, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 13:43", "y": 650, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "A SEMENTE VENCE", "y": 850, "t0": 2.6, "size": 100, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1060, "t0": 3.6, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1260, "t0": 4.8, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1380, "t0": 5.2, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
