@@ -1,0 +1,298 @@
+{
+ "id": "salmo-012",
+ "book": "Salmos",
+ "chapter": 12,
+ "title": "Cansado de mentiras? Uma voz nunca mente",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! No Salmo 12, Davi vive cercado de lábios lisonjeiros e corações dobrados, e encontra descanso numa palavra que não mente: prata refinada sete vezes. No meio de tanta falsidade, Jesus é a Palavra que nunca enganou ninguém.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo12",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#PalavraDeDeus"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 12",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Cansado de tanta mentira e promessa vazia? O Salmo doze fala com você.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "CANSADO DE",
+     "y": 870,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "TANTA MENTIRA?",
+     "y": 1000,
+     "t0": 1.1,
+     "size": 116,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 980
+    },
+    {
+     "font": "mont",
+     "text": "O {Salmo 12} fala com você.",
+     "y": 1180,
+     "t0": 2.4,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 7.5,
+   "label": "SALMO 12:2",
+   "narration": "Davi diz: falam com lábios lisonjeiros e coração dobrado. Em hebraico, be-lév va-lév: um coração e outro coração. Uma cara na frente, outra por trás.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“falam com lábios lisonjeiros e coração dobrado”",
+     "y": 540,
+     "t0": 0.3,
+     "size": 54,
+     "color": "dim",
+     "maxw": 900
+    },
+    {
+     "font": "hebrew",
+     "text": "בְּלֵב וָלֵב",
+     "y": 780,
+     "t0": 2.4,
+     "size": 150,
+     "color": "red",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "belev valev · {coração e coração}",
+     "y": 940,
+     "t0": 3.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "UMA CARA NA FRENTE.",
+     "y": 1130,
+     "t0": 4.8,
+     "size": 84,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 980
+    },
+    {
+     "font": "anton",
+     "text": "OUTRA POR TRÁS.",
+     "y": 1240,
+     "t0": 5.4,
+     "size": 84,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 980
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 12:6",
+   "narration": "Mas no verso seis: as palavras do Senhor são palavras puras, como prata refinada, purificada sete vezes. Nenhuma impureza.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“As palavras do Senhor são palavras puras, como prata refinada… purificada sete vezes”",
+     "y": 600,
+     "t0": 0.3,
+     "size": 54,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "anton",
+     "text": "7×",
+     "y": 900,
+     "t0": 3.6,
+     "size": 200,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "sete vezes · {pureza completa}",
+     "y": 1070,
+     "t0": 4.4,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "NENHUMA IMPUREZA.",
+     "y": 1240,
+     "t0": 5.6,
+     "size": 92,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 980
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 12 · CRISTO",
+   "booms": [
+    2.0
+   ],
+   "narration": "Num mundo de corações dobrados, um homem nunca mentiu: Jesus. Na sua boca não se achou engano. Primeira Pedro, dois, vinte e dois. Ele é a Palavra pura.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Um homem nunca mentiu:",
+     "y": 580,
+     "t0": 0.3,
+     "size": 50,
+     "color": "cream",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 780,
+     "t0": 2.0,
+     "size": 230,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“nem na sua boca se achou engano”",
+     "y": 990,
+     "t0": 3.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "1 Pedro 2:22",
+     "y": 1100,
+     "t0": 3.8,
+     "size": 40,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "Ele é a {Palavra pura}.",
+     "y": 1270,
+     "t0": 5.6,
+     "size": 52,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 8.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, livra meu coração de ser dobrado. Que eu creia na tua palavra. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, livra meu coração de ser dobrado.",
+     "y": 580,
+     "t0": 0.4,
+     "size": 54,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "cardo_i",
+     "text": "Que eu creia na tua palavra.",
+     "y": 770,
+     "t0": 2.4,
+     "size": 52,
+     "color": "dim",
+     "maxw": 880
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 950,
+     "t0": 4.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 5.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 5.6,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 6.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
