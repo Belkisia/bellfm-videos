@@ -1,0 +1,84 @@
+{
+ "id": "mateus-14",
+ "book": "Mateus",
+ "chapter": 14,
+ "title": "Afundando? A mão de Jesus é imediata",
+ "cover_time": 1.8,
+ "caption": "Sente que está afundando no meio da tempestade? Em Mateus 14, Jesus anda sobre o mar, como só Deus faz em Jó 9, e diz: \"Sou eu, não temais\". Quando Pedro grita \"Senhor, salva-me!\", Jesus estende a mão imediatamente.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus14", "#Jesus", "#NãoTemas", "#FéNaTempestade", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 6.0, "label": "MATEUS 14 · EP 14/28", "booms": [0.15, 3.0],
+   "narration": "Sente que está afundando? Ansiedade, contas, notícias ruins? Mateus catorze responde.",
+   "elements": [
+    {"font": "anton", "text": "AFUNDANDO?", "y": 860, "t0": 0.15, "size": 150, "color": "red", "glow": true, "t1": 2.9, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "ansiedade · contas · notícias", "y": 760, "t0": 3.0, "size": 46, "color": "dim", "weight": 500, "maxw": 940},
+    {"font": "anton", "text": "MATEUS 14", "y": 930, "t0": 3.3, "size": 130, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "RESPONDE.", "y": 1100, "t0": 3.9, "size": 140, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "banquetes", "dur": 8.0, "label": "MATEUS · 14:6-21", "booms": [0.6, 4.2],
+   "narration": "O capítulo mostra dois banquetes. No palácio de Herodes, uma festa que termina em morte: João Batista é decapitado. No deserto, Jesus serve um banquete que dá vida.",
+   "elements": [
+    {"font": "anton", "text": "DOIS BANQUETES", "y": 500, "t0": 0.3, "size": 104, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "PALÁCIO DE HERODES", "y": 700, "t0": 1.2, "size": 44, "color": "dim", "weight": 700, "tracking": 4, "maxw": 940},
+    {"font": "anton", "text": "FESTA DE MORTE", "y": 820, "t0": 1.6, "size": 96, "color": "red", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "MATEUS 14:10", "y": 920, "t0": 1.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "NO DESERTO, COM JESUS", "y": 1080, "t0": 4.2, "size": 44, "color": "dim", "weight": 700, "tracking": 4, "maxw": 940},
+    {"font": "anton", "text": "FESTA DE VIDA", "y": 1200, "t0": 4.6, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "paes", "dur": 10.0, "label": "MATEUS · 14:17-20", "booms": [0.6, 5.2],
+   "narration": "Cinco pães e dois peixes. Jesus toma, abençoa, parte e dá. Todos comem, e sobram doze cestos. São os mesmos quatro gestos da Última Ceia, em Mateus vinte e seis: o pão que alimenta a multidão aponta para o corpo dado na cruz.",
+   "elements": [
+    {"font": "anton", "text": "5 PÃES · 2 PEIXES", "y": 500, "t0": 0.3, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "12 CESTOS SOBRANDO", "y": 640, "t0": 1.8, "size": 72, "color": "lime", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "tomou · {abençoou} · partiu · deu", "y": 830, "t0": 2.6, "size": 50, "color": "cream", "weight": 600, "maxw": 960},
+    {"font": "mont", "text": "MATEUS 14:19", "y": 920, "t0": 2.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "os mesmos gestos da {Última Ceia}", "y": 1090, "t0": 5.2, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 26:26", "y": 1180, "t0": 5.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "O PÃO APONTA PARA A CRUZ", "y": 1330, "t0": 7.0, "size": 76, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "mar", "dur": 11.0, "label": "MATEUS · 14:25-27", "booms": [0.6, 5.4],
+   "narration": "De madrugada, Jesus vem andando sobre o mar. Em Jó nove, só Deus pisa as ondas do mar. E ele diz: tende bom ânimo, sou eu, não temais. Em grego, egô eimí. Muitos estudiosos ouvem aí o nome de Deus em Êxodo três: Eu Sou.",
+   "elements": [
+    {"font": "anton", "text": "SOBRE O MAR", "y": 480, "t0": 0.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“só Ele {pisa as ondas do mar}”", "y": 640, "t0": 1.4, "size": 54, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "JÓ 9:8", "y": 740, "t0": 1.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "greek", "text": "ἐγώ εἰμι", "y": 940, "t0": 5.4, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "egô eimí · {“sou eu”}", "y": 1070, "t0": 5.8, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 14:27", "y": 1150, "t0": 6.0, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam o eco de {Êxodo 3:14 · EU SOU}", "y": 1290, "t0": 8.0, "size": 38, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "pedro", "dur": 10.0, "label": "MATEUS · 14:29-31", "booms": [0.6, 5.0],
+   "narration": "Pedro anda sobre as águas. Mas, ao ver o vento, tem medo e começa a afundar. Senhor, salva-me! E Mateus diz: imediatamente, Jesus estendeu a mão e o segurou.",
+   "elements": [
+    {"font": "mont", "text": "ao ver o vento, {começou a afundar}", "y": 500, "t0": 0.3, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_b", "text": "“Senhor, {salva-me}!”", "y": 680, "t0": 2.6, "size": 76, "color": "cream", "maxw": 920},
+    {"font": "greek", "text": "Κύριε, σῶσόν με", "y": 810, "t0": 3.0, "size": 64, "color": "dim"},
+    {"font": "mont", "text": "MATEUS 14:30", "y": 900, "t0": 3.2, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "IMEDIATAMENTE", "y": 1110, "t0": 5.0, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "Jesus {estendeu a mão} e o segurou", "y": 1250, "t0": 5.8, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 14:31", "y": 1330, "t0": 6.1, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final", "dur": 10.0, "label": "MATEUS · 14", "booms": [2.8],
+   "narration": "No barco, eles o adoram: verdadeiramente tu és o Filho de Deus. A mão que segurou Pedro segura você. Comente amém. E siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "“verdadeiramente {tu és o Filho de Deus}”", "y": 500, "t0": 0.3, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 14:33", "y": 630, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "A MÃO DELE SEGURA VOCÊ", "y": 830, "t0": 2.8, "size": 84, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1060, "t0": 4.4, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1260, "t0": 5.4, "size": 96, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1380, "t0": 5.8, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
