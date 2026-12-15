@@ -1,0 +1,96 @@
+{
+ "id": "mateus-15",
+ "book": "Mateus",
+ "chapter": 15,
+ "title": "Orou e só ouviu silêncio? Não desista",
+ "cover_time": 1.8,
+ "caption": "Você orou e parece que Deus ficou em silêncio? Em Mateus 15, uma mãe cananeia ouviu silêncio, insistiu e recebeu de Jesus um elogio raro: \"grande é a tua fé\". Quem só pedia migalhas encontrou o Pão da vida.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus15", "#Jesus", "#Oração", "#GrandeFé", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 6.5, "label": "MATEUS 15 · EP 15/28", "booms": [0.15, 3.0],
+   "narration": "Você orou pela sua família e só ouviu silêncio? Uma mãe em Mateus quinze também.",
+   "elements": [
+    {"font": "anton", "text": "OROU E SÓ OUVIU", "y": 780, "t0": 0.15, "size": 120, "color": "cream", "t1": 3.1, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "SILÊNCIO?", "y": 1010, "t0": 0.5, "size": 180, "color": "red", "glow": true, "t1": 3.1, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "UMA MÃE EM", "y": 760, "t0": 3.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "MATEUS 15", "y": 920, "t0": 3.7, "size": 150, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "TAMBÉM.", "y": 1090, "t0": 4.3, "size": 110, "color": "cream", "anim": "pop"}
+   ]
+  },
+  {
+   "name": "coracao", "dur": 8.0, "label": "MATEUS · 15:1-20", "booms": [0.6, 4.2],
+   "narration": "Aos religiosos de mãos lavadas, Jesus cita Isaías: este povo me honra com os lábios, mas o seu coração está longe de mim.",
+   "elements": [
+    {"font": "anton", "text": "MÃOS LAVADAS", "y": 560, "t0": 0.5, "size": 120, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“me honra com os {lábios},", "y": 800, "t0": 3.0, "size": 68, "color": "cream", "maxw": 920},
+    {"font": "cardo_i", "text": "mas o seu coração está [longe] de mim”", "y": 900, "t0": 4.6, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 15:8 · ISAÍAS 29:13", "y": 1010, "t0": 4.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "CORAÇÃO LONGE", "y": 1220, "t0": 5.8, "size": 120, "color": "red", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "cananeia", "dur": 9.5, "label": "MATEUS · 15:21-22", "booms": [0.6, 5.0],
+   "narration": "Em terra estrangeira, uma cananeia, do antigo povo inimigo de Israel, grita pela filha: Senhor, Filho de Davi, tem compaixão de mim! A estrangeira reconhece o Rei prometido.",
+   "elements": [
+    {"font": "mont", "text": "TIRO E SIDOM", "y": 480, "t0": 0.5, "size": 44, "color": "dim", "weight": 700, "tracking": 4},
+    {"font": "anton", "text": "UMA MÃE CANANEIA", "y": 620, "t0": 2.2, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "greek", "text": "Χαναναία", "y": 770, "t0": 2.7, "size": 72, "color": "dim"},
+    {"font": "cardo_b", "text": "“Senhor, {Filho de Davi},", "y": 970, "t0": 4.9, "size": 72, "color": "cream", "maxw": 920},
+    {"font": "cardo_b", "text": "tem compaixão de mim!”", "y": 1070, "t0": 5.4, "size": 72, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 15:22", "y": 1170, "t0": 5.7, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "a estrangeira reconhece {o Rei prometido}", "y": 1330, "t0": 7.4, "size": 44, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "migalhas", "dur": 10.0, "label": "MATEUS · 15:23-27", "booms": [0.6, 5.0],
+   "narration": "Jesus não responde palavra. Mas ela não vai embora: Senhor, socorre-me! E diz que até os cachorrinhos comem das migalhas da mesa dos donos. Para ela, uma migalha de Jesus já basta.",
+   "elements": [
+    {"font": "cardo_i", "text": "“não lhe respondeu palavra”", "y": 480, "t0": 0.3, "size": 62, "color": "dim", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 15:23", "y": 575, "t0": 0.6, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "ELA NÃO VAI EMBORA", "y": 740, "t0": 1.7, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "cardo_b", "text": "“Senhor, {socorre-me}!”", "y": 900, "t0": 3.2, "size": 76, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 15:25", "y": 1000, "t0": 3.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "anton", "text": "UMA MIGALHA", "y": 1190, "t0": 7.6, "size": 130, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "de Jesus {já basta} · Mt 15:27", "y": 1320, "t0": 8.0, "size": 46, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "grande_fe", "dur": 9.5, "label": "MATEUS · 15:28", "booms": [0.6, 5.0],
+   "narration": "E Jesus responde: ó mulher, grande é a tua fé! No grego, megále. Um capítulo antes, Pedro, o discípulo, ouviu: homem de pequena fé. A que estava longe tinha o coração perto. E a filha ficou curada.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Ó mulher, {grande} é a tua fé!”", "y": 480, "t0": 0.3, "size": 68, "color": "cream", "maxw": 920},
+    {"font": "greek", "text": "μεγάλη", "y": 640, "t0": 2.6, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "MATEUS 15:28", "y": 770, "t0": 2.9, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "Pedro: {pequena fé} · Mt 14:31", "y": 930, "t0": 4.4, "size": 46, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ESTAVA LONGE,", "y": 1110, "t0": 6.2, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "CORAÇÃO PERTO", "y": 1250, "t0": 6.8, "size": 120, "color": "lime", "glow": true, "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "banquete", "dur": 10.0, "label": "MATEUS · 15:29-39", "booms": [0.6, 5.4],
+   "narration": "Depois, Jesus alimenta mais de quatro mil pessoas, e sobram sete cestos. Muitos estudiosos notam: ali havia gente de fora de Israel. A migalha virou banquete, porque o Pão foi partido na cruz por todas as nações.",
+   "elements": [
+    {"font": "anton", "text": "MAIS DE 4 MIL", "y": 480, "t0": 0.4, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "7 CESTOS SOBRANDO", "y": 620, "t0": 1.8, "size": 80, "color": "lime", "anim": "pop", "maxw": 960},
+    {"font": "cardo_i", "text": "“glorificavam o {Deus de Israel}”", "y": 790, "t0": 3.2, "size": 58, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 15:31", "y": 880, "t0": 3.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam: {havia gentios ali}", "y": 980, "t0": 3.9, "size": 38, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "A MIGALHA VIROU BANQUETE", "y": 1170, "t0": 5.6, "size": 84, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "o Pão partido na cruz {por muitos}", "y": 1310, "t0": 7.2, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 26:26-28", "y": 1390, "t0": 7.5, "size": 32, "color": "lime", "weight": 600, "tracking": 6}
+   ]
+  },
+  {
+   "name": "final", "dur": 9.0, "label": "MATEUS · 15", "booms": [0.4],
+   "narration": "O silêncio não foi o fim da história. Continue clamando a Jesus. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "o silêncio {não foi o fim}", "y": 540, "t0": 0.3, "size": 54, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "CONTINUE CLAMANDO", "y": 740, "t0": 2.4, "size": 110, "color": "lime", "glow": true, "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1010, "t0": 4.3, "size": 90, "color": "lime", "anim": "pop"},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1230, "t0": 5.3, "size": 110, "color": "cream", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1360, "t0": 5.8, "size": 40, "color": "dim", "weight": 600, "maxw": 960}
+   ]
+  }
+ ]
+}
