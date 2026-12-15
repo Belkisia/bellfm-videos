@@ -1,0 +1,69 @@
+{
+ "id": "salmo-014",
+ "book": "Salmos",
+ "chapter": 14,
+ "title": "Ninguém presta? Deus ainda procura por você",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! As notícias cansam, e às vezes parece que ninguém mais faz o bem. O Salmo 14 não esconde isso, mas termina pedindo salvação, e a resposta de Deus tem nome: Jesus.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo14", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Graça"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 5.0, "label": "SALMO DA MANHÃ · 14", "booms": [0.2],
+   "narration": "Bom dia. Você olha as notícias e pensa: ninguém presta mais? O Salmo catorze começa bem aí.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "NINGUÉM", "y": 870, "t0": 0.8, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "PRESTA MAIS?", "y": 1010, "t0": 1.1, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O {Salmo 14} começa bem aí.", "y": 1190, "t0": 2.4, "size": 50, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "v1", "dur": 7.5, "label": "SALMO 14:1",
+   "narration": "Diz o insensato no seu coração: não há Deus. Em hebraico, nabál. Não é falta de inteligência. É viver como se Deus não existisse.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Diz o insensato no seu coração: Não há Deus”", "y": 540, "t0": 0.3, "size": 58, "color": "cream", "maxw": 700},
+    {"font": "hebrew", "text": "נָבָל", "y": 790, "t0": 2.6, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "nabal · {insensato}", "y": 950, "t0": 3.2, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "Não é falta de inteligência.", "y": 1120, "t0": 4.2, "size": 46, "color": "dim", "weight": 500, "maxw": 940},
+    {"font": "anton", "text": "É VIVER COMO SE DEUS", "y": 1250, "t0": 5.4, "size": 80, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "NÃO EXISTISSE.", "y": 1365, "t0": 5.7, "size": 80, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 14:2-3",
+   "narration": "Então Deus olha do céu, procurando quem o busque. E o resultado dói: não há quem faça o bem, nem um sequer. Nem eu, nem você.",
+   "elements": [
+    {"font": "mont", "text": "Deus olha do céu e {procura}", "y": 520, "t0": 0.2, "size": 50, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“se há quem busque a Deus”", "y": 660, "t0": 1.4, "size": 58, "color": "dim", "maxw": 900},
+    {"font": "anton", "text": "NEM UM", "y": 870, "t0": 4.2, "size": 170, "color": "red", "anim": "pop"},
+    {"font": "anton", "text": "SEQUER.", "y": 1050, "t0": 4.5, "size": 170, "color": "red", "anim": "pop"},
+    {"font": "mont", "text": "Nem eu. Nem você.", "y": 1250, "t0": 5.8, "size": 54, "color": "cream", "weight": 700}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.0, "label": "SALMO 14:7 · CRISTO", "booms": [2.0],
+   "narration": "Por isso o Salmo termina pedindo salvação: em hebraico, iechuá. É a raiz do nome de Jesus. Paulo cita este Salmo e anuncia: justificados de graça, em Cristo.",
+   "elements": [
+    {"font": "mont", "text": "O Salmo termina pedindo {salvação}", "y": 510, "t0": 0.3, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "hebrew", "text": "יְשׁוּעָה", "y": 670, "t0": 1.8, "size": 140, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "yeshuah · a raiz do nome", "y": 810, "t0": 2.6, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "JESUS", "y": 980, "t0": 4.0, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "cardo_i", "text": "“justificados gratuitamente, por sua graça”", "y": 1210, "t0": 5.6, "size": 56, "color": "cream", "maxw": 640},
+    {"font": "mont", "text": "Romanos 3:10-12, 24", "y": 1370, "t0": 6.0, "size": 40, "color": "dim", "weight": 600}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 8.5, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, eu não sou melhor que ninguém. Obrigado pela tua graça. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, eu não sou melhor que ninguém.", "y": 580, "t0": 0.4, "size": 56, "color": "cream", "maxw": 880},
+    {"font": "cardo_i", "text": "Obrigado pela tua graça.", "y": 770, "t0": 2.2, "size": 54, "color": "dim", "maxw": 880},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.2, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.0, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 5.6, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.0, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
