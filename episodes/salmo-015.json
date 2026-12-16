@@ -1,0 +1,327 @@
+{
+ "id": "salmo-015",
+ "book": "Salmos",
+ "chapter": 15,
+ "title": "Quem pode chegar perto de Deus?",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Já achou que não merece chegar perto de Deus? O Salmo 15 pergunta quem pode morar na tenda do Senhor, e a resposta completa tem nome: Jesus, que veio armar a tenda dele entre nós.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo15",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#PresençaDeDeus"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 5.0,
+   "label": "SALMO DA MANHÃ · 15",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Você já achou que não merece chegar perto de Deus? O Salmo quinze faz essa pergunta.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "QUEM PODE CHEGAR",
+     "y": 870,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "maxw": 980,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "PERTO DE DEUS?",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O {Salmo 15} faz essa pergunta.",
+     "y": 1190,
+     "t0": 2.4,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 7.5,
+   "label": "SALMO 15:1",
+   "narration": "Quem, Senhor, habitará no teu tabernáculo? O verbo hebraico, gur, é morar como hóspede. Ninguém entra por direito. Entra porque foi acolhido.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Quem, Senhor, habitará no teu tabernáculo?”",
+     "y": 550,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 800
+    },
+    {
+     "font": "hebrew",
+     "text": "גּוּר",
+     "y": 790,
+     "t0": 2.4,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "gur · morar como {hóspede}",
+     "y": 950,
+     "t0": 3.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "Ninguém entra por direito.",
+     "y": 1120,
+     "t0": 4.6,
+     "size": 46,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "ENTRA PORQUE FOI",
+     "y": 1250,
+     "t0": 5.8,
+     "size": 84,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "ACOLHIDO.",
+     "y": 1370,
+     "t0": 6.1,
+     "size": 96,
+     "color": "lime",
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 15:2-5",
+   "narration": "A resposta não fala de ritual. Fala da vida comum: dizer a verdade, não difamar, cumprir a palavra mesmo no prejuízo. Quem vive assim não será abalado.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "A resposta não fala de ritual. Fala da {vida comum}:",
+     "y": 540,
+     "t0": 0.2,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 860
+    },
+    {
+     "font": "anton",
+     "text": "DIZER A VERDADE",
+     "y": 760,
+     "t0": 2.9,
+     "size": 92,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "NÃO DIFAMAR",
+     "y": 890,
+     "t0": 3.7,
+     "size": 92,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "CUMPRIR A PALAVRA",
+     "y": 1020,
+     "t0": 4.5,
+     "size": 92,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "mesmo no prejuízo",
+     "y": 1120,
+     "t0": 5.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“não será jamais abalado”",
+     "y": 1290,
+     "t0": 6.2,
+     "size": 62,
+     "color": "lime",
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 8.0,
+   "label": "SALMO 15 · CRISTO",
+   "booms": [
+    2.0
+   ],
+   "narration": "Quem viveu isso por inteiro? Só Jesus. Muitos estudiosos notam o eco em João um, catorze: ele armou a sua tenda entre nós. Você não subiu: ele desceu até você.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Quem viveu isso por inteiro?",
+     "y": 540,
+     "t0": 0.3,
+     "size": 48,
+     "color": "cream",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 730,
+     "t0": 1.7,
+     "size": 220,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "cardo_i",
+     "text": "“E o Verbo se fez carne e habitou entre nós”",
+     "y": 960,
+     "t0": 3.0,
+     "size": 56,
+     "color": "cream",
+     "maxw": 720
+    },
+    {
+     "font": "mont",
+     "text": "João 1:14 · no grego, {armou a sua tenda}",
+     "y": 1120,
+     "t0": 3.8,
+     "size": 38,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "ELE DESCEU ATÉ VOCÊ.",
+     "y": 1300,
+     "t0": 6.4,
+     "size": 92,
+     "color": "cream",
+     "maxw": 980,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 8.5,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, obrigado por me acolher. Que a minha vida hoje combine com a tua presença. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, obrigado por me acolher.",
+     "y": 560,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 880
+    },
+    {
+     "font": "cardo_i",
+     "text": "Que a minha vida hoje combine com a tua presença.",
+     "y": 740,
+     "t0": 1.9,
+     "size": 54,
+     "color": "dim",
+     "maxw": 800
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 950,
+     "t0": 4.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 5.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 5.6,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 6.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
