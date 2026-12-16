@@ -1,0 +1,565 @@
+{
+ "id": "mateus-16",
+ "book": "Mateus",
+ "chapter": 16,
+ "title": "Cansado de segurar tudo? Ele segura você",
+ "cover_time": 1.8,
+ "caption": "Cansado de segurar tudo sozinho? Em Mateus 16, Pedro confessa: \"Tu és o Cristo, o Filho do Deus vivo\". E Jesus mostra como esse Rei vence: pela cruz e pela ressurreição. Quem entrega a vida a ele não a perde, encontra.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus16",
+  "#Jesus",
+  "#QuemÉJesus",
+  "#TomeASuaCruz",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 6.5,
+   "label": "MATEUS 16 · EP 16/28",
+   "booms": [
+    0.15,
+    2.4
+   ],
+   "narration": "Cansado de segurar tudo sozinho? Família, contas, futuro? Jesus responde em Mateus dezesseis.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "CANSADO DE",
+     "y": 780,
+     "t0": 0.15,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.3
+    },
+    {
+     "font": "anton",
+     "text": "SEGURAR TUDO?",
+     "y": 970,
+     "t0": 0.5,
+     "size": 145,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true,
+     "t1": 2.3
+    },
+    {
+     "font": "mont",
+     "text": "família · contas · futuro",
+     "y": 760,
+     "t0": 2.4,
+     "size": 46,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS RESPONDE",
+     "y": 930,
+     "t0": 3.7,
+     "size": 125,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "EM MATEUS 16",
+     "y": 1100,
+     "t0": 4.4,
+     "size": 140,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "pergunta",
+   "dur": 9,
+   "label": "MATEUS · 16:13-15",
+   "booms": [
+    0.6,
+    6.2
+   ],
+   "narration": "Cesareia de Filipe: uma cidade com o nome de César, junto a um santuário do deus Pã. Ali, entre os poderes do mundo, Jesus pergunta: e vós, quem dizeis que eu sou?",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "CESAREIA DE FILIPE",
+     "y": 500,
+     "t0": 0.3,
+     "size": 104,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "o nome de {César} · o santuário de {Pã}",
+     "y": 640,
+     "t0": 1.8,
+     "size": 44,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:13",
+     "y": 730,
+     "t0": 2.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Mas vós…”",
+     "y": 920,
+     "t0": 6.3,
+     "size": 76,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "anton",
+     "text": "QUEM DIZEIS",
+     "y": 1070,
+     "t0": 6.9,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "QUE EU SOU?",
+     "y": 1220,
+     "t0": 7.4,
+     "size": 150,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:15",
+     "y": 1350,
+     "t0": 7.7,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 10,
+   "label": "MATEUS · 16:16-17",
+   "booms": [
+    0.6,
+    4.6
+   ],
+   "narration": "Pedro responde: tu és o Cristo, o Filho do Deus vivo. Cristós, em grego, é o Ungido, o Messias. O Salmo dois já unia os dois títulos: o Ungido e o Filho. O Rei prometido chegou.",
+   "elements": [
+    {
+     "font": "cardo_b",
+     "text": "“Tu és {o Cristo}, o Filho do Deus vivo”",
+     "y": 510,
+     "t0": 0.3,
+     "size": 64,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:16",
+     "y": 660,
+     "t0": 0.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "Χριστός",
+     "y": 850,
+     "t0": 3.4,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Cristós · {o Ungido, o Messias}",
+     "y": 990,
+     "t0": 3.9,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "o Ungido + o Filho",
+     "y": 1140,
+     "t0": 6.0,
+     "size": 46,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "SALMO 2:2, 7",
+     "y": 1220,
+     "t0": 6.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "O REI PROMETIDO",
+     "y": 1370,
+     "t0": 8.0,
+     "size": 104,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "igreja",
+   "dur": 9.5,
+   "label": "MATEUS · 16:18",
+   "booms": [
+    0.6,
+    5.0
+   ],
+   "narration": "Pela primeira vez nos Evangelhos, aparece a palavra igreja. E quem constrói é Jesus: edificarei a minha igreja. As portas da morte não prevalecerão contra ela.",
+   "elements": [
+    {
+     "font": "greek",
+     "text": "ἐκκλησία",
+     "y": 500,
+     "t0": 0.5,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "{igreja} · 1ª vez nos Evangelhos",
+     "y": 640,
+     "t0": 1.2,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "cardo_i",
+     "text": "“{edificarei} a minha igreja”",
+     "y": 820,
+     "t0": 4.0,
+     "size": 70,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:18",
+     "y": 920,
+     "t0": 4.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "AS PORTAS DA MORTE",
+     "y": 1110,
+     "t0": 5.8,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "NÃO VENCEM",
+     "y": 1260,
+     "t0": 7.4,
+     "size": 150,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "portas do Hades · cf. Isaías 38:10",
+     "y": 1390,
+     "t0": 7.8,
+     "size": 36,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "cruz",
+   "dur": 11,
+   "label": "MATEUS · 16:21-23",
+   "booms": [
+    0.6,
+    6.2
+   ],
+   "narration": "Como ele vence? Mateus usa o verbo dêi: é necessário. Sofrer, ser morto e ressuscitar ao terceiro dia. Pedro quer impedir. Muitos estudiosos notam o eco da tentação no deserto: a coroa sem a cruz. Jesus diz não.",
+   "elements": [
+    {
+     "font": "greek",
+     "text": "δεῖ",
+     "y": 490,
+     "t0": 1.4,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "dêi · {é necessário}",
+     "y": 620,
+     "t0": 1.9,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "sofrer · ser morto · {ressuscitar}",
+     "y": 750,
+     "t0": 2.9,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:21",
+     "y": 835,
+     "t0": 3.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam o eco da tentação no deserto",
+     "y": 990,
+     "t0": 6.8,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 4:8-10 · 16:23",
+     "y": 1095,
+     "t0": 7.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "COROA SEM CRUZ?",
+     "y": 1240,
+     "t0": 8.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "JESUS DIZ NÃO.",
+     "y": 1390,
+     "t0": 10.0,
+     "size": 120,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "perder",
+   "dur": 9.5,
+   "label": "MATEUS · 16:24-26",
+   "booms": [
+    0.6,
+    6.2
+   ],
+   "narration": "Só depois ele fala da nossa cruz: quem quiser salvar a sua vida vai perdê-la. Mas quem perder a vida por minha causa vai achá-la. Ele entregou a dele primeiro.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“quem quiser {salvar} a sua vida",
+     "y": 500,
+     "t0": 1.8,
+     "size": 62,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "anton",
+     "text": "VAI PERDER",
+     "y": 640,
+     "t0": 3.4,
+     "size": 120,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "cardo_i",
+     "text": "quem {perder} a vida por minha causa”",
+     "y": 830,
+     "t0": 4.4,
+     "size": 62,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "anton",
+     "text": "VAI ACHAR",
+     "y": 970,
+     "t0": 6.0,
+     "size": 150,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 16:25",
+     "y": 1090,
+     "t0": 6.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "ele entregou a dele {primeiro}",
+     "y": 1280,
+     "t0": 7.8,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 16",
+   "booms": [
+    2.0
+   ],
+   "narration": "Você não precisa segurar tudo. Entregue sua vida a quem venceu a morte. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "você não precisa {segurar tudo}",
+     "y": 540,
+     "t0": 0.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "ENTREGUE A JESUS",
+     "y": 740,
+     "t0": 2.1,
+     "size": 120,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1010,
+     "t0": 4.8,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1230,
+     "t0": 5.9,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1360,
+     "t0": 6.4,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  }
+ ]
+}
