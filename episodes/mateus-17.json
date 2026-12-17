@@ -1,0 +1,596 @@
+{
+ "id": "mateus-17",
+ "book": "Mateus",
+ "chapter": 17,
+ "title": "Com medo do amanhã? Jesus toca em você",
+ "cover_time": 1.8,
+ "caption": "Com medo do que vem amanhã? Em Mateus 17, os discípulos caem com o rosto em terra, e Jesus chega perto, toca neles e diz: \"Erguei-vos, e não temais!\". O Rei que brilha como o sol é o mesmo que desce até a nossa dor.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus17",
+  "#Jesus",
+  "#Transfiguração",
+  "#NãoTemas",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 17 · EP 17/28",
+   "booms": [
+    0.15,
+    2.4
+   ],
+   "narration": "Com medo do que vem amanhã? Em Mateus dezessete, os discípulos caem de medo. E Jesus toca neles.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "COM MEDO DO",
+     "y": 780,
+     "t0": 0.15,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.2
+    },
+    {
+     "font": "anton",
+     "text": "QUE VEM",
+     "y": 940,
+     "t0": 0.35,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.2
+    },
+    {
+     "font": "anton",
+     "text": "AMANHÃ?",
+     "y": 1130,
+     "t0": 0.6,
+     "size": 190,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true,
+     "t1": 2.2
+    },
+    {
+     "font": "anton",
+     "text": "CAÍRAM DE MEDO",
+     "y": 800,
+     "t0": 3.6,
+     "size": 115,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "E JESUS TOCOU",
+     "y": 990,
+     "t0": 5.2,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "anton",
+     "text": "NELES.",
+     "y": 1150,
+     "t0": 5.5,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "brilho",
+   "dur": 10,
+   "label": "MATEUS · 17:1-2",
+   "booms": [
+    0.6,
+    7.6
+   ],
+   "narration": "No alto do monte, o rosto de Jesus brilha como o sol. Ele foi transfigurado. O rosto de Moisés refletia a glória de Deus. Em Jesus, a glória é dele.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“o seu rosto resplandeceu {como o sol}”",
+     "y": 490,
+     "t0": 1.2,
+     "size": 60,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 17:2",
+     "y": 580,
+     "t0": 1.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "μετεμορφώθη",
+     "y": 760,
+     "t0": 3.3,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "metemorfóthe · {foi transfigurado}",
+     "y": 890,
+     "t0": 3.7,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "Moisés {refletia} a glória · Êx 34:29",
+     "y": 1090,
+     "t0": 6.4,
+     "size": 44,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "EM JESUS,",
+     "y": 1240,
+     "t0": 8.2,
+     "size": 100,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "A GLÓRIA É DELE",
+     "y": 1385,
+     "t0": 8.7,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "lei",
+   "dur": 8.5,
+   "label": "MATEUS · 17:3",
+   "booms": [
+    0.6
+   ],
+   "narration": "Moisés e Elias aparecem. Muitos estudiosos notam: a Lei e os Profetas. Os dois já tinham encontrado Deus num monte, o Sinai. Agora, conversam com Jesus.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "MOISÉS",
+     "y": 510,
+     "t0": 0.3,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "ELIAS",
+     "y": 660,
+     "t0": 0.7,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam: {a Lei e os Profetas}",
+     "y": 800,
+     "t0": 2.2,
+     "size": 38,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "os dois encontraram Deus {no Sinai}",
+     "y": 980,
+     "t0": 4.4,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "ÊXODO 34 · 1 REIS 19",
+     "y": 1065,
+     "t0": 4.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "AGORA, FALAM",
+     "y": 1230,
+     "t0": 6.6,
+     "size": 100,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "COM JESUS",
+     "y": 1375,
+     "t0": 7.1,
+     "size": 130,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "voz",
+   "dur": 10,
+   "label": "MATEUS · 17:5",
+   "booms": [
+    0.6,
+    4.2
+   ],
+   "narration": "Da nuvem, o Pai declara: este é o meu Filho amado. Escutai-o! É o eco de Deuteronômio dezoito. Moisés prometeu um profeta como ele: a ele ouvireis. Esse profeta chegou.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Este é o meu {Filho amado}…",
+     "y": 490,
+     "t0": 1.6,
+     "size": 66,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "anton",
+     "text": "ESCUTAI-O!”",
+     "y": 640,
+     "t0": 3.3,
+     "size": 150,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 17:5",
+     "y": 760,
+     "t0": 3.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "Moisés prometeu {um profeta} como ele:",
+     "y": 960,
+     "t0": 6.0,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "cardo_i",
+     "text": "“a ele ouvireis”",
+     "y": 1060,
+     "t0": 7.6,
+     "size": 70,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "DEUTERONÔMIO 18:15",
+     "y": 1150,
+     "t0": 7.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "ELE CHEGOU.",
+     "y": 1340,
+     "t0": 8.9,
+     "size": 130,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "toque",
+   "dur": 11,
+   "label": "MATEUS · 17:6-7",
+   "booms": [
+    0.6,
+    4.4
+   ],
+   "narration": "Os discípulos caem com o rosto em terra. Só Mateus conta: Jesus chega perto, toca neles e diz: erguei-vos, e não temais! Erguer: o mesmo verbo que Mateus usa para a ressurreição.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "só Mateus conta este detalhe:",
+     "y": 480,
+     "t0": 2.2,
+     "size": 44,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS TOCA NELES",
+     "y": 610,
+     "t0": 4.0,
+     "size": 120,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "cardo_b",
+     "text": "“{Erguei-vos}, e não temais!”",
+     "y": 790,
+     "t0": 5.8,
+     "size": 72,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 17:7",
+     "y": 885,
+     "t0": 6.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "ἐγείρω",
+     "y": 1070,
+     "t0": 7.8,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "egeíro · {erguer, ressuscitar}",
+     "y": 1205,
+     "t0": 8.3,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "o mesmo verbo da ressurreição",
+     "y": 1330,
+     "t0": 9.0,
+     "size": 44,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 17:23 · 28:6",
+     "y": 1410,
+     "t0": 9.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "so_jesus",
+   "dur": 10,
+   "label": "MATEUS · 17:8-23",
+   "booms": [
+    0.6,
+    5.2
+   ],
+   "narration": "Quando levantam os olhos, não veem mais ninguém, só Jesus. E ele não fica no monte. Desce, cura o filho de um pai aflito, e segue para a cruz. O Rei da glória desce até a nossa dor.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“a ninguém viram, senão {Jesus}”",
+     "y": 490,
+     "t0": 1.0,
+     "size": 64,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 17:8",
+     "y": 580,
+     "t0": 1.4,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "ELE DESCE DO MONTE",
+     "y": 760,
+     "t0": 3.8,
+     "size": 105,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "mont",
+     "text": "até um pai aflito · {17:14-18}",
+     "y": 920,
+     "t0": 5.4,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "até a cruz · {17:22-23}",
+     "y": 1010,
+     "t0": 6.9,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "O REI DA GLÓRIA",
+     "y": 1220,
+     "t0": 8.0,
+     "size": 110,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "anton",
+     "text": "NA NOSSA DOR",
+     "y": 1370,
+     "t0": 8.7,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 17",
+   "booms": [
+    2.0
+   ],
+   "narration": "O medo não tem a última palavra. Levante os olhos para Jesus. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "o medo {não tem a última palavra}",
+     "y": 540,
+     "t0": 0.3,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "LEVANTE OS OLHOS",
+     "y": 730,
+     "t0": 2.2,
+     "size": 115,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "para {Jesus}",
+     "y": 850,
+     "t0": 2.9,
+     "size": 54,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1040,
+     "t0": 4.5,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1240,
+     "t0": 5.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1370,
+     "t0": 6.1,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  }
+ ]
+}
