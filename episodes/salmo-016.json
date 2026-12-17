@@ -1,0 +1,352 @@
+{
+ "id": "salmo-016",
+ "book": "Salmos",
+ "chapter": 16,
+ "title": "Com medo do que vem? Deus está ao seu lado",
+ "theme": "manha",
+ "cover_time": 4.2,
+ "caption": "Bom dia! Acordou com medo do que vem pela frente? O Salmo 16 começa com um pedido de socorro e termina em alegria, porque Davi decidiu pôr o Senhor diante dele. E o fim desse caminho é um túmulo vazio: Jesus ressuscitou.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo16",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Ressurreição"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 6.3,
+   "label": "SALMO DA MANHÃ · 16",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Acordou com medo do que vem pela frente? O Salmo dezesseis diz quem está ao seu lado.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "COM MEDO",
+     "y": 870,
+     "t0": 0.8,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DO QUE VEM?",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 140,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O {Salmo 16} diz quem está ao seu lado.",
+     "y": 1190,
+     "t0": 3.2,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 960
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 8.8,
+   "label": "SALMO 16:8",
+   "narration": "Tenho posto o Senhor continuamente diante de mim. Em hebraico, chiviti: eu coloquei. Davi não esperou sentir. Ele decidiu para onde olhar.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Tenho posto o Senhor continuamente diante de mim”",
+     "y": 550,
+     "t0": 0.3,
+     "size": 58,
+     "color": "cream",
+     "maxw": 860
+    },
+    {
+     "font": "hebrew",
+     "text": "שִׁוִּיתִי",
+     "y": 790,
+     "t0": 3.5,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "shiviti · {eu coloquei}",
+     "y": 950,
+     "t0": 4.1,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "Davi não esperou sentir.",
+     "y": 1120,
+     "t0": 5.1,
+     "size": 46,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "ELE DECIDIU",
+     "y": 1250,
+     "t0": 6.5,
+     "size": 84,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "PARA ONDE OLHAR.",
+     "y": 1370,
+     "t0": 6.9,
+     "size": 96,
+     "color": "lime",
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.6,
+   "label": "SALMO 16:1-11",
+   "narration": "Veja o caminho do Salmo. Ele começa com um pedido de socorro: guarda-me, ó Deus. E termina em abundância de alegrias, na presença dele.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "O Salmo começa assim:",
+     "y": 530,
+     "t0": 0.2,
+     "size": 46,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“Guarda-me, ó Deus”",
+     "y": 650,
+     "t0": 3.4,
+     "size": 68,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "Salmo 16:1",
+     "y": 745,
+     "t0": 3.7,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "↓",
+     "y": 850,
+     "t0": 4.9,
+     "size": 60,
+     "color": "lime",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "E termina assim:",
+     "y": 950,
+     "t0": 5.1,
+     "size": 46,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“na tua presença há abundância de alegrias”",
+     "y": 1100,
+     "t0": 5.6,
+     "size": 64,
+     "color": "lime",
+     "maxw": 820
+    },
+    {
+     "font": "mont",
+     "text": "Salmo 16:11",
+     "y": 1240,
+     "t0": 6.1,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "DO MEDO À ALEGRIA.",
+     "y": 1380,
+     "t0": 7.0,
+     "size": 92,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 11.4,
+   "label": "SALMO 16 · CRISTO",
+   "booms": [
+    7.3
+   ],
+   "narration": "Davi também escreveu: não permitirás que o teu Santo veja corrupção. Davi morreu. Mas em Atos dois, Pedro explica: ele falava da ressurreição de Jesus. Nem a morte tira você da mão dele.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“nem permitirás que o teu Santo veja corrupção”",
+     "y": 540,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 680
+    },
+    {
+     "font": "mont",
+     "text": "Salmo 16:10",
+     "y": 660,
+     "t0": 1.2,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "mont",
+     "text": "Pedro explica em {Atos 2:29-31}:",
+     "y": 800,
+     "t0": 4.9,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 970,
+     "t0": 7.3,
+     "size": 210,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "RESSUSCITOU.",
+     "y": 1150,
+     "t0": 7.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Nem a morte tira você da mão dele.",
+     "y": 1340,
+     "t0": 8.8,
+     "size": 48,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 9.6,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, hoje eu te coloco diante de mim. Guarda-me e troca o meu medo por alegria. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, hoje eu te coloco diante de mim.",
+     "y": 560,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 640
+    },
+    {
+     "font": "cardo_i",
+     "text": "Guarda-me e troca o meu medo por alegria.",
+     "y": 740,
+     "t0": 2.6,
+     "size": 54,
+     "color": "dim",
+     "maxw": 640
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 950,
+     "t0": 5.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 5.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 6.8,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 7.2,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
