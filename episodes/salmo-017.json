@@ -1,0 +1,328 @@
+{
+ "id": "salmo-017",
+ "book": "Salmos",
+ "chapter": 17,
+ "title": "Injustiçado? Você é a menina dos olhos de Deus",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Se sentindo injustiçado? O Salmo 17 é a oração de quem foi acusado sem culpa: Davi pede para ser guardado como a menina dos olhos de Deus. E termina com uma promessa para a manhã: quando acordar, verei a tua face.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo17",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Bíblia"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 6.0,
+   "label": "SALMO DA MANHÃ · 17",
+   "booms": [
+    0.2
+   ],
+   "narration": "Bom dia. Se sentindo injustiçado? O Salmo dezessete é a oração de quem foi acusado sem culpa.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Bom dia.",
+     "y": 700,
+     "t0": 0.2,
+     "size": 60,
+     "color": "cream",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "SE SENTINDO",
+     "y": 870,
+     "t0": 0.8,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "INJUSTIÇADO?",
+     "y": 1010,
+     "t0": 1.1,
+     "size": 130,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "O {Salmo 17} é a oração de quem foi acusado sem culpa.",
+     "y": 1200,
+     "t0": 3.0,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 9.0,
+   "label": "SALMO 17:8",
+   "narration": "Guarda-me como a menina dos olhos. Em hebraico, ichôn: o homenzinho, o seu reflexo no olho de quem te olha de perto. Deus te olha assim.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“Guarda-me como a menina dos olhos, esconde-me à sombra das tuas asas”",
+     "y": 560,
+     "t0": 0.3,
+     "size": 54,
+     "color": "cream",
+     "maxw": 860
+    },
+    {
+     "font": "hebrew",
+     "text": "אִישׁוֹן",
+     "y": 820,
+     "t0": 2.8,
+     "size": 170,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "ishon · {o homenzinho}",
+     "y": 980,
+     "t0": 3.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "seu reflexo no olho de quem te olha de perto",
+     "y": 1080,
+     "t0": 4.4,
+     "size": 40,
+     "color": "dim",
+     "weight": 500,
+     "maxw": 720
+    },
+    {
+     "font": "anton",
+     "text": "DEUS TE OLHA",
+     "y": 1260,
+     "t0": 6.6,
+     "size": 90,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "DE PERTO.",
+     "y": 1380,
+     "t0": 6.9,
+     "size": 100,
+     "color": "lime",
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 17:15",
+   "narration": "E o Salmo termina de manhã: quando acordar, me satisfarei com a tua semelhança. Davi dorme injustiçado, mas acorda com Deus.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "O Salmo termina de manhã:",
+     "y": 540,
+     "t0": 0.2,
+     "size": 46,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "cardo_i",
+     "text": "“quando acordar, eu me satisfarei com a tua semelhança”",
+     "y": 720,
+     "t0": 0.8,
+     "size": 62,
+     "color": "lime",
+     "maxw": 860
+    },
+    {
+     "font": "mont",
+     "text": "Salmo 17:15",
+     "y": 880,
+     "t0": 1.4,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "DORME INJUSTIÇADO.",
+     "y": 1080,
+     "t0": 4.6,
+     "size": 88,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "ACORDA COM DEUS.",
+     "y": 1220,
+     "t0": 5.8,
+     "size": 96,
+     "color": "lime",
+     "glow": true,
+     "maxw": 960,
+     "anim": "pop"
+    }
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 10.5,
+   "label": "SALMO 17 · CRISTO",
+   "booms": [
+    5.5
+   ],
+   "narration": "Muitos estudiosos notam aqui a esperança da ressurreição. João escreve: seremos semelhantes a ele. Jesus, o inocente acusado, acordou do túmulo. Nele, você também vai acordar.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "Muitos estudiosos notam aqui a {esperança da ressurreição}.",
+     "y": 540,
+     "t0": 0.3,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 900
+    },
+    {
+     "font": "cardo_i",
+     "text": "“seremos semelhantes a ele”",
+     "y": 720,
+     "t0": 3.0,
+     "size": 62,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "1 João 3:2",
+     "y": 810,
+     "t0": 3.4,
+     "size": 36,
+     "color": "dim",
+     "weight": 600
+    },
+    {
+     "font": "anton",
+     "text": "JESUS",
+     "y": 990,
+     "t0": 5.5,
+     "size": 210,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "anton",
+     "text": "O INOCENTE QUE ACORDOU.",
+     "y": 1170,
+     "t0": 5.9,
+     "size": 76,
+     "color": "cream",
+     "maxw": 960,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Nele, você também vai acordar.",
+     "y": 1340,
+     "t0": 8.2,
+     "size": 48,
+     "color": "cream",
+     "weight": 700,
+     "maxw": 940
+    }
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 9.6,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [
+    0.4
+   ],
+   "narration": "Senhor, guarda-me como a menina dos teus olhos. Esconde-me hoje à sombra das tuas asas. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "Senhor, guarda-me como a menina dos teus olhos.",
+     "y": 560,
+     "t0": 0.4,
+     "size": 56,
+     "color": "cream",
+     "maxw": 640
+    },
+    {
+     "font": "cardo_i",
+     "text": "Esconde-me hoje à sombra das tuas asas.",
+     "y": 740,
+     "t0": 2.8,
+     "size": 54,
+     "color": "dim",
+     "maxw": 640
+    },
+    {
+     "font": "anton",
+     "text": "AMÉM.",
+     "y": 950,
+     "t0": 5.2,
+     "size": 160,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA",
+     "y": 1120,
+     "t0": 5.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 980,
+     "tracking": 3
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1290,
+     "t0": 6.8,
+     "size": 96,
+     "color": "cream",
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "para o {Salmo de amanhã}",
+     "y": 1410,
+     "t0": 7.2,
+     "size": 44,
+     "color": "cream",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}
