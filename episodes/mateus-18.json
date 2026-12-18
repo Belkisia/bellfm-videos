@@ -1,0 +1,592 @@
+{
+ "id": "mateus-18",
+ "book": "Mateus",
+ "chapter": 18,
+ "title": "Não consegue perdoar? Olhe o que Jesus perdoou",
+ "cover_time": 1.8,
+ "caption": "Tem alguém que você não consegue perdoar? Em Mateus 18, Pedro pergunta \"até sete vezes?\" e Jesus responde \"setenta vezes sete\", virando do avesso a vingança de Lameque. O Rei que perdoou a nossa dívida impagável é o mesmo que está no meio de nós.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus18",
+  "#Jesus",
+  "#Perdão",
+  "#SetentaVezesSete",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 18 · EP 18/28",
+   "booms": [
+    0.15,
+    3.4
+   ],
+   "narration": "Tem alguém que você não consegue perdoar? Pedro também tinha. Em Mateus dezoito, ele pergunta: até sete vezes?",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "NÃO CONSEGUE",
+     "y": 780,
+     "t0": 0.15,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.9
+    },
+    {
+     "font": "anton",
+     "text": "PERDOAR",
+     "y": 950,
+     "t0": 0.4,
+     "size": 190,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true,
+     "t1": 2.9
+    },
+    {
+     "font": "anton",
+     "text": "ALGUÉM?",
+     "y": 1120,
+     "t0": 0.65,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.9
+    },
+    {
+     "font": "mont",
+     "text": "Pedro perguntou a Jesus:",
+     "y": 820,
+     "t0": 3.4,
+     "size": 50,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "ATÉ SETE VEZES?",
+     "y": 990,
+     "t0": 5.0,
+     "size": 130,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:21",
+     "y": 1110,
+     "t0": 5.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "setenta",
+   "dur": 11,
+   "label": "MATEUS · 18:22",
+   "booms": [
+    0.5,
+    7.8
+   ],
+   "narration": "Jesus responde: setenta vezes sete. Muitos estudiosos notam: no grego, é a expressão de Gênesis quatro. Lameque se vingava setenta vezes sete. Jesus vira a vingança em perdão.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "SETENTA VEZES SETE",
+     "y": 500,
+     "t0": 0.4,
+     "size": 110,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:22",
+     "y": 610,
+     "t0": 0.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "ἑβδομηκοντάκις ἑπτά",
+     "y": 780,
+     "t0": 2.6,
+     "size": 80,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam: {a mesma expressão}",
+     "y": 900,
+     "t0": 3.0,
+     "size": 38,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "Lameque: vingança [setenta vezes sete]",
+     "y": 1050,
+     "t0": 5.2,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "GÊNESIS 4:24",
+     "y": 1130,
+     "t0": 5.6,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "VINGANÇA",
+     "y": 1245,
+     "t0": 8.0,
+     "size": 100,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "VIRA PERDÃO",
+     "y": 1415,
+     "t0": 8.6,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "divida",
+   "dur": 10,
+   "label": "MATEUS · 18:23-27",
+   "booms": [
+    0.6,
+    6.6
+   ],
+   "narration": "Na parábola, um servo deve dez mil talentos. Uns sessenta milhões de dias de trabalho. Impagável. E o rei, com compaixão, perdoa tudo.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "10.000 TALENTOS",
+     "y": 520,
+     "t0": 0.6,
+     "size": 125,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:24",
+     "y": 630,
+     "t0": 1.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "segundo muitos estudiosos:",
+     "y": 800,
+     "t0": 2.8,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "{60 milhões} de dias de trabalho",
+     "y": 880,
+     "t0": 3.4,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "IMPAGÁVEL",
+     "y": 1030,
+     "t0": 5.2,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "cardo_i",
+     "text": "“{perdoou-lhe} a dívida”",
+     "y": 1250,
+     "t0": 7.0,
+     "size": 74,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:27",
+     "y": 1345,
+     "t0": 7.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "cruz",
+   "dur": 9,
+   "label": "MATEUS · 26:28",
+   "booms": [
+    0.6,
+    5.6
+   ],
+   "narration": "Perdoar, em grego, é afíemi: soltar, cancelar. Na Ceia, Jesus usa a mesma raiz: sangue derramado para remissão dos pecados. A sua dívida foi paga na cruz.",
+   "elements": [
+    {
+     "font": "greek",
+     "text": "ἀφίημι",
+     "y": 520,
+     "t0": 0.5,
+     "size": 120,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "afíemi · {soltar, cancelar, perdoar}",
+     "y": 650,
+     "t0": 0.9,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "cardo_i",
+     "text": "“meu sangue… derramado para {remissão} dos pecados”",
+     "y": 860,
+     "t0": 3.4,
+     "size": 60,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 26:28 · ÁFESIS",
+     "y": 1010,
+     "t0": 3.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "SUA DÍVIDA",
+     "y": 1220,
+     "t0": 6.2,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "PAGA NA CRUZ",
+     "y": 1370,
+     "t0": 6.8,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "ovelha",
+   "dur": 10,
+   "label": "MATEUS · 18:12-14",
+   "booms": [
+    0.6,
+    7.2
+   ],
+   "narration": "Jesus é o pastor que deixa as noventa e nove para buscar uma. Em Ezequiel, Deus prometeu: eu mesmo buscarei as minhas ovelhas. Em Jesus, Deus vem buscar você.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "DEIXA AS 99",
+     "y": 510,
+     "t0": 0.8,
+     "size": 125,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "BUSCA UMA",
+     "y": 660,
+     "t0": 2.0,
+     "size": 135,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:12",
+     "y": 770,
+     "t0": 2.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "cardo_i",
+     "text": "“{eu mesmo} buscarei as minhas ovelhas”",
+     "y": 950,
+     "t0": 4.6,
+     "size": 62,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "EZEQUIEL 34:11",
+     "y": 1080,
+     "t0": 5.0,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "DEUS VEM",
+     "y": 1250,
+     "t0": 7.4,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "BUSCAR VOCÊ",
+     "y": 1395,
+     "t0": 7.9,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "no_meio",
+   "dur": 11,
+   "label": "MATEUS · 18:20",
+   "booms": [
+    0.6,
+    8.4
+   ],
+   "narration": "E ele promete: onde dois ou três estão reunidos em meu nome, ali estou no meio deles. Muitos estudiosos notam: os rabinos diziam isso da Shekiná, a presença de Deus. Jesus diz: sou eu. Emanuel.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“onde dois ou três estiverem reunidos em meu nome, {ali estou no meio deles}”",
+     "y": 540,
+     "t0": 1.0,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:20",
+     "y": 700,
+     "t0": 1.4,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam: os rabinos diziam",
+     "y": 870,
+     "t0": 4.6,
+     "size": 38,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "hebrew",
+     "text": "שְׁכִינָה",
+     "y": 990,
+     "t0": 5.4,
+     "size": 110,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "Shekiná · {a presença de Deus}",
+     "y": 1110,
+     "t0": 5.8,
+     "size": 42,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "EMANUEL",
+     "y": 1290,
+     "t0": 8.6,
+     "size": 140,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "DEUS CONOSCO · MATEUS 1:23",
+     "y": 1405,
+     "t0": 9.0,
+     "size": 32,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 18",
+   "booms": [
+    2.0
+   ],
+   "narration": "Quem foi perdoado de tudo pode começar a perdoar. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "quem foi {perdoado de tudo}",
+     "y": 540,
+     "t0": 0.3,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "PODE PERDOAR",
+     "y": 730,
+     "t0": 2.2,
+     "size": 120,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 18:33",
+     "y": 840,
+     "t0": 2.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1040,
+     "t0": 4.0,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1240,
+     "t0": 5.0,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1370,
+     "t0": 5.5,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  }
+ ]
+}
