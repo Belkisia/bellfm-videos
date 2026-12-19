@@ -1,0 +1,98 @@
+{
+ "id": "mateus-19",
+ "book": "Mateus",
+ "chapter": 19,
+ "title": "Cansado de tentar ser bom o bastante?",
+ "cover_time": 1.8,
+ "caption": "Cansado de tentar ser bom o bastante? Em Mateus 19, o jovem rico pergunta \"que farei de bom?\" e Jesus responde \"um só é bom\". O que é impossível para nós é possível para Deus: a salvação não é conquista, é presente do Rei que vai fazer novas todas as coisas.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus19", "#Jesus", "#Graça", "#JovemRico", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook", "dur": 7, "label": "MATEUS 19 · EP 19/28", "booms": [0.15, 3.4],
+   "narration": "Cansado de tentar ser bom o bastante? Um jovem rico também estava. Em Mateus dezenove, ele pergunta: que farei de bom?",
+   "elements": [
+    {"font": "anton", "text": "CANSADO DE", "y": 780, "t0": 0.15, "size": 130, "color": "cream", "anim": "pop", "maxw": 960, "t1": 2.9},
+    {"font": "anton", "text": "SER BOM", "y": 950, "t0": 0.4, "size": 190, "color": "red", "anim": "pop", "maxw": 960, "glow": true, "t1": 2.9},
+    {"font": "anton", "text": "O BASTANTE?", "y": 1120, "t0": 0.65, "size": 130, "color": "cream", "anim": "pop", "maxw": 960, "t1": 2.9},
+    {"font": "mont", "text": "O jovem rico perguntou a Jesus:", "y": 820, "t0": 3.4, "size": 50, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "QUE FAREI DE BOM?", "y": 990, "t0": 5.0, "size": 120, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 19:16", "y": 1110, "t0": 5.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "um_so", "dur": 10, "label": "MATEUS · 19:17", "booms": [0.5, 7.2],
+   "narration": "Jesus responde: um só é bom. Em grego, heis éstin ho agathós. Muitos estudiosos notam o eco do Shemá: o Senhor é um. O jovem queria fazer algo bom, e o único Bom estava diante dele.",
+   "elements": [
+    {"font": "anton", "text": "UM SÓ É BOM", "y": 500, "t0": 0.4, "size": 130, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 19:17", "y": 615, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "greek", "text": "εἷς ἐστιν ὁ ἀγαθός", "y": 780, "t0": 2.0, "size": 82, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "muitos estudiosos notam: {eco do Shemá}", "y": 910, "t0": 3.6, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“o Senhor é {um}”", "y": 1030, "t0": 4.2, "size": 70, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "DEUTERONÔMIO 6:4", "y": 1120, "t0": 4.5, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "O ÚNICO BOM", "y": 1270, "t0": 7.4, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "ESTAVA ALI", "y": 1420, "t0": 8.0, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "camelo", "dur": 9, "label": "MATEUS · 19:22-24", "booms": [0.6, 5.4],
+   "narration": "Ele foi embora triste, porque tinha muitos bens. E Jesus diz: é mais fácil um camelo passar pelo fundo de uma agulha. O maior animal pelo menor buraco.",
+   "elements": [
+    {"font": "mont", "text": "retirou-se {triste}", "y": 520, "t0": 0.4, "size": 52, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 19:22", "y": 600, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "UM CAMELO", "y": 800, "t0": 3.4, "size": 140, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "pelo fundo de", "y": 920, "t0": 4.4, "size": 44, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "UMA AGULHA", "y": 1040, "t0": 5.0, "size": 140, "color": "red", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 19:24", "y": 1160, "t0": 5.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "mont", "text": "o maior animal · {o menor buraco}", "y": 1330, "t0": 6.6, "size": 44, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "possivel", "dur": 10, "label": "MATEUS · 19:26", "booms": [0.6, 7.4],
+   "narration": "Mas Jesus olha para eles e diz: aos homens é impossível, mas para Deus tudo é possível. Muitos estudiosos notam o eco de Gênesis dezoito: há coisa difícil demais para o Senhor? A salvação não é conquista. É milagre.",
+   "elements": [
+    {"font": "anton", "text": "IMPOSSÍVEL", "y": 500, "t0": 0.6, "size": 130, "color": "red", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "aos homens", "y": 600, "t0": 0.9, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "POSSÍVEL", "y": 740, "t0": 2.4, "size": 150, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para Deus · MATEUS 19:26", "y": 850, "t0": 2.7, "size": 36, "color": "lime", "weight": 600, "maxw": 940, "tracking": 4},
+    {"font": "cardo_i", "text": "“há coisa {difícil demais} para o Senhor?”", "y": 1020, "t0": 5.0, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "GÊNESIS 18:14 · MUITOS ESTUDIOSOS NOTAM", "y": 1140, "t0": 5.3, "size": 28, "color": "lime", "weight": 600, "maxw": 940, "tracking": 4},
+    {"font": "anton", "text": "NÃO É CONQUISTA", "y": 1290, "t0": 8.0, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "É MILAGRE", "y": 1430, "t0": 8.8, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "criancas", "dur": 8, "label": "MATEUS · 19:14", "booms": [0.6, 5.0],
+   "narration": "Logo antes, Jesus abraça as crianças: delas é o Reino dos céus. Quem não tem nada para oferecer recebe tudo.",
+   "elements": [
+    {"font": "cardo_i", "text": "“deixai vir a mim os {pequeninos}… dos tais é o Reino dos céus”", "y": 600, "t0": 0.6, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 19:14", "y": 770, "t0": 1.0, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "NADA A OFERECER", "y": 1060, "t0": 4.4, "size": 105, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "RECEBE TUDO", "y": 1220, "t0": 5.2, "size": 135, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "regeneracao", "dur": 10, "label": "MATEUS · 19:28", "booms": [0.6, 7.0],
+   "narration": "E Jesus promete a regeneração. Em grego, palinguenesía: uma nova gênese, quando o Filho do Homem se assentar no trono da sua glória. O Rei que criou tudo no princípio vai fazer tudo novo.",
+   "elements": [
+    {"font": "greek", "text": "παλιγγενεσία", "y": 520, "t0": 0.5, "size": 110, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "palinguenesía · {nova gênese}", "y": 650, "t0": 0.9, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“quando o Filho do Homem se assentar no {trono da sua glória}”", "y": 860, "t0": 3.2, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 19:28 · DANIEL 7:13-14", "y": 1010, "t0": 3.6, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "O REI FAZ", "y": 1230, "t0": 7.2, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "TUDO NOVO", "y": 1380, "t0": 7.8, "size": 135, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "final", "dur": 9.5, "label": "MATEUS · 19", "booms": [2.0],
+   "narration": "Você não precisa ser bom o bastante. Precisa do único Bom. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "você não precisa ser {bom o bastante}", "y": 540, "t0": 0.3, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "PRECISA DO ÚNICO BOM", "y": 730, "t0": 2.2, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 19:17", "y": 840, "t0": 2.5, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1040, "t0": 4.0, "size": 90, "color": "lime", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1240, "t0": 5.0, "size": 110, "color": "cream", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1370, "t0": 5.5, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  }
+ ]
+}
