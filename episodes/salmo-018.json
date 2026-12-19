@@ -1,0 +1,88 @@
+{
+ "id": "salmo-018",
+ "book": "Salmos",
+ "chapter": 18,
+ "title": "Sem forças? Deus desce para te buscar",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Acordou sem forças? O Salmo 18 começa com uma declaração de amor: \"Eu te amo, ó Senhor, força minha\". Davi grita na angústia, e Deus abaixa os céus e desce para buscá-lo.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo18",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Bíblia"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 6.0,
+   "label": "SALMO DA MANHÃ · 18",
+   "booms": [0.2],
+   "narration": "Bom dia. Acordou sem forças? O Salmo dezoito começa com uma declaração de amor.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "ACORDOU", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "SEM FORÇAS?", "y": 1010, "t0": 1.1, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O {Salmo 18} começa com uma declaração de amor.", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 9.0,
+   "label": "SALMO 18:1-2",
+   "narration": "Eu te amo, ó Senhor, força minha. O verbo hebraico vem de rérrem, ventre: um amor que sai das entranhas. E logo depois: o Senhor é a minha rocha.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Eu te amo, ó Senhor, força minha. O Senhor é a minha rocha”", "y": 560, "t0": 0.3, "size": 54, "color": "cream", "maxw": 860},
+    {"font": "hebrew", "text": "רָחַם", "y": 820, "t0": 2.6, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "racham · de {rechem}, ventre", "y": 980, "t0": 3.2, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "um amor que sai das entranhas", "y": 1080, "t0": 4.2, "size": 40, "color": "dim", "weight": 500, "maxw": 760},
+    {"font": "anton", "text": "ELE É A SUA", "y": 1260, "t0": 6.4, "size": 90, "color": "cream", "maxw": 960, "anim": "pop"},
+    {"font": "anton", "text": "ROCHA.", "y": 1380, "t0": 6.7, "size": 110, "color": "lime", "maxw": 960, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 18:6,9",
+   "narration": "Na minha angústia, invoquei o Senhor. E a resposta? Ele abaixou os céus e desceu. Davi grita, e Deus desce.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Na minha angústia, invoquei o Senhor”", "y": 560, "t0": 0.2, "size": 58, "color": "cream", "maxw": 860},
+    {"font": "cardo_i", "text": "“Baixou ele os céus, e desceu”", "y": 760, "t0": 2.4, "size": 66, "color": "lime", "maxw": 860},
+    {"font": "mont", "text": "Salmo 18:6,9", "y": 880, "t0": 2.8, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "VOCÊ GRITA.", "y": 1080, "t0": 4.6, "size": 96, "color": "cream", "maxw": 960, "anim": "pop"},
+    {"font": "anton", "text": "DEUS DESCE.", "y": 1220, "t0": 5.6, "size": 110, "color": "lime", "glow": true, "maxw": 960, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 10.0,
+   "label": "SALMO 18 · CRISTO",
+   "booms": [5.2],
+   "narration": "Muitos estudiosos notam que esse descer aponta para o dia em que Deus desceu de verdade. O Verbo se fez carne. Em Jesus, Deus desceu até você.",
+   "elements": [
+    {"font": "mont", "text": "Muitos estudiosos notam: um dia Deus {desceu de verdade}.", "y": 540, "t0": 0.3, "size": 44, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "cardo_i", "text": "“o Verbo se fez carne e habitou entre nós”", "y": 730, "t0": 3.0, "size": 58, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "João 1:14", "y": 860, "t0": 3.4, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 1030, "t0": 5.2, "size": 210, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "DEUS QUE DESCEU ATÉ VOCÊ.", "y": 1210, "t0": 5.7, "size": 72, "color": "cream", "maxw": 960, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 9.6,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [0.4],
+   "narration": "Senhor, eu te amo. Sê hoje a minha força e a minha rocha. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, eu te amo.", "y": 560, "t0": 0.4, "size": 62, "color": "cream", "maxw": 700},
+    {"font": "cardo_i", "text": "Sê hoje a minha força e a minha rocha.", "y": 720, "t0": 1.8, "size": 54, "color": "dim", "maxw": 680},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.6, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
