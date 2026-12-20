@@ -1,0 +1,91 @@
+{
+ "id": "salmo-019",
+ "book": "Salmos",
+ "chapter": 19,
+ "title": "Deus em silêncio? O céu discorda",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Parece que Deus está em silêncio? O Salmo 19 diz que os céus contam a glória de Deus todos os dias, e que a Palavra dele restaura a alma. E o sol desta manhã aponta para Jesus, o sol nascente que nos visitou.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": [
+  "#Salmo19",
+  "#SalmoDaManhã",
+  "#OraçãoDaManhã",
+  "#BellFM",
+  "#Jesus",
+  "#Bíblia"
+ ],
+ "scenes": [
+  {
+   "name": "gancho",
+   "dur": 6.0,
+   "label": "SALMO DA MANHÃ · 19",
+   "booms": [0.2],
+   "narration": "Bom dia. Parece que Deus está em silêncio? Olhe para o céu desta manhã. Ele está falando.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "DEUS EM", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "SILÊNCIO?", "y": 1010, "t0": 1.1, "size": 140, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Olhe para o céu desta manhã. {Ele está falando.}", "y": 1200, "t0": 3.2, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1",
+   "dur": 9.0,
+   "label": "SALMO 19:1",
+   "narration": "Os céus proclamam a glória de Deus. Em hebraico, o verbo é messaperím: contam, como quem narra uma história. Todo dia, o céu conta a história de Deus.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Os céus proclamam a glória de Deus”", "y": 560, "t0": 0.3, "size": 62, "color": "cream", "maxw": 860},
+    {"font": "hebrew", "text": "מְסַפְּרִים", "y": 820, "t0": 2.6, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "mesaperim · {contam}, narram", "y": 980, "t0": 3.2, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "como quem conta uma história", "y": 1080, "t0": 4.2, "size": 40, "color": "dim", "weight": 500, "maxw": 760},
+    {"font": "anton", "text": "TODO DIA, O CÉU", "y": 1260, "t0": 6.2, "size": 86, "color": "cream", "maxw": 960, "anim": "pop"},
+    {"font": "anton", "text": "FALA DE DEUS.", "y": 1380, "t0": 6.5, "size": 100, "color": "lime", "maxw": 960, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2",
+   "dur": 8.0,
+   "label": "SALMO 19:7",
+   "narration": "Repare na estrutura: primeiro, Deus fala pela criação. Depois, pela Palavra. A lei do Senhor é perfeita e restaura a alma.",
+   "elements": [
+    {"font": "anton", "text": "CRIAÇÃO", "y": 560, "t0": 0.4, "size": 110, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "versículos 1 a 6", "y": 660, "t0": 0.8, "size": 36, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "↓", "y": 740, "t0": 1.6, "size": 50, "color": "dim", "weight": 500},
+    {"font": "anton", "text": "PALAVRA", "y": 840, "t0": 2.0, "size": 120, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "versículos 7 a 14", "y": 940, "t0": 2.4, "size": 36, "color": "dim", "weight": 600},
+    {"font": "cardo_i", "text": "“A lei do Senhor é perfeita e restaura a alma”", "y": 1150, "t0": 3.8, "size": 60, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 19:7", "y": 1290, "t0": 4.2, "size": 36, "color": "dim", "weight": 600}
+   ]
+  },
+  {
+   "name": "cristo",
+   "dur": 10.0,
+   "label": "SALMO 19 · CRISTO",
+   "booms": [5.4],
+   "narration": "O sol sai como um noivo do seu quarto. Muitos estudiosos notam aqui um eco do Messias: Lucas chama Jesus de o sol nascente que nos visitou. Ele é a luz desta manhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o sol… como noivo que sai do seu aposento”", "y": 540, "t0": 0.3, "size": 54, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "Salmo 19:4-5", "y": 670, "t0": 0.7, "size": 34, "color": "dim", "weight": 600},
+    {"font": "mont", "text": "Muitos estudiosos notam: “o {sol nascente} das alturas nos visitará”", "y": 820, "t0": 3.0, "size": 42, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Lucas 1:78", "y": 950, "t0": 3.4, "size": 34, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 1110, "t0": 5.4, "size": 210, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "anton", "text": "A LUZ DESTA MANHÃ.", "y": 1290, "t0": 5.9, "size": 76, "color": "cream", "maxw": 960, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "oracao",
+   "dur": 9.6,
+   "label": "ORAÇÃO DA MANHÃ",
+   "booms": [0.4],
+   "narration": "Senhor, minha rocha e meu redentor, que minhas palavras e meu coração te agradem hoje. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, minha rocha e meu redentor,", "y": 540, "t0": 0.4, "size": 58, "color": "cream", "maxw": 760},
+    {"font": "cardo_i", "text": "que minhas palavras e meu coração te agradem hoje.", "y": 730, "t0": 2.2, "size": 50, "color": "dim", "maxw": 760},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 5.0, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.8, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.6, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 7.0, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
