@@ -1,0 +1,571 @@
+{
+ "id": "mateus-20",
+ "book": "Mateus",
+ "chapter": 20,
+ "title": "Acha que chegou tarde demais para Deus?",
+ "cover_time": 1.8,
+ "caption": "Acha que chegou tarde demais para Deus? Em Mateus 20, quem chegou na última hora recebe o mesmo denário, porque a graça não é salário. E Jesus mostra o preço dessa generosidade: o Filho do Homem veio para servir e dar a sua vida em resgate por muitos.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": [
+  "#Mateus20",
+  "#Jesus",
+  "#Graça",
+  "#Resgate",
+  "#BellFM",
+  "#CristoEmCadaCapítulo"
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 20 · EP 20/28",
+   "booms": [
+    0.15,
+    3.4
+   ],
+   "narration": "Acha que chegou tarde demais para Deus? Em Mateus vinte, homens chamados na última hora recebem o salário do dia inteiro.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "CHEGOU",
+     "y": 780,
+     "t0": 0.15,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.9
+    },
+    {
+     "font": "anton",
+     "text": "TARDE DEMAIS",
+     "y": 950,
+     "t0": 0.4,
+     "size": 150,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true,
+     "t1": 2.9
+    },
+    {
+     "font": "anton",
+     "text": "PARA DEUS?",
+     "y": 1120,
+     "t0": 0.65,
+     "size": 130,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "t1": 2.9
+    },
+    {
+     "font": "mont",
+     "text": "chamados na {última hora}",
+     "y": 820,
+     "t0": 3.4,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "O DIA INTEIRO",
+     "y": 990,
+     "t0": 4.8,
+     "size": 130,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:6-9",
+     "y": 1110,
+     "t0": 5.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "olho_mau",
+   "dur": 10,
+   "label": "MATEUS · 20:15",
+   "booms": [
+    0.5,
+    7.4
+   ],
+   "narration": "Os primeiros reclamam. E o dono responde: o teu olho é mau porque eu sou bom? Em grego, ophthalmós ponerós: olho mau, expressão hebraica para inveja. A graça não é salário. É generosidade.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“é {mau} o teu olho porque eu sou {bom}?”",
+     "y": 540,
+     "t0": 0.5,
+     "size": 64,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:15",
+     "y": 680,
+     "t0": 0.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "ὁ ὀφθαλμός σου πονηρός",
+     "y": 840,
+     "t0": 3.0,
+     "size": 72,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "olho mau = {inveja} · DEUTERONÔMIO 15:9",
+     "y": 970,
+     "t0": 4.4,
+     "size": 38,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "NÃO É SALÁRIO",
+     "y": 1230,
+     "t0": 7.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "É GENEROSIDADE",
+     "y": 1390,
+     "t0": 8.3,
+     "size": 115,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "cruz",
+   "dur": 9,
+   "label": "MATEUS · 20:18-19",
+   "booms": [
+    0.6,
+    5.2
+   ],
+   "narration": "Pela primeira vez em Mateus, Jesus diz como vai morrer: crucificado. E ao terceiro dia ressuscitará. Ele sabe o preço, e sobe mesmo assim.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "pela {primeira vez} em Mateus",
+     "y": 540,
+     "t0": 0.4,
+     "size": 50,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "CRUCIFICADO",
+     "y": 720,
+     "t0": 1.6,
+     "size": 150,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "greek",
+     "text": "σταυρῶσαι",
+     "y": 860,
+     "t0": 2.2,
+     "size": 72,
+     "color": "lime",
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "ao terceiro dia {ressuscitará}",
+     "y": 990,
+     "t0": 3.4,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:19",
+     "y": 1070,
+     "t0": 3.7,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "ELE SOBE",
+     "y": 1260,
+     "t0": 5.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "MESMO ASSIM",
+     "y": 1400,
+     "t0": 6.2,
+     "size": 125,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "calice",
+   "dur": 9,
+   "label": "MATEUS · 20:21-22",
+   "booms": [
+    0.6,
+    5.6
+   ],
+   "narration": "A mãe de Tiago e João pede: um à tua direita, outro à esquerda. Jesus pergunta: podeis beber o cálice? Muitos estudiosos notam: na cruz, à sua direita e esquerda, estarão dois ladrões.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "um à {direita}, outro à {esquerda}",
+     "y": 520,
+     "t0": 0.4,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:21",
+     "y": 600,
+     "t0": 0.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "PODEIS BEBER",
+     "y": 790,
+     "t0": 3.0,
+     "size": 120,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "O CÁLICE?",
+     "y": 940,
+     "t0": 3.5,
+     "size": 140,
+     "color": "red",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:22",
+     "y": 1050,
+     "t0": 3.8,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "muitos estudiosos notam: na cruz, {dois ladrões}",
+     "y": 1250,
+     "t0": 6.0,
+     "size": 40,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 27:38",
+     "y": 1380,
+     "t0": 6.4,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "resgate",
+   "dur": 11,
+   "label": "MATEUS · 20:28",
+   "booms": [
+    0.5,
+    7.8
+   ],
+   "narration": "Então o versículo central: o Filho do Homem veio para servir e dar a sua vida em resgate por muitos. Lútron antí polôn. Eco de Isaías cinquenta e três: o Servo levou o pecado de muitos.",
+   "elements": [
+    {
+     "font": "cardo_i",
+     "text": "“não veio para ser servido, mas para {servir} e dar a sua vida em resgate por muitos”",
+     "y": 560,
+     "t0": 0.5,
+     "size": 58,
+     "color": "cream",
+     "maxw": 920
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:28",
+     "y": 760,
+     "t0": 0.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "greek",
+     "text": "λύτρον ἀντὶ πολλῶν",
+     "y": 920,
+     "t0": 5.0,
+     "size": 82,
+     "color": "lime",
+     "glow": true,
+     "anim": "pop"
+    },
+    {
+     "font": "mont",
+     "text": "resgate {no lugar de} muitos",
+     "y": 1040,
+     "t0": 5.4,
+     "size": 44,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "cardo_i",
+     "text": "“levou sobre si o pecado de {muitos}”",
+     "y": 1250,
+     "t0": 8.0,
+     "size": 58,
+     "color": "cream",
+     "maxw": 900
+    },
+    {
+     "font": "mont",
+     "text": "ISAÍAS 53:12",
+     "y": 1360,
+     "t0": 8.3,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    }
+   ]
+  },
+  {
+   "name": "cegos",
+   "dur": 9,
+   "label": "MATEUS · 20:30-34",
+   "booms": [
+    0.6,
+    5.4
+   ],
+   "narration": "Em Jericó, dois cegos gritam: Filho de Davi, tem compaixão de nós! Jesus para e toca os olhos deles. A caminho da cruz, o Rei ainda para por quem clama.",
+   "elements": [
+    {
+     "font": "anton",
+     "text": "FILHO DE DAVI",
+     "y": 540,
+     "t0": 0.6,
+     "size": 120,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "{tem compaixão} de nós!",
+     "y": 660,
+     "t0": 1.2,
+     "size": 48,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:30",
+     "y": 740,
+     "t0": 1.5,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "mont",
+     "text": "Jesus {para} e toca os olhos deles",
+     "y": 940,
+     "t0": 3.6,
+     "size": 46,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:34",
+     "y": 1020,
+     "t0": 3.9,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "O REI PARA",
+     "y": 1240,
+     "t0": 6.0,
+     "size": 115,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "POR QUEM CLAMA",
+     "y": 1390,
+     "t0": 6.6,
+     "size": 115,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 20",
+   "booms": [
+    2.0
+   ],
+   "narration": "Não é tarde demais. O Rei pagou o resgate por você. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {
+     "font": "mont",
+     "text": "não é {tarde demais}",
+     "y": 540,
+     "t0": 0.3,
+     "size": 52,
+     "color": "cream",
+     "weight": 600,
+     "maxw": 940
+    },
+    {
+     "font": "anton",
+     "text": "O REI PAGOU O RESGATE",
+     "y": 730,
+     "t0": 1.8,
+     "size": 95,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "MATEUS 20:28",
+     "y": 840,
+     "t0": 2.1,
+     "size": 32,
+     "color": "lime",
+     "weight": 600,
+     "maxw": 940,
+     "tracking": 6
+    },
+    {
+     "font": "anton",
+     "text": "COMENTE AMÉM",
+     "y": 1040,
+     "t0": 3.6,
+     "size": 90,
+     "color": "lime",
+     "anim": "pop",
+     "maxw": 960
+    },
+    {
+     "font": "anton",
+     "text": "SIGA A BELLFM",
+     "y": 1240,
+     "t0": 4.6,
+     "size": 110,
+     "color": "cream",
+     "anim": "pop",
+     "maxw": 960,
+     "glow": true
+    },
+    {
+     "font": "mont",
+     "text": "para não perder {o capítulo de amanhã}",
+     "y": 1370,
+     "t0": 5.1,
+     "size": 40,
+     "color": "dim",
+     "weight": 600,
+     "maxw": 940
+    }
+   ]
+  }
+ ]
+}
