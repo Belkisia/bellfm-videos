@@ -1,0 +1,102 @@
+{
+ "id": "mateus-21",
+ "book": "Mateus",
+ "chapter": 21,
+ "title": "Quando tudo treme: quem é este?",
+ "cover_time": 1.8,
+ "caption": "Quando tudo treme ao seu redor, Mateus 21 faz a pergunta certa: quem é este? É o Rei manso de Zacarias 9, montado num jumentinho, o Hosana que significa \"salva, por favor\", a pedra rejeitada que virou pedra angular.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus21", "#Jesus", "#Hosana", "#ReiManso", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 21 · EP 21/28",
+   "booms": [0.15, 3.4],
+   "narration": "Sua vida está tremendo? Em Mateus vinte e um, uma cidade inteira treme e pergunta: quem é este?",
+   "elements": [
+    {"font": "anton", "text": "SUA VIDA", "y": 780, "t0": 0.15, "size": 130, "color": "cream", "anim": "pop", "maxw": 960, "t1": 2.9},
+    {"font": "anton", "text": "ESTÁ TREMENDO?", "y": 950, "t0": 0.4, "size": 140, "color": "red", "anim": "pop", "maxw": 960, "glow": true, "t1": 2.9},
+    {"font": "mont", "text": "a cidade inteira {tremeu}", "y": 760, "t0": 3.2, "size": 52, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "greek", "text": "ἐσείσθη", "y": 880, "t0": 3.6, "size": 76, "color": "lime", "glow": true},
+    {"font": "anton", "text": "QUEM É ESTE?", "y": 1050, "t0": 4.6, "size": 135, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 21:10", "y": 1170, "t0": 4.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "jumentinho",
+   "dur": 10,
+   "label": "MATEUS · 21:1-5",
+   "booms": [0.5, 7.2],
+   "narration": "Jesus entra em Jerusalém montado num jumentinho. Mateus cita Zacarias nove: eis que o teu Rei vem a ti, manso. Em grego, praús. O Rei não chega com espada. Chega com mansidão.",
+   "elements": [
+    {"font": "cardo_i", "text": "“eis que o teu {Rei} vem a ti, {manso}, montado num jumentinho”", "y": 560, "t0": 0.5, "size": 60, "color": "cream", "maxw": 920},
+    {"font": "mont", "text": "MATEUS 21:5 · ZACARIAS 9:9", "y": 760, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "greek", "text": "πραΰς", "y": 920, "t0": 4.2, "size": 90, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "praús = {manso}", "y": 1030, "t0": 4.5, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "SEM ESPADA", "y": 1230, "t0": 7.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "COM MANSIDÃO", "y": 1390, "t0": 7.9, "size": 115, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "hosana",
+   "dur": 10,
+   "label": "MATEUS · 21:9",
+   "booms": [0.5, 7.0],
+   "narration": "O povo grita: Hosana ao Filho de Davi! Hosana vem do hebraico hoshía ná: salva, por favor. É o Salmo cento e dezoito. Sem saber, pediam exatamente o que Ele veio fazer.",
+   "elements": [
+    {"font": "anton", "text": "HOSANA", "y": 560, "t0": 0.5, "size": 150, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "ao {Filho de Davi}!", "y": 680, "t0": 1.0, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 21:9", "y": 760, "t0": 1.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "hebrew", "text": "הוֹשִׁיעָה נָּא", "y": 920, "t0": 3.2, "size": 82, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "{salva}, por favor · SALMO 118:25", "y": 1040, "t0": 3.6, "size": 40, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "PEDIAM O QUE", "y": 1240, "t0": 7.1, "size": 105, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "ELE VEIO FAZER", "y": 1390, "t0": 7.7, "size": 110, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "templo",
+   "dur": 10,
+   "label": "MATEUS · 21:12-14",
+   "booms": [0.5, 6.6],
+   "narration": "No templo, Ele derruba as mesas: minha casa será chamada casa de oração. Isaías cinquenta e seis e Jeremias sete. E logo ali, cegos e coxos chegam até Ele, e são curados.",
+   "elements": [
+    {"font": "anton", "text": "MESAS NO CHÃO", "y": 540, "t0": 0.4, "size": 115, "color": "red", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "cardo_i", "text": "“minha casa será chamada {casa de oração}”", "y": 720, "t0": 1.4, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 21:13 · ISAÍAS 56:7 · JEREMIAS 7:11", "y": 860, "t0": 1.8, "size": 30, "color": "lime", "weight": 600, "maxw": 940, "tracking": 4},
+    {"font": "mont", "text": "cegos e coxos {são curados}", "y": 1060, "t0": 6.6, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 21:14", "y": 1140, "t0": 6.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "O REI PURIFICA", "y": 1320, "t0": 7.6, "size": 105, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "pedra",
+   "dur": 11,
+   "label": "MATEUS · 21:37-42",
+   "booms": [0.5, 7.0],
+   "narration": "Na parábola da vinha, o dono envia por último o próprio filho. Eles o matam. E Jesus cita de novo o Salmo cento e dezoito: a pedra que os construtores rejeitaram tornou-se a pedra angular. Muitos estudiosos notam: o capítulo começa e termina nesse Salmo.",
+   "elements": [
+    {"font": "mont", "text": "por último, enviou o {próprio filho}", "y": 520, "t0": 0.4, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "MATEUS 21:37", "y": 600, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "A PEDRA REJEITADA", "y": 790, "t0": 3.4, "size": 105, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "PEDRA ANGULAR", "y": 940, "t0": 4.4, "size": 130, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 21:42 · SALMO 118:22", "y": 1060, "t0": 4.7, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "mont", "text": "muitos estudiosos notam: começa e termina no {Salmo 118}", "y": 1280, "t0": 8.2, "size": 40, "color": "cream", "weight": 600, "maxw": 920}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 21",
+   "booms": [2.0],
+   "narration": "Quando tudo treme, a resposta é Ele: o Rei manso que veio te salvar. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "mont", "text": "quando tudo {treme}", "y": 540, "t0": 0.3, "size": 52, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "O REI MANSO TE SALVA", "y": 730, "t0": 1.8, "size": 95, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 21:5", "y": 840, "t0": 2.1, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1040, "t0": 3.6, "size": 90, "color": "lime", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1240, "t0": 4.6, "size": 110, "color": "cream", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1370, "t0": 5.1, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  }
+ ]
+}
