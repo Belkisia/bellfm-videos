@@ -1,0 +1,69 @@
+{
+ "id": "salmo-022",
+ "book": "Salmos",
+ "chapter": 22,
+ "title": "Quando Deus parece em silêncio",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! O Salmo 22 começa com um grito: \"Deus meu, Deus meu, por que me desamparaste?\" e termina em louvor. Na cruz, Jesus orou essas mesmas palavras: Ele foi abandonado para que você nunca seja.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo22", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Cruz"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 22", "booms": [0.2],
+   "narration": "Bom dia. Você orou e parece que Deus ficou em silêncio? O Salmo vinte e dois começa exatamente com esse grito.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "DEUS EM", "y": 870, "t0": 0.8, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "SILÊNCIO?", "y": 1010, "t0": 1.1, "size": 140, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O Salmo 22 começa com {esse grito}.", "y": 1200, "t0": 3.0, "size": 48, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 22:1",
+   "narration": "Deus meu, Deus meu, por que me desamparaste? Em hebraico: Elí, Elí. Repare: mesmo no grito, Davi ainda diz meu Deus.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Deus meu, Deus meu, por que me desamparaste?”", "y": 560, "t0": 0.3, "size": 58, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 22:1", "y": 710, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "אֵלִי", "y": 900, "t0": 2.6, "size": 190, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Eli · {meu Deus}", "y": 1080, "t0": 3.2, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "AINDA É MEU.", "y": 1270, "t0": 5.0, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 22 · ESTRUTURA",
+   "narration": "E o Salmo não termina no abandono. No versículo vinte e dois, o mesmo homem canta: anunciarei o teu nome a meus irmãos. Do grito ao louvor.",
+   "elements": [
+    {"font": "mont", "text": "versículo 1: {o grito}", "y": 560, "t0": 0.3, "size": 50, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "↓", "y": 650, "t0": 1.2, "size": 50, "color": "dim", "weight": 500},
+    {"font": "mont", "text": "versículo 22: {o louvor}", "y": 740, "t0": 1.6, "size": 50, "color": "cream", "weight": 600},
+    {"font": "cardo_i", "text": "“Anunciarei o teu nome a meus irmãos”", "y": 930, "t0": 3.0, "size": 54, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 22:22", "y": 1060, "t0": 3.4, "size": 34, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "DO GRITO", "y": 1230, "t0": 5.2, "size": 100, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "AO LOUVOR.", "y": 1360, "t0": 5.5, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 9.0, "label": "SALMO 22 · CRISTO", "booms": [3.6],
+   "narration": "Na cruz, Jesus gritou essas mesmas palavras. Mateus vinte e sete, quarenta e seis. Ele foi abandonado no seu lugar, para que você nunca seja.",
+   "elements": [
+    {"font": "mont", "text": "Na cruz, Jesus orou {este Salmo}.", "y": 560, "t0": 0.3, "size": 48, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Mateus 27:46", "y": 670, "t0": 0.8, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 900, "t0": 3.6, "size": 210, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Abandonado no seu lugar, para que {você nunca seja}.", "y": 1120, "t0": 4.6, "size": 44, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Hebreus 13:5", "y": 1290, "t0": 5.6, "size": 34, "color": "dim", "weight": 600}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, quando eu me sentir sozinho, lembra-me que Jesus foi abandonado por mim. Tu ainda és o meu Deus. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, quando eu me sentir sozinho, lembra-me da cruz.", "y": 540, "t0": 0.4, "size": 54, "color": "cream", "maxw": 800},
+    {"font": "cardo_i", "text": "Tu ainda és o meu Deus.", "y": 740, "t0": 2.8, "size": 50, "color": "dim", "maxw": 780},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
