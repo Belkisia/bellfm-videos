@@ -1,0 +1,116 @@
+{
+ "id": "mateus-23",
+ "book": "Mateus",
+ "chapter": 23,
+ "title": "Cansado de fingir?",
+ "cover_time": 1.8,
+ "caption": "Fotos perfeitas de fim de ano e, por dentro, um cansaço que ninguém vê? Em Mateus 23, Jesus arranca a máscara da religião de aparência e mostra um coração de mãe: como a galinha que ajunta os pintinhos debaixo das asas.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus23", "#Jesus", "#SemMascaras", "#Evangelho", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 23 · EP 23/28",
+   "booms": [0.15, 3.4],
+   "narration": "Fotos perfeitas de fim de ano, e por dentro um cansaço que ninguém vê? Mateus vinte e três fala com quem está cansado de fingir.",
+   "elements": [
+    {"font": "anton", "text": "FOTO PERFEITA.", "y": 760, "t0": 0.15, "size": 120, "color": "cream", "anim": "pop", "maxw": 960, "t1": 3.0},
+    {"font": "anton", "text": "SORRISO PRONTO.", "y": 900, "t0": 0.6, "size": 120, "color": "cream", "anim": "pop", "maxw": 960, "t1": 3.0},
+    {"font": "anton", "text": "POR DENTRO?", "y": 1040, "t0": 1.1, "size": 120, "color": "red", "anim": "pop", "maxw": 960, "glow": true, "t1": 3.0},
+    {"font": "anton", "text": "CANSADO", "y": 860, "t0": 3.4, "size": 160, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "DE FINGIR?", "y": 1020, "t0": 3.8, "size": 150, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 23", "y": 1160, "t0": 4.2, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "mascara",
+   "dur": 9,
+   "label": "MATEUS · 23:13",
+   "booms": [0.5, 4.6],
+   "narration": "Sete vezes Jesus diz: ai de vós, hipócritas. Em grego, hipocritês era a palavra do teatro: o ator que fala por trás de uma máscara.",
+   "elements": [
+    {"font": "cardo_i", "text": "“ai de vós, escribas e fariseus, {hipócritas}!”", "y": 540, "t0": 0.5, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 23:13", "y": 680, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "greek", "text": "ὑποκριτής", "y": 900, "t0": 3.6, "size": 100, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "hypokrités = {ator} de teatro", "y": 1030, "t0": 4.0, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "ALGUÉM POR TRÁS", "y": 1220, "t0": 5.2, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "DE UMA MÁSCARA", "y": 1350, "t0": 5.6, "size": 110, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "fardos",
+   "dur": 10,
+   "label": "MATEUS · 23:4",
+   "booms": [0.5, 6.0],
+   "narration": "Eles atam fardos pesados nos ombros dos outros e não movem um dedo. Mas, em Mateus onze, Jesus disse: o meu fardo é leve. A religião de aparência pesa. Cristo alivia.",
+   "elements": [
+    {"font": "cardo_i", "text": "“atam fardos {pesados} e os põem sobre os ombros dos homens”", "y": 560, "t0": 0.5, "size": 58, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 23:4", "y": 710, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "cardo_i", "text": "“o meu fardo é {leve}”", "y": 900, "t0": 4.0, "size": 68, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 11:30", "y": 1000, "t0": 4.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "A APARÊNCIA PESA", "y": 1200, "t0": 6.0, "size": 100, "color": "dim", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "CRISTO ALIVIA", "y": 1340, "t0": 6.8, "size": 115, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "mestre",
+   "dur": 8,
+   "label": "MATEUS · 23:8-10",
+   "booms": [0.5, 4.2],
+   "narration": "Você não precisa impressionar ninguém. Jesus diz: um só é o vosso Mestre, o Cristo, e vós todos sois irmãos.",
+   "elements": [
+    {"font": "mont", "text": "você não precisa {impressionar} ninguém", "y": 560, "t0": 0.4, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "UM SÓ É O", "y": 780, "t0": 2.6, "size": 120, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "VOSSO MESTRE", "y": 920, "t0": 3.0, "size": 120, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "cardo_i", "text": "“o {Cristo}… e vós todos sois irmãos”", "y": 1080, "t0": 4.2, "size": 60, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 23:8-10", "y": 1180, "t0": 4.5, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "ais",
+   "dur": 9,
+   "label": "MATEUS · 5 ↔ 23",
+   "booms": [0.5, 5.0],
+   "narration": "Muitos estudiosos notam a moldura: Jesus começa seu ensino com bem-aventuranças, no capítulo cinco, e termina com ais, aqui. Bênção para os humildes. Alerta para os orgulhosos.",
+   "elements": [
+    {"font": "mont", "text": "muitos estudiosos notam a {moldura}:", "y": 540, "t0": 0.4, "size": 44, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "BEM-AVENTURADOS", "y": 720, "t0": 2.0, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 5", "y": 820, "t0": 2.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "AI DE VÓS", "y": 1000, "t0": 4.0, "size": 120, "color": "red", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 23", "y": 1110, "t0": 4.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "mont", "text": "bênção para os {humildes}", "y": 1270, "t0": 5.8, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "alerta para os [orgulhosos]", "y": 1360, "t0": 6.6, "size": 46, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "asas",
+   "dur": 11,
+   "label": "MATEUS · 23:37",
+   "booms": [0.5, 7.2],
+   "narration": "E o capítulo termina com lágrimas: quantas vezes quis eu ajuntar os teus filhos, como a galinha ajunta os pintinhos debaixo das asas. É a linguagem dos Salmos sobre Deus. Jesus fala como o próprio Deus que abriga.",
+   "elements": [
+    {"font": "cardo_i", "text": "“quantas vezes quis eu {ajuntar} os teus filhos, como a galinha ajunta os seus pintinhos debaixo das {asas}”", "y": 580, "t0": 0.5, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 23:37", "y": 760, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "cardo_i", "text": "“debaixo das suas asas estarás seguro”", "y": 960, "t0": 5.2, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "SALMO 91:4", "y": 1050, "t0": 5.5, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "O DEUS QUE", "y": 1240, "t0": 7.2, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "TE ABRIGA", "y": 1380, "t0": 7.6, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 23",
+   "booms": [2.0],
+   "narration": "Tire a máscara. Debaixo das asas de Cristo você pode ser verdadeiro. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "anton", "text": "TIRE A MÁSCARA", "y": 560, "t0": 0.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "debaixo das asas de {Cristo}", "y": 700, "t0": 1.6, "size": 50, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "SEJA VERDADEIRO", "y": 840, "t0": 2.4, "size": 105, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 1050, "t0": 3.8, "size": 90, "color": "lime", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1240, "t0": 4.8, "size": 110, "color": "cream", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1370, "t0": 5.3, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  }
+ ]
+}
