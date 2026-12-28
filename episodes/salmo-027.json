@@ -1,0 +1,68 @@
+{
+ "id": "salmo-027",
+ "book": "Salmos",
+ "chapter": 27,
+ "title": "Acordou com medo? O Senhor é a sua luz",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Davi tinha exércitos contra ele e mesmo assim disse: \"O Senhor é a minha luz e a minha salvação; a quem temerei?\" Jesus é a luz que nenhuma escuridão apaga.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo27", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Medo"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 27", "booms": [0.2],
+   "narration": "Bom dia. Você acordou com medo do que vem hoje? O Salmo vinte e sete foi escrito por alguém cercado de inimigos.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "ACORDOU", "y": 870, "t0": 0.8, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "COM MEDO?", "y": 1010, "t0": 1.1, "size": 140, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "O Salmo 27 foi escrito {cercado de inimigos}.", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 27:1",
+   "narration": "O Senhor é a minha luz e a minha salvação; a quem temerei? Em hebraico: Orí, a minha luz. Não é uma luz qualquer. É minha.",
+   "elements": [
+    {"font": "cardo_i", "text": "“O Senhor é a minha luz e a minha salvação; a quem temerei?”", "y": 560, "t0": 0.3, "size": 56, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 27:1", "y": 730, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "אוֹרִי", "y": 920, "t0": 3.0, "size": 190, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "ori · {a minha luz}", "y": 1100, "t0": 3.6, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "NÃO É QUALQUER LUZ.", "y": 1270, "t0": 5.2, "size": 90, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "É MINHA.", "y": 1390, "t0": 5.6, "size": 110, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 27:4",
+   "narration": "Com tudo isso em volta, Davi não pediu vitória. Pediu uma coisa só: morar na casa do Senhor e contemplar a sua beleza.",
+   "elements": [
+    {"font": "mont", "text": "Cercado, Davi pediu {uma coisa só}:", "y": 560, "t0": 0.3, "size": 48, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "cardo_i", "text": "“Uma coisa pedi ao Senhor… contemplar a formosura do Senhor”", "y": 780, "t0": 2.2, "size": 56, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 27:4", "y": 950, "t0": 2.6, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "NÃO PEDIU VITÓRIA.", "y": 1150, "t0": 4.6, "size": 90, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "PEDIU DEUS.", "y": 1280, "t0": 5.2, "size": 120, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.5, "label": "SALMO 27 · CRISTO", "booms": [2.4],
+   "narration": "Séculos depois, Jesus disse: Eu sou a luz do mundo. Quem me segue não andará em trevas. A luz de Davi tem nome e rosto.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Eu sou a luz do mundo.”", "y": 580, "t0": 0.3, "size": 62, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "João 8:12", "y": 690, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 900, "t0": 2.4, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Quem o segue {não anda em trevas}.", "y": 1110, "t0": 3.6, "size": 46, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "A luz de Davi tem {nome e rosto}.", "y": 1260, "t0": 5.2, "size": 48, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, sê a minha luz hoje. Quando o medo chegar, que eu te busque primeiro. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, sê a minha luz hoje.", "y": 540, "t0": 0.4, "size": 58, "color": "cream", "maxw": 800},
+    {"font": "cardo_i", "text": "Quando o medo chegar, que eu te busque primeiro.", "y": 740, "t0": 2.2, "size": 50, "color": "dim", "maxw": 800},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.8, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.6, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.4, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.8, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
