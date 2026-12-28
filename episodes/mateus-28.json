@@ -1,0 +1,116 @@
+{
+ "id": "mateus-28",
+ "book": "Mateus",
+ "chapter": 28,
+ "title": "Com você todos os dias",
+ "cover_time": 1.8,
+ "caption": "Medo do que o ano que vem vai trazer? Mateus 28 começa com um túmulo vazio e termina com a mesma promessa do capítulo 1: Emanuel, Deus conosco. O Rei ressuscitado diz: eu estou convosco todos os dias.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Mateus28", "#Ressurreição", "#Emanuel", "#Jesus", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS 28 · EP 28/28",
+   "booms": [0.15, 3.4],
+   "narration": "Medo do que o ano que vem vai trazer? Mateus vinte e oito termina com uma promessa para todos os dias.",
+   "elements": [
+    {"font": "anton", "text": "ANO NOVO.", "y": 760, "t0": 0.15, "size": 120, "color": "cream", "anim": "pop", "maxw": 960, "t1": 3.0},
+    {"font": "anton", "text": "MEDO NOVO?", "y": 900, "t0": 0.7, "size": 130, "color": "red", "anim": "pop", "maxw": 960, "glow": true, "t1": 3.0},
+    {"font": "anton", "text": "UMA PROMESSA", "y": 840, "t0": 3.4, "size": 130, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "PARA TODOS OS DIAS", "y": 990, "t0": 3.8, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "MATEUS 28", "y": 1130, "t0": 4.2, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "tumulo",
+   "dur": 9,
+   "label": "MATEUS · 28:6",
+   "booms": [0.5, 4.4],
+   "narration": "O anjo diz às mulheres: ele não está aqui; ressuscitou, como havia dito. Em grego, eguérte: foi levantado. O Pai confirmou cada palavra do Filho.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Ele não está aqui; {ressuscitou}, como havia dito”", "y": 560, "t0": 0.5, "size": 62, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:6", "y": 700, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "greek", "text": "ἠγέρθη", "y": 920, "t0": 3.8, "size": 110, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "ēgérthē = {foi levantado}", "y": 1050, "t0": 4.2, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "CADA PALAVRA", "y": 1230, "t0": 5.6, "size": 105, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "CUMPRIDA", "y": 1360, "t0": 6.0, "size": 120, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "irmaos",
+   "dur": 9,
+   "label": "MATEUS · 28:8-10",
+   "booms": [0.5, 5.4],
+   "narration": "Elas correm com medo e grande alegria. E Jesus diz: não temais, ide avisar a meus irmãos. Os mesmos que tinham fugido. Ele os chama de irmãos.",
+   "elements": [
+    {"font": "cardo_i", "text": "“com {temor} e grande {alegria}”", "y": 560, "t0": 0.5, "size": 64, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:8", "y": 660, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "cardo_i", "text": "“Não temais; ide avisar a meus {irmãos}”", "y": 860, "t0": 3.0, "size": 62, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:10", "y": 980, "t0": 3.3, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "mont", "text": "os mesmos que [fugiram]", "y": 1180, "t0": 5.4, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "CHAMADOS DE IRMÃOS", "y": 1330, "t0": 6.2, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "autoridade",
+   "dur": 10,
+   "label": "MATEUS · 28:18",
+   "booms": [0.5, 5.2],
+   "narration": "Toda a autoridade me foi dada no céu e na terra. Muitos estudiosos notam o eco de Daniel sete: o Filho do Homem recebe domínio, e todos os povos o servem.",
+   "elements": [
+    {"font": "anton", "text": "TODA", "y": 560, "t0": 0.4, "size": 140, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "A AUTORIDADE", "y": 700, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "no {céu} e na {terra} · MATEUS 28:18", "y": 820, "t0": 1.4, "size": 36, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "muitos estudiosos notam o {eco}:", "y": 1000, "t0": 4.0, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“foi-lhe dado {domínio}… para que todos os povos o servissem”", "y": 1150, "t0": 5.2, "size": 56, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "DANIEL 7:14", "y": 1290, "t0": 5.6, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "nacoes",
+   "dur": 9,
+   "label": "MATEUS · 1:1 ↔ 28:19",
+   "booms": [0.5, 5.6],
+   "narration": "Por isso: ide e fazei discípulos de todas as nações. O livro começou com Jesus, filho de Abraão, a quem Deus prometeu abençoar todas as famílias da terra. E termina enviando a bênção a todas as nações.",
+   "elements": [
+    {"font": "cardo_i", "text": "“fazei discípulos de {todas as nações}”", "y": 560, "t0": 0.5, "size": 62, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:19", "y": 680, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "mont", "text": "Jesus, {filho de Abraão} · MATEUS 1:1", "y": 880, "t0": 3.4, "size": 40, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“em ti serão {benditas} todas as famílias”", "y": 990, "t0": 4.6, "size": 52, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "GÊNESIS 12:3", "y": 1070, "t0": 4.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "A PROMESSA", "y": 1200, "t0": 6.4, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "CHEGA A TODOS", "y": 1340, "t0": 6.8, "size": 115, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "emanuel",
+   "dur": 10,
+   "label": "MATEUS · 1:23 ↔ 28:20",
+   "booms": [0.5, 4.2, 7.6],
+   "narration": "E a última frase amarra o livro inteiro. No capítulo um: Emanuel, Deus conosco. No capítulo vinte e oito: eu estou convosco todos os dias. Mateus começa e termina com Deus perto de você.",
+   "elements": [
+    {"font": "mont", "text": "a última frase amarra o {livro inteiro}", "y": 520, "t0": 0.4, "size": 42, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "cardo_i", "text": "“{Emanuel}: Deus conosco”", "y": 700, "t0": 1.8, "size": 66, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 1:23", "y": 790, "t0": 2.1, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "cardo_i", "text": "“eu estou {convosco} todos os dias”", "y": 960, "t0": 4.2, "size": 66, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:20", "y": 1060, "t0": 4.5, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "DEUS PERTO", "y": 1250, "t0": 7.6, "size": 115, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "DE VOCÊ", "y": 1390, "t0": 8.0, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9.5,
+   "label": "MATEUS · 28",
+   "booms": [2.0],
+   "narration": "Seja qual for o ano que vem, o Rei ressuscitado estará com você todos os dias. Comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "anton", "text": "TODOS OS DIAS", "y": 560, "t0": 0.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "o Rei {ressuscitado} está com você", "y": 700, "t0": 1.6, "size": 48, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 900, "t0": 3.4, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1180, "t0": 4.8, "size": 110, "color": "cream", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1310, "t0": 5.3, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  }
+ ]
+}
