@@ -1,0 +1,68 @@
+{
+ "id": "salmo-028",
+ "book": "Salmos",
+ "chapter": 28,
+ "title": "Deus parece em silêncio? Ele ouviu",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! No Salmo 28, Davi começa implorando \"não sejas surdo para comigo\" e termina dizendo \"ele ouviu a voz das minhas súplicas\". No Getsêmani, Jesus também clamou com lágrimas e foi ouvido.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo28", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Oração"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 28", "booms": [0.2],
+   "narration": "Bom dia. Você ora e parece que Deus está em silêncio? Davi sentiu isso no Salmo vinte e oito.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "DEUS PARECE", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "EM SILÊNCIO?", "y": 1010, "t0": 1.1, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Davi também sentiu isso. {Salmo 28.}", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 28:1",
+   "narration": "A ti clamo, ó Senhor; rocha minha, não sejas surdo para comigo. Em hebraico, Tsurí: a minha rocha. Ele clama à rocha que não se move.",
+   "elements": [
+    {"font": "cardo_i", "text": "“A ti clamo, ó Senhor; rocha minha, não sejas surdo para comigo”", "y": 560, "t0": 0.3, "size": 54, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 28:1", "y": 740, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "צוּרִי", "y": 930, "t0": 3.4, "size": 190, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "tsuri · {a minha rocha}", "y": 1110, "t0": 4.0, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "A ROCHA NÃO SE MOVE.", "y": 1290, "t0": 5.6, "size": 90, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 28:2 · 28:6",
+   "narration": "Repare: no versículo dois ele pede, ouve a voz das minhas súplicas. No versículo seis, as mesmas palavras viram louvor: ele ouviu.",
+   "elements": [
+    {"font": "mont", "text": "v. 2 · “ouve a voz das minhas súplicas”", "y": 560, "t0": 0.3, "size": 44, "color": "dim", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "OUVE...", "y": 720, "t0": 1.2, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "↓", "y": 840, "t0": 2.6, "size": 50, "color": "dim", "weight": 500},
+    {"font": "mont", "text": "v. 6 · “Bendito seja o Senhor, porque {ouviu} a voz das minhas súplicas”", "y": 960, "t0": 3.2, "size": 44, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "anton", "text": "OUVIU!", "y": 1180, "t0": 4.6, "size": 150, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "As mesmas palavras, agora {louvor}.", "y": 1340, "t0": 5.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.5, "label": "SALMO 28 · CRISTO", "booms": [2.6],
+   "narration": "No Getsêmani, Jesus ofereceu súplicas com forte clamor e lágrimas, e foi ouvido. Hebreus cinco, sete. Por isso o seu clamor de hoje não cai no vazio.",
+   "elements": [
+    {"font": "cardo_i", "text": "“com forte clamor e lágrimas, orações e súplicas… e foi ouvido”", "y": 570, "t0": 0.3, "size": 54, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Hebreus 5:7", "y": 750, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 950, "t0": 2.6, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Ele clamou no Getsêmani {e foi ouvido}.", "y": 1150, "t0": 3.6, "size": 46, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Seu clamor {não cai no vazio}.", "y": 1290, "t0": 5.6, "size": 48, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, minha rocha, mesmo no silêncio eu confio em ti. Ouve a minha voz hoje. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, minha rocha, mesmo no silêncio eu confio em ti.", "y": 560, "t0": 0.4, "size": 56, "color": "cream", "maxw": 800},
+    {"font": "cardo_i", "text": "Ouve a minha voz hoje.", "y": 760, "t0": 2.6, "size": 52, "color": "dim", "maxw": 800},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.4, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.2, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
