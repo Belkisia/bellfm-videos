@@ -1,0 +1,68 @@
+{
+ "id": "salmo-029",
+ "book": "Salmos",
+ "chapter": 29,
+ "title": "Tempestade lá fora, Deus no trono",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! No Salmo 29, \"a voz do Senhor\" ecoa sete vezes sobre a tempestade, e o Salmo termina em paz. No mar da Galileia, essa mesma voz disse ao vento: \"Cala-te, aquieta-te!\"\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo29", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#Paz"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 29", "booms": [0.2],
+   "narration": "Bom dia. Tem tempestade na sua vida hoje? O Salmo vinte e nove mostra quem reina sobre ela.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "TEM TEMPESTADE", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "NA SUA VIDA?", "y": 1010, "t0": 1.1, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Deus reina sobre ela. {Salmo 29.}", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 29:3",
+   "narration": "A voz do Senhor está sobre as águas. Em hebraico, côl Adonai: a voz do Senhor. Davi repete isso sete vezes, como sete trovões.",
+   "elements": [
+    {"font": "cardo_i", "text": "“A voz do Senhor está sobre as águas”", "y": 560, "t0": 0.3, "size": 58, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 29:3", "y": 700, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "יְהוָה קוֹל", "y": 890, "t0": 2.4, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "qol Adonai · {a voz do Senhor}", "y": 1070, "t0": 3.0, "size": 46, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "7 VEZES. 7 TROVÕES.", "y": 1260, "t0": 5.0, "size": 96, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "v2", "dur": 8.0, "label": "SALMO 29:10-11",
+   "narration": "E no meio do temporal: o Senhor se assenta como rei, para sempre. O Salmo começa em trovão e termina em paz: o Senhor abençoa o seu povo com paz.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o Senhor se assenta como rei perpetuamente”", "y": 560, "t0": 0.3, "size": 56, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 29:10", "y": 700, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "REI SOBRE", "y": 860, "t0": 1.6, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "O DILÚVIO", "y": 990, "t0": 1.9, "size": 130, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Começa em trovão. Termina em {paz}.", "y": 1180, "t0": 4.4, "size": 46, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "mont", "text": "v. 11 · “abençoará o seu povo com paz”", "y": 1300, "t0": 5.4, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.5, "label": "SALMO 29 · CRISTO", "booms": [2.6],
+   "narration": "No mar da Galileia, Jesus falou à tempestade: cala-te, aquieta-te. E houve grande bonança. Marcos quatro. A voz que reina sobre as águas fala hoje à sua tempestade.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Cala-te, aquieta-te! … e houve grande bonança”", "y": 570, "t0": 0.3, "size": 56, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Marcos 4:39", "y": 750, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 950, "t0": 2.6, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "A voz sobre as águas {falou ao mar}.", "y": 1150, "t0": 3.6, "size": 46, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Ele fala hoje {à sua tempestade}.", "y": 1290, "t0": 5.6, "size": 48, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, fala à minha tempestade hoje. Dá força e paz ao meu coração. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, fala à minha tempestade hoje.", "y": 560, "t0": 0.4, "size": 58, "color": "cream", "maxw": 800},
+    {"font": "cardo_i", "text": "Dá força e paz ao meu coração.", "y": 760, "t0": 2.4, "size": 52, "color": "dim", "maxw": 800},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.4, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.2, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
