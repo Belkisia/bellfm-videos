@@ -1,0 +1,110 @@
+{
+ "id": "mateus-convite",
+ "book": "Mateus",
+ "chapter": 0,
+ "title": "Um capítulo por dia em 2027",
+ "cover_time": 1.8,
+ "caption": "Promessa de ano novo que não chega a fevereiro? Jesus venceu o deserto com a Palavra, pediu o pão de cada dia e prometeu estar conosco todos os dias. Amanhã começa A Bíblia em 2027 com a BellFM: um capítulo por dia, Cristo em cada página.\n\nSiga para o capítulo de amanhã. Comente AMÉM.",
+ "hashtags": ["#Bíblia2027", "#UmCapítuloPorDia", "#AnoNovo", "#Mateus", "#BellFM", "#CristoEmCadaCapítulo"],
+ "scenes": [
+  {
+   "name": "hook",
+   "dur": 7,
+   "label": "MATEUS · CONVITE",
+   "booms": [0.15, 3.4],
+   "narration": "Promessa de ano novo que não chega a fevereiro? Este ano, comece com algo que cabe em cinco minutos por dia.",
+   "elements": [
+    {"font": "anton", "text": "PROMESSA DE", "y": 760, "t0": 0.15, "size": 120, "color": "cream", "anim": "pop", "maxw": 960, "t1": 3.0},
+    {"font": "anton", "text": "ANO NOVO?", "y": 900, "t0": 0.7, "size": 140, "color": "red", "anim": "pop", "maxw": 960, "glow": true, "t1": 3.0},
+    {"font": "anton", "text": "5 MINUTOS", "y": 820, "t0": 3.4, "size": 140, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "POR DIA", "y": 970, "t0": 3.8, "size": 130, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "O CONVITE DA BELLFM", "y": 1110, "t0": 4.2, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6}
+   ]
+  },
+  {
+   "name": "deserto",
+   "dur": 9,
+   "label": "MATEUS 4:4 ↔ DEUTERONÔMIO 8:3",
+   "booms": [0.5, 5.0],
+   "narration": "No deserto, faminto, Jesus responde ao tentador citando Deuteronômio: nem só de pão viverá o homem, mas de toda palavra que sai da boca de Deus. É a lição do maná: um pouco, todos os dias.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Nem só de pão viverá o homem, mas de {toda palavra} que sai da boca de Deus”", "y": 600, "t0": 0.5, "size": 58, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 4:4 · DEUTERONÔMIO 8:3", "y": 780, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 4},
+    {"font": "anton", "text": "COMO O MANÁ", "y": 1040, "t0": 5.0, "size": 115, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "TODO DIA", "y": 1180, "t0": 5.4, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "pao",
+   "dur": 9,
+   "label": "MATEUS 6:11",
+   "booms": [0.5, 3.8],
+   "narration": "Jesus ensina: o pão nosso de cada dia dá-nos hoje. A palavra grega é epiúsios, rara e debatida. Muitos estudiosos notam que pode significar o pão para o dia que chega. Deus sustenta um dia de cada vez.",
+   "elements": [
+    {"font": "cardo_i", "text": "“o pão nosso de {cada dia} dá-nos hoje”", "y": 560, "t0": 0.5, "size": 64, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 6:11", "y": 670, "t0": 0.9, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "greek", "text": "ἐπιούσιος", "y": 880, "t0": 3.8, "size": 110, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "muitos estudiosos notam: {o pão do dia que chega}", "y": 1020, "t0": 4.4, "size": 40, "color": "dim", "weight": 600, "maxw": 920},
+    {"font": "anton", "text": "UM DIA", "y": 1240, "t0": 6.8, "size": 115, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "DE CADA VEZ", "y": 1380, "t0": 7.2, "size": 120, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "escrituras",
+   "dur": 9,
+   "label": "LUCAS 24:27 · MATEUS 5:17",
+   "booms": [0.5, 5.2],
+   "narration": "Jesus disse que não veio abolir a Lei e os Profetas, mas cumprir. E depois da ressurreição, começando por Moisés, explicou o que dele se achava em todas as Escrituras.",
+   "elements": [
+    {"font": "cardo_i", "text": "“não vim abolir, mas {cumprir}”", "y": 540, "t0": 0.5, "size": 64, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 5:17", "y": 650, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "cardo_i", "text": "“explicava o que dele se achava em {todas as Escrituras}”", "y": 860, "t0": 3.4, "size": 58, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "LUCAS 24:27", "y": 980, "t0": 3.7, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "CRISTO EM", "y": 1210, "t0": 6.0, "size": 115, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "CADA PÁGINA", "y": 1350, "t0": 6.4, "size": 120, "color": "lime", "anim": "pop", "maxw": 960, "glow": true}
+   ]
+  },
+  {
+   "name": "anuncio",
+   "dur": 9,
+   "label": "BELLFM · 2027",
+   "booms": [0.4, 3.2],
+   "narration": "Por isso, amanhã começa A Bíblia em dois mil e vinte e sete com a BellFM. Um capítulo por dia, sempre mostrando Jesus.",
+   "elements": [
+    {"font": "mont", "text": "AMANHÃ COMEÇA", "y": 540, "t0": 0.4, "size": 40, "color": "dim", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "A BÍBLIA EM 2027", "y": 680, "t0": 0.8, "size": 115, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "COM A BELLFM", "y": 820, "t0": 1.3, "size": 100, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "1 CAPÍTULO", "y": 1080, "t0": 3.2, "size": 120, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "anton", "text": "POR DIA", "y": 1220, "t0": 3.6, "size": 125, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "sempre mostrando {Jesus}", "y": 1360, "t0": 4.6, "size": 44, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "convosco",
+   "dur": 8,
+   "label": "MATEUS 28:20",
+   "booms": [0.5, 4.0],
+   "narration": "E o Rei de Mateus prometeu: eu estou convosco todos os dias. São trezentos e sessenta e cinco dias, e ele estará em cada um.",
+   "elements": [
+    {"font": "cardo_i", "text": "“eu estou convosco {todos os dias}”", "y": 620, "t0": 0.5, "size": 68, "color": "cream", "maxw": 900},
+    {"font": "mont", "text": "MATEUS 28:20", "y": 730, "t0": 0.8, "size": 32, "color": "lime", "weight": 600, "maxw": 940, "tracking": 6},
+    {"font": "anton", "text": "365 DIAS", "y": 1000, "t0": 4.0, "size": 140, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "ELE EM CADA UM", "y": 1150, "t0": 4.5, "size": 105, "color": "cream", "anim": "pop", "maxw": 960}
+   ]
+  },
+  {
+   "name": "final",
+   "dur": 9,
+   "label": "BELLFM · CONVITE",
+   "booms": [2.0],
+   "narration": "Envie para quem vai ler com você e comente amém. Siga a BellFM para não perder o capítulo de amanhã.",
+   "elements": [
+    {"font": "anton", "text": "LEIA COMIGO", "y": 540, "t0": 0.3, "size": 110, "color": "cream", "anim": "pop", "maxw": 960},
+    {"font": "mont", "text": "envie para {quem vai ler com você}", "y": 670, "t0": 1.0, "size": 44, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "COMENTE AMÉM", "y": 880, "t0": 2.6, "size": 100, "color": "lime", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1160, "t0": 3.8, "size": 110, "color": "cream", "anim": "pop", "maxw": 960, "glow": true},
+    {"font": "mont", "text": "para não perder {o capítulo de amanhã}", "y": 1290, "t0": 4.3, "size": 40, "color": "dim", "weight": 600, "maxw": 940}
+   ]
+  }
+ ]
+}
