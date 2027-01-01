@@ -1,0 +1,67 @@
+{
+ "id": "salmo-031",
+ "book": "Salmos",
+ "chapter": 31,
+ "title": "Um ano novo nas mãos de Deus",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia e feliz ano novo! O Salmo 31 diz: os meus tempos estão nas tuas mãos. Na cruz, Jesus orou este mesmo Salmo e entregou tudo ao Pai; por isso você pode entregar a Ele o seu ano inteiro.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo31", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Jesus", "#AnoNovo"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 31", "booms": [0.2],
+   "narration": "Bom dia. Primeiro dia do ano. Medo do que este ano vai trazer? O Salmo trinta e um responde.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia. Primeiro dia do ano.", "y": 700, "t0": 0.2, "size": 54, "color": "cream", "weight": 600, "maxw": 940},
+    {"font": "anton", "text": "MEDO DO QUE", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "ESTE ANO TRAZ?", "y": 1010, "t0": 1.1, "size": 124, "color": "lime", "glow": true, "anim": "pop", "maxw": 980},
+    {"font": "mont", "text": "A resposta está no {Salmo 31.}", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v15", "dur": 8.0, "label": "SALMO 31:15",
+   "narration": "Os meus tempos estão nas tuas mãos. Em hebraico, itotái: os meus tempos. Cada estação da vida, não só os dias bons.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Os meus tempos estão nas tuas mãos”", "y": 560, "t0": 0.3, "size": 58, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "Salmo 31:15", "y": 720, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "עִתֹּתָי", "y": 900, "t0": 2.8, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "ittotay · {os meus tempos}", "y": 1070, "t0": 3.4, "size": 46, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "Cada estação. {Não só os dias bons.}", "y": 1200, "t0": 5.0, "size": 44, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "maos", "dur": 8.0, "label": "SALMO 31:5",
+   "narration": "O Salmo fala de duas mãos: as do inimigo e as de Deus. E Davi escolhe: nas tuas mãos entrego o meu espírito.",
+   "elements": [
+    {"font": "anton", "text": "DUAS MÃOS", "y": 560, "t0": 0.3, "size": 130, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "as do [inimigo]  ·  as de {Deus}", "y": 700, "t0": 1.2, "size": 48, "color": "cream", "weight": 600, "maxw": 960},
+    {"font": "cardo_i", "text": "“Nas tuas mãos entrego o meu espírito”", "y": 930, "t0": 3.4, "size": 58, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 31:5", "y": 1090, "t0": 3.8, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "EU ESCOLHO", "y": 1260, "t0": 5.2, "size": 110, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.5, "label": "SALMO 31 · CRISTO", "booms": [2.6],
+   "narration": "Na cruz, Jesus orou este Salmo: Pai, nas tuas mãos entrego o meu espírito. Ele confiou no Pai até o fim, e o Pai o ressuscitou. Por isso você pode entregar o seu ano.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Pai, nas tuas mãos entrego o meu espírito”", "y": 570, "t0": 0.3, "size": 56, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Lucas 23:46", "y": 730, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 930, "t0": 2.6, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Confiou no Pai {até a cruz}.", "y": 1140, "t0": 4.6, "size": 48, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Entregue a Ele {o seu ano}.", "y": 1260, "t0": 6.0, "size": 52, "color": "cream", "weight": 700, "maxw": 900}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, os meus tempos estão nas tuas mãos. Entrego a ti este ano inteiro. Em nome de Jesus, amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, os meus tempos estão nas tuas mãos.", "y": 560, "t0": 0.4, "size": 54, "color": "cream", "maxw": 820},
+    {"font": "cardo_i", "text": "Entrego a ti este ano inteiro.", "y": 770, "t0": 2.8, "size": 52, "color": "dim", "maxw": 800},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.6, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.2, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
