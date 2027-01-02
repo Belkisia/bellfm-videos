@@ -1,0 +1,67 @@
+{
+ "id": "salmo-032",
+ "book": "Salmos",
+ "chapter": 32,
+ "title": "O peso da culpa tirado das costas",
+ "theme": "manha",
+ "cover_time": 2.5,
+ "caption": "Bom dia! Culpa guardada em silêncio pesa nos ossos, diz Davi no Salmo 32. Mas quando ele confessou, Deus tirou o peso das costas dele, e em Jesus esse perdão também é para você.\n\nSiga para o Salmo de amanhã, todo dia às 6h30.",
+ "hashtags": ["#Salmo32", "#SalmoDaManhã", "#OraçãoDaManhã", "#BellFM", "#Perdão", "#Jesus"],
+ "scenes": [
+  {
+   "name": "gancho", "dur": 6.0, "label": "SALMO DA MANHÃ · 32", "booms": [0.2],
+   "narration": "Bom dia. Acordou com uma culpa pesando? O Salmo trinta e dois tira esse peso.",
+   "elements": [
+    {"font": "mont", "text": "Bom dia.", "y": 700, "t0": 0.2, "size": 60, "color": "cream", "weight": 600},
+    {"font": "anton", "text": "ACORDOU COM", "y": 870, "t0": 0.8, "size": 120, "color": "cream", "anim": "pop"},
+    {"font": "anton", "text": "CULPA PESANDO?", "y": 1010, "t0": 1.1, "size": 124, "color": "lime", "glow": true, "anim": "pop", "maxw": 980},
+    {"font": "mont", "text": "O {Salmo 32} tira esse peso.", "y": 1200, "t0": 3.0, "size": 46, "color": "cream", "weight": 600, "maxw": 900}
+   ]
+  },
+  {
+   "name": "v1", "dur": 8.0, "label": "SALMO 32:1",
+   "narration": "Feliz aquele cuja transgressão é perdoada. Em hebraico, nessúi: levantada. Como um peso tirado das costas.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Feliz aquele cuja transgressão é perdoada”", "y": 560, "t0": 0.3, "size": 58, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "Salmo 32:1", "y": 720, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "hebrew", "text": "נְשׂוּי", "y": 900, "t0": 2.6, "size": 170, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "nesui · {levantada, tirada}", "y": 1070, "t0": 3.2, "size": 46, "color": "cream", "weight": 600},
+    {"font": "mont", "text": "Um peso tirado {das suas costas.}", "y": 1200, "t0": 4.8, "size": 44, "color": "cream", "weight": 600, "maxw": 940}
+   ]
+  },
+  {
+   "name": "v5", "dur": 8.0, "label": "SALMO 32:5",
+   "narration": "Davi conta: enquanto ele se calava, a culpa consumia até os ossos. Mas quando confessou, tudo mudou. Confessei, e tu perdoaste.",
+   "elements": [
+    {"font": "anton", "text": "CALAR", "y": 560, "t0": 0.3, "size": 130, "color": "red", "anim": "pop"},
+    {"font": "mont", "text": "a culpa [consome] até os ossos", "y": 700, "t0": 1.2, "size": 48, "color": "cream", "weight": 600, "maxw": 960},
+    {"font": "cardo_i", "text": "“Confessei… e tu perdoaste”", "y": 930, "t0": 4.0, "size": 60, "color": "cream", "maxw": 860},
+    {"font": "mont", "text": "Salmo 32:5", "y": 1080, "t0": 4.4, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "CONFESSAR", "y": 1260, "t0": 5.4, "size": 110, "color": "lime", "glow": true, "anim": "pop"}
+   ]
+  },
+  {
+   "name": "cristo", "dur": 8.5, "label": "SALMO 32 · CRISTO", "booms": [2.6],
+   "narration": "O apóstolo Paulo cita este Salmo em Romanos quatro. Feliz quem Deus não acusa de pecado. Por quê? Porque Jesus levou esse peso na cruz.",
+   "elements": [
+    {"font": "cardo_i", "text": "“Feliz o homem a quem o Senhor não atribui pecado”", "y": 570, "t0": 0.3, "size": 54, "color": "cream", "maxw": 880},
+    {"font": "mont", "text": "Romanos 4:8", "y": 740, "t0": 0.7, "size": 36, "color": "dim", "weight": 600},
+    {"font": "anton", "text": "JESUS", "y": 930, "t0": 2.6, "size": 220, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "Ele levou {o seu peso} na cruz.", "y": 1140, "t0": 4.6, "size": 48, "color": "cream", "weight": 600, "maxw": 900},
+    {"font": "mont", "text": "Você não precisa carregar {mais}.", "y": 1260, "t0": 6.0, "size": 50, "color": "cream", "weight": 700, "maxw": 940}
+   ]
+  },
+  {
+   "name": "oracao", "dur": 9.6, "label": "ORAÇÃO DA MANHÃ", "booms": [0.4],
+   "narration": "Senhor, eu não quero mais esconder nada de ti. Tira de mim esse peso, por Jesus. Amém. Comente amém. Siga a BellFM para o Salmo de amanhã.",
+   "elements": [
+    {"font": "cardo_i", "text": "Senhor, não quero mais esconder nada de ti.", "y": 560, "t0": 0.4, "size": 54, "color": "cream", "maxw": 820},
+    {"font": "cardo_i", "text": "Tira de mim esse peso, por Jesus.", "y": 770, "t0": 2.8, "size": 52, "color": "dim", "maxw": 800},
+    {"font": "anton", "text": "AMÉM.", "y": 950, "t0": 4.6, "size": 160, "color": "lime", "glow": true, "anim": "pop"},
+    {"font": "mont", "text": "COMENTE AMÉM  ·  ENVIE A QUEM PRECISA", "y": 1120, "t0": 5.4, "size": 32, "color": "lime", "weight": 600, "maxw": 980, "tracking": 3},
+    {"font": "anton", "text": "SIGA A BELLFM", "y": 1290, "t0": 6.2, "size": 96, "color": "cream", "anim": "pop"},
+    {"font": "mont", "text": "para o {Salmo de amanhã}", "y": 1410, "t0": 6.6, "size": 44, "color": "cream", "weight": 600}
+   ]
+  }
+ ]
+}
